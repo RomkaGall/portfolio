@@ -5,12 +5,25 @@
     var nav = document.getElementById("site-nav");
     var toggle = document.querySelector(".nav-toggle");
     var backTop = document.getElementById("back-top");
+    var progress = document.getElementById("scroll-progress");
     var filterBtns = document.querySelectorAll(".filter-btn");
     var workItems = document.querySelectorAll(".work-item");
+    var workBlocks = document.querySelectorAll(".work-block");
     var navLinks = document.querySelectorAll(".site-nav a");
+    var root = document.documentElement;
+    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+    if (!root.classList.contains("intro-done")) {
+        root.classList.add("intro-play");
+        try {
+            sessionStorage.setItem("roman-intro", "1");
+        } catch (error) {}
+    }
 
     function onScroll() {
         var y = window.scrollY || window.pageYOffset;
+        var max = document.documentElement.scrollHeight - window.innerHeight;
 
         if (header) {
             header.classList.toggle("is-scrolled", y > 40);
@@ -18,6 +31,11 @@
 
         if (backTop) {
             backTop.classList.toggle("is-visible", y > 400);
+        }
+
+        if (progress) {
+            var ratio = max > 0 ? Math.min(1, Math.max(0, y / max)) : 0;
+            progress.style.transform = "scaleX(" + ratio + ")";
         }
     }
 
@@ -27,6 +45,7 @@
         toggle.setAttribute("aria-expanded", "false");
         toggle.setAttribute("aria-label", "Open menu");
         document.body.style.overflow = "";
+        document.body.classList.remove("nav-open");
     }
 
     function openNav() {
@@ -35,6 +54,7 @@
         toggle.setAttribute("aria-expanded", "true");
         toggle.setAttribute("aria-label", "Close menu");
         document.body.style.overflow = "hidden";
+        document.body.classList.add("nav-open");
     }
 
     if (toggle && nav) {
@@ -51,12 +71,19 @@
         link.addEventListener("click", closeNav);
     });
 
+    function syncWorkBlocks() {
+        workBlocks.forEach(function (block) {
+            var visible = block.querySelector(".work-item:not(.is-hidden)");
+            block.classList.toggle("is-empty", !visible);
+        });
+    }
+
     filterBtns.forEach(function (btn) {
         btn.addEventListener("click", function () {
             var filter = btn.getAttribute("data-filter");
 
-            filterBtns.forEach(function (b) {
-                b.classList.remove("is-active");
+            filterBtns.forEach(function (item) {
+                item.classList.remove("is-active");
             });
             btn.classList.add("is-active");
 
@@ -65,6 +92,8 @@
                 var show = filter === "*" || cats.indexOf(filter) !== -1;
                 item.classList.toggle("is-hidden", !show);
             });
+
+            syncWorkBlocks();
         });
     });
 
@@ -87,6 +116,84 @@
     } else {
         document.querySelectorAll(".reveal").forEach(function (el) {
             el.classList.add("is-inview");
+        });
+    }
+
+    function formatCount(value, format) {
+        if (format === "comma") {
+            return value.toLocaleString("en-US");
+        }
+        return String(value);
+    }
+
+    function runCount(el) {
+        var target = Number(el.getAttribute("data-count"));
+        var format = el.getAttribute("data-format");
+        var finalText = formatCount(target, format);
+
+        if (reduceMotion || !target) {
+            el.textContent = finalText;
+            return;
+        }
+
+        var start = null;
+        var duration = 1400;
+
+        function frame(now) {
+            if (start === null) start = now;
+            var progressRatio = Math.min(1, (now - start) / duration);
+            var eased = 1 - Math.pow(1 - progressRatio, 3);
+            el.textContent = formatCount(Math.round(target * eased), format);
+            if (progressRatio < 1) {
+                window.requestAnimationFrame(frame);
+            } else {
+                el.textContent = finalText;
+            }
+        }
+
+        el.textContent = formatCount(0, format);
+        window.requestAnimationFrame(frame);
+    }
+
+    var counters = document.querySelectorAll("[data-count]");
+    if (counters.length && "IntersectionObserver" in window && !reduceMotion) {
+        var countObserver = new IntersectionObserver(
+            function (entries) {
+                entries.forEach(function (entry) {
+                    if (!entry.isIntersecting) return;
+                    runCount(entry.target);
+                    countObserver.unobserve(entry.target);
+                });
+            },
+            { threshold: 0.4 }
+        );
+        counters.forEach(function (el) {
+            countObserver.observe(el);
+        });
+    }
+
+    var hero = document.querySelector(".hero");
+    var spot = document.getElementById("hero-spot");
+
+    if (hero && finePointer && !reduceMotion) {
+        hero.addEventListener("pointermove", function (event) {
+            var rect = hero.getBoundingClientRect();
+            if (spot) {
+                spot.style.left = (event.clientX - rect.left) + "px";
+                spot.style.top = (event.clientY - rect.top) + "px";
+            }
+        });
+
+        document.querySelectorAll(".btn").forEach(function (btn) {
+            btn.addEventListener("pointermove", function (event) {
+                var rect = btn.getBoundingClientRect();
+                var x = (event.clientX - (rect.left + rect.width / 2)) * 0.25;
+                var y = (event.clientY - (rect.top + rect.height / 2)) * 0.35;
+                btn.style.transform = "translate(" + x.toFixed(1) + "px, " + y.toFixed(1) + "px)";
+            });
+            btn.addEventListener("pointerleave", function () {
+                btn.style.transform = "";
+            });
         });
     }
 
@@ -137,12 +244,9 @@
             href: "https://vectorebike.com/"
         },
         udc: {
-            kicker: "From scratch · search · page speed",
+            kicker: "From scratch · fitment search · B2B",
             title: "UDC Parts",
             meta: "USA · garden and small-engine parts · ongoing",
-            metrics: [
-                { value: "40 → 75–80", label: "PageSpeed, mobile" }
-            ],
             points: [
                 "Store from scratch, with search by part brand and model.",
                 "SEO tasks from the client's specialist: JSON-LD, redirects, and meta templates.",
@@ -236,7 +340,10 @@
         document.body.classList.add("case-open");
     }
 
+    window.openCase = openCase;
+
     document.querySelectorAll("[data-case]").forEach(function (btn) {
+        if (btn.classList.contains("reel-card")) return;
         btn.addEventListener("click", function () {
             openCase(btn.getAttribute("data-case"));
         });
@@ -258,7 +365,18 @@
         dialog.addEventListener("close", function () {
             document.body.classList.remove("case-open");
         });
+    }
 
+    var mobileDock = document.getElementById("mobile-dock");
+    var heroCta = document.querySelector(".hero .btn-primary");
+
+    if (mobileDock && heroCta && "IntersectionObserver" in window) {
+        var stickyObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                mobileDock.classList.toggle("is-away", entry.isIntersecting);
+            });
+        });
+        stickyObserver.observe(heroCta);
     }
 
     window.addEventListener("scroll", onScroll, { passive: true });
