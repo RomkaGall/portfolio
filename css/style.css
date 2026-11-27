@@ -361,13 +361,44 @@ html.intro-play .stack-card {
     gap: 0.8rem;
 }
 
+.reviews-link {
+    display: inline-flex;
+    margin-top: 0.95rem;
+    color: var(--muted);
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+.reviews-link:hover,
+.reviews-link:focus-visible {
+    color: var(--text);
+}
+
+.proof {
+    margin-top: 2.4rem;
+    padding-top: 1.35rem;
+    border-top: 1px solid var(--line);
+}
+
 .proof-strip {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 1rem 1.25rem;
-    margin-top: 2.4rem;
-    padding-top: 1.35rem;
-    border-top: 1px solid var(--line);
+}
+
+.proof-rating {
+    display: inline-flex;
+    margin-top: 1.15rem;
+    color: var(--lime);
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 560;
+    letter-spacing: -0.03em;
+}
+
+.proof-rating:hover,
+.proof-rating:focus-visible {
+    color: var(--paper);
 }
 
 .proof-strip b {
@@ -1185,6 +1216,12 @@ body.case-open {
     justify-content: center;
 }
 
+.hire-actions .reviews-link {
+    flex-basis: 100%;
+    justify-content: center;
+    margin-top: 0.15rem;
+}
+
 .hire-note {
     margin-top: 1.35rem;
     margin-bottom: 0 !important;
@@ -1367,6 +1404,42 @@ body.case-open {
     color: var(--ink);
     background: var(--lime);
     border-color: var(--lime);
+}
+
+.reel-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    width: min(100% - 2.5rem, var(--container));
+    margin: 0.9rem auto 0;
+}
+
+.reel-filter {
+    padding: 0.45rem 0.85rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.reel-filter:hover,
+.reel-filter:focus-visible {
+    color: var(--text);
+    border-color: rgba(244, 239, 230, 0.28);
+}
+
+.reel-filter.is-active {
+    color: var(--ink);
+    background: var(--lime);
+    border-color: var(--lime);
+}
+
+.reel-card.is-filtered-out {
+    display: none !important;
 }
 
 .reel h2 {

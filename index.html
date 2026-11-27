@@ -37,7 +37,7 @@
                 "email": "mailto:romangalanuk@gmail.com",
                 "sameAs": [
                     "https://github.com/romkagall",
-                    "https://freelancehunt.com/freelancer/RomanGalaniuk.html",
+                    "https://freelancehunt.com/freelancer/RomanGalaniuk.html#reviews",
                     "https://t.me/RomkaGall"
                 ]
             },
@@ -158,15 +158,19 @@
                     </h1>
                     <p class="hero-lead reveal" style="--d:.28s">Themes from Figma, configurators, technical SEO, and migrations. Web since 2018, Shopify since 2020. I join the team, or I ship the store.</p>
                     <div class="hero-actions reveal" style="--d:.38s">
-                        <a class="btn btn-primary" href="https://freelancehunt.com/freelancer/RomanGalaniuk.html" target="_blank" rel="noopener noreferrer">Start a project</a>
+                        <a class="btn btn-primary" href="mailto:romangalanuk@gmail.com?subject=Shopify%20project">Start a project</a>
                         <a class="btn btn-ghost" href="#work">View work</a>
                     </div>
-                    <ul class="proof-strip reveal" style="--d:.48s">
-                        <li><b>8+</b><span>years in web</span></li>
-                        <li><b>6+</b><span>years on Shopify</span></li>
-                        <li><b>150+</b><span>client projects</span></li>
-                        <li><b>23</b><span>live stores</span></li>
-                    </ul>
+                    <a class="reviews-link reveal" style="--d:.44s" href="https://freelancehunt.com/freelancer/RomanGalaniuk.html#reviews" target="_blank" rel="noopener noreferrer">★ Client reviews on Freelancehunt →</a>
+                    <div class="proof reveal" style="--d:.48s">
+                        <ul class="proof-strip">
+                            <li><b>8+</b><span>years in web</span></li>
+                            <li><b>6+</b><span>years on Shopify</span></li>
+                            <li><b>150+</b><span>client projects</span></li>
+                            <li><b>23</b><span>live stores</span></li>
+                        </ul>
+                        <a class="proof-rating" href="https://freelancehunt.com/freelancer/RomanGalaniuk.html#reviews" target="_blank" rel="noopener noreferrer">★ 5.0 · 30 reviews</a>
+                    </div>
                 </div>
                 <div class="hero-stack" id="hero-stack">
                     <div class="stack-tilt" id="stack-tilt">
@@ -289,96 +293,103 @@
                         <button class="reel-tab" type="button" role="tab" id="reel-tab-list" aria-selected="false" aria-controls="reel-stage" data-view="list" tabindex="-1">List</button>
                     </div>
                 </header>
+                <div class="reel-filters" role="group" aria-label="Filter by niche">
+                    <button class="reel-filter is-active" type="button" data-niche="all" aria-pressed="true">All</button>
+                    <button class="reel-filter" type="button" data-niche="auto" aria-pressed="false">Auto &amp; parts</button>
+                    <button class="reel-filter" type="button" data-niche="fashion" aria-pressed="false">Fashion</button>
+                    <button class="reel-filter" type="button" data-niche="home" aria-pressed="false">Home</button>
+                    <button class="reel-filter" type="button" data-niche="other" aria-pressed="false">Other</button>
+                </div>
                 <div class="reel-stage" id="reel-stage" role="tabpanel" aria-labelledby="reel-tab-slider">
-                    <article class="reel-card" data-index="0" data-case="evamats" aria-roledescription="slide" aria-label="Evamats">
+                    <article class="reel-card" data-index="0" data-niche="auto" data-case="evamats" aria-roledescription="slide" aria-label="Evamats">
                         <div class="reel-card-top"><div><h3>Evamats</h3><p>Configurator · search by car model</p></div></div>
                         <div class="reel-shot"><img src="images/stores/evamats.png" alt="Evamats homepage"></div>
                     </article>
-                    <article class="reel-card" data-index="1" data-case="vector" aria-roledescription="slide" aria-label="Vector Ebike">
+                    <article class="reel-card" data-index="1" data-niche="auto" data-case="vector" aria-roledescription="slide" aria-label="Vector Ebike">
                         <div class="reel-card-top"><div><h3>Vector Ebike</h3><p>From scratch · technical SEO</p></div></div>
                         <div class="reel-shot reel-shot--dark"><img src="images/stores/vector.png" alt="Vector Ebike homepage"></div>
                     </article>
-                    <article class="reel-card" data-index="2" data-case="udc" aria-roledescription="slide" aria-label="UDC Parts">
+                    <article class="reel-card" data-index="2" data-niche="auto" data-case="udc" aria-roledescription="slide" aria-label="UDC Parts">
                         <div class="reel-card-top"><div><h3>UDC Parts</h3><p>Fitment search · B2B</p></div></div>
                         <div class="reel-shot"><img src="images/stores/udc.png" alt="UDC Parts homepage"></div>
                     </article>
-                    <article class="reel-card" data-index="3" data-case="alia" aria-roledescription="slide" aria-label="Alia Lingerie">
+                    <article class="reel-card" data-index="3" data-niche="fashion" data-case="alia" aria-roledescription="slide" aria-label="Alia Lingerie">
                         <div class="reel-card-top"><div><h3>Alia Lingerie</h3><p>Migration · product customizer</p></div></div>
                         <div class="reel-shot"><img src="images/stores/alia.png" alt="Alia Lingerie homepage"></div>
                     </article>
-                    <article class="reel-card" data-index="4" data-case="clixo" aria-roledescription="slide" aria-label="Clixo">
+                    <article class="reel-card" data-index="4" data-niche="other" data-case="clixo" aria-roledescription="slide" aria-label="Clixo">
                         <div class="reel-card-top"><div><h3>Clixo</h3><p>From scratch · Figma</p></div></div>
                         <div class="reel-shot"><img src="images/stores/clixo.png" alt="Clixo homepage"></div>
                     </article>
-                    <article class="reel-card" data-index="5" data-case="gloves" aria-roledescription="slide" aria-label="Gloves in a Bottle">
+                    <article class="reel-card" data-index="5" data-niche="other" data-case="gloves" aria-roledescription="slide" aria-label="Gloves in a Bottle">
                         <div class="reel-card-top"><div><h3>Gloves in a Bottle</h3><p>Redesign · subscriptions</p></div></div>
                         <div class="reel-shot"><img src="images/stores/gloves.png" alt="Gloves in a Bottle homepage"></div>
                     </article>
-                    <article class="reel-card" data-index="6" data-case="lila" aria-roledescription="slide" aria-label="The Lila Code">
+                    <article class="reel-card" data-index="6" data-niche="other" data-case="lila" aria-roledescription="slide" aria-label="The Lila Code">
                         <div class="reel-card-top"><div><h3>The Lila Code</h3><p>Free theme · subscriptions</p></div></div>
                         <div class="reel-shot"><img src="images/stores/lila.png" alt="The Lila Code homepage"></div>
                     </article>
-                    <article class="reel-card" data-index="7" data-href="https://gala.ae/" aria-roledescription="slide" aria-label="Gala">
+                    <article class="reel-card" data-index="7" data-niche="fashion" data-href="https://gala.ae/" aria-roledescription="slide" aria-label="Gala">
                         <div class="reel-card-top"><div><h3>Gala</h3><p>Fashion wear</p></div></div>
                         <div class="reel-shot"><img src="images/stores/gala.png" alt="Gala"></div>
                     </article>
-                    <article class="reel-card" data-index="8" data-href="https://alayaswim.com/" aria-roledescription="slide" aria-label="Alaya Swim">
+                    <article class="reel-card" data-index="8" data-niche="fashion" data-href="https://alayaswim.com/" aria-roledescription="slide" aria-label="Alaya Swim">
                         <div class="reel-card-top"><div><h3>Alaya Swim</h3><p>Beachwear</p></div></div>
                         <div class="reel-shot"><img src="images/stores/alaya.png" alt="Alaya Swim"></div>
                     </article>
-                    <article class="reel-card" data-index="9" data-href="https://jdgreta.co.uk/" aria-roledescription="slide" aria-label="JD Greta">
+                    <article class="reel-card" data-index="9" data-niche="home" data-href="https://jdgreta.co.uk/" aria-roledescription="slide" aria-label="JD Greta">
                         <div class="reel-card-top"><div><h3>JD Greta</h3><p>Kitchen furniture</p></div></div>
                         <div class="reel-shot"><img src="images/stores/jdgreta.png" alt="JD Greta"></div>
                     </article>
-                    <article class="reel-card" data-index="10" data-href="https://farfieworldwide.com/" aria-roledescription="slide" aria-label="F(A)RFIE">
+                    <article class="reel-card" data-index="10" data-niche="fashion" data-href="https://farfieworldwide.com/" aria-roledescription="slide" aria-label="F(A)RFIE">
                         <div class="reel-card-top"><div><h3>F(A)RFIE</h3><p>Streetwear</p></div></div>
                         <div class="reel-shot"><img src="images/stores/farfie.png" alt="F(A)RFIE"></div>
                     </article>
-                    <article class="reel-card" data-index="11" data-href="https://elenahonch.com/" aria-roledescription="slide" aria-label="Elena Honch">
+                    <article class="reel-card" data-index="11" data-niche="other" data-href="https://elenahonch.com/" aria-roledescription="slide" aria-label="Elena Honch">
                         <div class="reel-card-top"><div><h3>Elena Honch</h3><p>Wedding items</p></div></div>
                         <div class="reel-shot"><img src="images/stores/elena.png" alt="Elena Honch"></div>
                     </article>
-                    <article class="reel-card" data-index="12" data-href="https://www.brightandshinystore.com/" aria-roledescription="slide" aria-label="Bright and Shiny">
+                    <article class="reel-card" data-index="12" data-niche="fashion" data-href="https://www.brightandshinystore.com/" aria-roledescription="slide" aria-label="Bright and Shiny">
                         <div class="reel-card-top"><div><h3>Bright&amp;Shiny</h3><p>Ukrainian latex clothing</p></div></div>
                         <div class="reel-shot"><img src="images/stores/bright.png" alt="Bright and Shiny"></div>
                     </article>
-                    <article class="reel-card" data-index="13" data-href="https://kudos.tv/collections/full-packs" aria-roledescription="slide" aria-label="Kudos">
+                    <article class="reel-card" data-index="13" data-niche="other" data-href="https://kudos.tv/collections/full-packs" aria-roledescription="slide" aria-label="Kudos">
                         <div class="reel-card-top"><div><h3>Kudos</h3><p>Stream packages</p></div></div>
                         <div class="reel-shot"><img src="images/stores/kudos.png" alt="Kudos"></div>
                     </article>
-                    <article class="reel-card" data-index="14" data-href="https://beaconix.co/products/beaconix-pro" aria-roledescription="slide" aria-label="Beaconix">
+                    <article class="reel-card" data-index="14" data-niche="other" data-href="https://beaconix.co/products/beaconix-pro" aria-roledescription="slide" aria-label="Beaconix">
                         <div class="reel-card-top"><div><h3>Beaconix</h3><p>Flashlight store</p></div></div>
                         <div class="reel-shot"><img src="images/stores/beaconix.png" alt="Beaconix"></div>
                     </article>
-                    <article class="reel-card" data-index="15" data-href="https://shop.nloqq.com/" aria-roledescription="slide" aria-label="Nloqq">
+                    <article class="reel-card" data-index="15" data-niche="other" data-href="https://shop.nloqq.com/" aria-roledescription="slide" aria-label="Nloqq">
                         <div class="reel-card-top"><div><h3>Nloqq</h3><p>Games items</p></div></div>
                         <div class="reel-shot"><img src="images/stores/nloqq.png" alt="Nloqq"></div>
                     </article>
-                    <article class="reel-card" data-index="16" data-href="https://player-mods.com/" aria-roledescription="slide" aria-label="Player mods">
+                    <article class="reel-card" data-index="16" data-niche="other" data-href="https://player-mods.com/" aria-roledescription="slide" aria-label="Player mods">
                         <div class="reel-card-top"><div><h3>Player mods</h3><p>Custom iPods</p></div></div>
                         <div class="reel-shot"><img src="images/stores/mods.png" alt="Player mods"></div>
                     </article>
-                    <article class="reel-card" data-index="17" data-href="https://sunsetfashionla.com/" aria-roledescription="slide" aria-label="SunsetFashionLA">
+                    <article class="reel-card" data-index="17" data-niche="fashion" data-href="https://sunsetfashionla.com/" aria-roledescription="slide" aria-label="SunsetFashionLA">
                         <div class="reel-card-top"><div><h3>SunsetFashionLA</h3><p>Fashion</p></div></div>
                         <div class="reel-shot"><img src="images/stores/sunset.png" alt="SunsetFashionLA"></div>
                     </article>
-                    <article class="reel-card" data-index="18" data-href="https://crawoo.com/" aria-roledescription="slide" aria-label="Crawoo">
+                    <article class="reel-card" data-index="18" data-niche="home" data-href="https://crawoo.com/" aria-roledescription="slide" aria-label="Crawoo">
                         <div class="reel-card-top"><div><h3>Crawoo</h3><p>Decor</p></div></div>
                         <div class="reel-shot"><img src="images/stores/crawoo.png" alt="Crawoo"></div>
                     </article>
-                    <article class="reel-card" data-index="19" data-href="https://bcaa.ua/" aria-roledescription="slide" aria-label="BCAA">
+                    <article class="reel-card" data-index="19" data-niche="other" data-href="https://bcaa.ua/" aria-roledescription="slide" aria-label="BCAA">
                         <div class="reel-card-top"><div><h3>BCAA</h3><p>Online store of sports nutrition</p></div></div>
                         <div class="reel-shot"><img src="images/stores/bcaa.png" alt="BCAA"></div>
                     </article>
-                    <article class="reel-card" data-index="20" data-href="https://tvorcha.com/" aria-roledescription="slide" aria-label="Tvorcha">
+                    <article class="reel-card" data-index="20" data-niche="other" data-href="https://tvorcha.com/" aria-roledescription="slide" aria-label="Tvorcha">
                         <div class="reel-card-top"><div><h3>Tvorcha</h3><p>Online store of things for handmade</p></div></div>
                         <div class="reel-shot"><img src="images/stores/tvorcha.png" alt="Tvorcha"></div>
                     </article>
-                    <article class="reel-card" data-index="21" data-href="https://dolcedonna.com.ua/" aria-roledescription="slide" aria-label="DolceDonna">
+                    <article class="reel-card" data-index="21" data-niche="fashion" data-href="https://dolcedonna.com.ua/" aria-roledescription="slide" aria-label="DolceDonna">
                         <div class="reel-card-top"><div><h3>DolceDonna</h3><p>Designer clothes</p></div></div>
                         <div class="reel-shot"><img src="images/stores/dolce.png" alt="DolceDonna"></div>
                     </article>
-                    <article class="reel-card" data-index="22" data-case="carvion" aria-roledescription="slide" aria-label="Carvion Auto">
+                    <article class="reel-card" data-index="22" data-niche="auto" data-case="carvion" aria-roledescription="slide" aria-label="Carvion Auto">
                         <div class="reel-card-top"><div><h3>Carvion Auto</h3><p>Theme from Figma · six EU markets</p></div></div>
                         <div class="reel-shot reel-shot--dark"><img src="images/stores/carvion.png" alt="Carvion Auto homepage"></div>
                     </article>
@@ -454,7 +465,8 @@
                 <h2>Tell me about the store.</h2>
                 <p>A new theme, a live store that needs a developer, or a migration.</p>
                 <div class="hero-actions hire-actions">
-                    <a class="btn btn-primary" href="https://freelancehunt.com/freelancer/RomanGalaniuk.html" target="_blank" rel="noopener noreferrer">Start a project</a>
+                    <a class="btn btn-primary" href="mailto:romangalanuk@gmail.com?subject=Shopify%20project">Start a project</a>
+                    <a class="reviews-link" href="https://freelancehunt.com/freelancer/RomanGalaniuk.html#reviews" target="_blank" rel="noopener noreferrer">★ Client reviews on Freelancehunt →</a>
                 </div>
                 <p class="hire-note">Also open to full-time, or a long contract with a studio.</p>
             </div>
@@ -475,7 +487,7 @@
                 <path d="M10 15V5M10 5L5 10M10 5l5 5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
         </a>
-        <a class="sticky-cta" href="https://freelancehunt.com/freelancer/RomanGalaniuk.html" target="_blank" rel="noopener noreferrer">Start a project</a>
+        <a class="sticky-cta" href="mailto:romangalanuk@gmail.com?subject=Shopify%20project">Start a project</a>
     </div>
 
     <a href="https://shopify.pxf.io/jrGYmZ" class="shopify-float" target="_blank" rel="noopener noreferrer" title="3 months of Shopify for $1/month">
