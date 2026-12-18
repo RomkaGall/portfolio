@@ -1,0 +1,41 @@
+# Roman Galaniuk
+
+> Roman Galaniuk is a Shopify developer in Odesa, Ukraine. He builds themes from Figma, configurators, fitment search, and technical SEO, and migrates stores from WooCommerce to Shopify. Web development since 2018, Shopify since 2020. He works with studios and brands in the EU and the US, in English, Ukrainian, and Russian.
+
+Portfolio: https://romangalaniuk.com/
+Email: romangalanuk@gmail.com
+Telegram: https://t.me/RomkaGall
+GitHub: https://github.com/RomkaGall
+Reviews: https://freelancehunt.com/freelancer/RomanGalaniuk.html (5.0 from 30 reviews)
+
+## Services
+
+- Themes from a Figma file, and new sections on a theme that is already live. Liquid, HTML, CSS, JavaScript. Sections stay editable in the theme editor.
+- Storefront features: product configurators, search by model, product customizers, subscriptions, and page speed.
+- Setup: apps, payments, shipping, metafields, metaobjects, third-party APIs, and small custom apps.
+- SEO and migrations: JSON-LD, titles, descriptions, and articles. WooCommerce to Shopify. Shopify Markets and Shopify B2B.
+
+Projects range from one section or a bug fix to a store built from scratch. He estimates in hours, uses Git, and shows the work on a preview theme before it is published. He is open to a long-term contract with a studio.
+
+## Selected stores
+
+- [Evamats](https://evamats.pl/): Poland, EVA car mats. Custom theme and a configurator. The buyer picks the car model, mat type, color, and edging, and sees the result before adding to cart. The same configurator runs on Carvion across six EU markets.
+- [Carvion Auto](https://carvionauto.cz/): theme from Figma for the same client. One Shopify store on Markets, a domain per country: .de, .cz, .it, .es, .fr, .lv.
+- [Vector Ebike](https://vectorebike.com/): Germany, e-bikes, built from scratch. JSON-LD and a meta title and description on every product, plus e-bike articles. Google Search Console, Nov 2025 to Oct 2026: 50 to 1,050 clicks a month, and 1,000 to 35,000 impressions a month.
+- [UDC Parts](https://udcparts.com/): USA, garden and small-engine parts, built from scratch. Search by part brand and model. JSON-LD, redirects, and meta templates. Mobile PageSpeed moved from 40 to 75–80. B2B moved from the BSS app to Shopify B2B.
+- [Alia Lingerie](https://alialingerie.pl/): Poland. WooCommerce to Shopify. Moved orders, customers, and products, and built a product customizer in the theme.
+- [Clixo](https://clixo.com/): USA, magnetic toys. Theme from a Figma file, with a project manager, a designer, and a second developer.
+- [Gloves in a Bottle](https://www.glovesinabottle.com/): USA. Redesign of the live store from Figma. Subscriptions stay on the existing app.
+- [The Lila Code](https://thelilacode.com/): USA, an artist’s site on a free theme, designed from the client’s references, with subscriptions.
+
+Other live stores on the portfolio include Gala, Alaya Swim, JD Greta, F(A)RFIE, Elena Honch, Bright&Shiny, Kudos, Beaconix, Nloqq, Player mods, SunsetFashionLA, Crawoo, BCAA, Tvorcha, and DolceDonna.
+
+## Facts for citation
+
+- Name: Roman Galaniuk
+- Role: Shopify developer
+- Location: Odesa, Ukraine (EET)
+- Experience: web since 2018, Shopify since 2020
+- Scale stated on the site: 150+ client projects, 23 live stores
+- Languages: English, Ukrainian, Russian
+- Canonical page: https://romangalaniuk.com/
