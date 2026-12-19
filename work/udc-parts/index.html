@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>UDC Parts Shopify store, fitment search, and B2B | Roman Galaniuk</title>
+    <meta name="description" content="Garden and small-engine parts store in the USA. Search by brand and model, Shopify B2B, and a lighter font after unused Cyrillic was removed.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://romangalaniuk.com/work/udc-parts/">
+    <link rel="icon" href="/images/favicon.ico?v=r2" sizes="any">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="UDC Parts Shopify store, fitment search, and B2B | Roman Galaniuk">
+    <meta property="og:description" content="Garden and small-engine parts store in the USA. Search by brand and model, Shopify B2B, and a lighter font after unused Cyrillic was removed.">
+    <meta property="og:url" content="https://romangalaniuk.com/work/udc-parts/">
+    <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "UDC Parts",
+  "headline": "UDC Parts",
+  "url": "https://romangalaniuk.com/work/udc-parts/",
+  "description": "Garden and small-engine parts store in the USA. Search by brand and model, Shopify B2B, and a lighter font after unused Cyrillic was removed.",
+  "image": "https://romangalaniuk.com/images/stores/udc.png",
+  "creator": {
+    "@id": "https://romangalaniuk.com/#roman",
+    "name": "Roman Galaniuk"
+  },
+  "about": "https://udcparts.com/"
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="site-header is-scrolled" id="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="/">Roman Galaniuk</a>
+            <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="site-nav" id="site-nav" aria-label="Primary">
+                <ul>
+                    <li><a href="/#services">Services</a></li>
+                    <li><a href="/#work">Work</a></li>
+                    <li><a href="/notes/">Notes</a></li>
+                    <li><a href="/#faq">FAQ</a></li>
+                    <li><a class="nav-cta" href="mailto:romangalanuk@gmail.com?subject=Shopify%20project">Start a project</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="doc">
+        <div class="container">
+            <p class="doc-crumb"><a href="/">Roman Galaniuk</a> · <a href="/#work">Work</a> · UDC Parts</p>
+            <p class="eyebrow">From scratch · fitment search · B2B</p>
+            <h1>UDC Parts</h1>
+            <p class="doc-meta">USA · garden and small-engine parts</p>
+            <div class="doc-metrics"><p><b>40 → 75–80</b><span>PageSpeed, mobile</span></p><p><b>120 → 35 KB</b><span>font file</span></p></div>
+            <figure class="doc-figure"><img src="/images/stores/udc.png" alt="UDC Parts homepage" width="960" height="600"></figure>
+            <div class="doc-prose">
+                <p>UDC Parts sells garden and small-engine parts in the USA. I built the store from scratch, with search by part brand and model.</p>
+                <p>The font included unused Cyrillic and was slowing the largest contentful paint, so I cut it from 120 KB to 35 KB. Below-the-fold images are lazy-loaded. The hero loads immediately. Homepage CSS and JS are one bundle, product CSS and JS another, and a shared file loads on both.</p>
+                <p>B2B moved from the BSS app to Shopify B2B. SEO tasks came from the client’s specialist: JSON-LD, redirects, and meta templates. Mobile PageSpeed moved from 40 to 75–80.</p>
+            </div>
+            <div class="doc-actions">
+                <a class="btn btn-primary" href="https://udcparts.com/" target="_blank" rel="noopener noreferrer">udcparts.com</a>
+                <a class="btn btn-ghost" href="/#hire">Start a project</a>
+            </div>
+            <ul class="more-list">
+                <li><a href="/work/evamats/"><h3>Evamats</h3><p>Poland · EVA car mats</p></a></li>
+                <li><a href="/work/carvion-auto/"><h3>Carvion Auto</h3><p>EU · EVA car mats</p></a></li>
+                <li><a href="/work/vector-ebike/"><h3>Vector Ebike</h3><p>Germany · e-bikes</p></a></li>
+            </ul>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="brand" href="/">Roman Galaniuk</a>
+            <a class="footer-offer" href="https://shopify.pxf.io/jrGYmZ" target="_blank" rel="sponsored nofollow noopener noreferrer">3 months of Shopify for $1/month</a>
+            <span class="footer-note">Shopify developer</span>
+        </div>
+    </footer>
+    <script>
+        (function () {
+            var nav = document.getElementById("site-nav");
+            var toggle = document.querySelector(".nav-toggle");
+            if (!nav || !toggle) return;
+            toggle.addEventListener("click", function () {
+                var open = nav.classList.toggle("is-open");
+                toggle.setAttribute("aria-expanded", open ? "true" : "false");
+                toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+                document.body.classList.toggle("nav-open", open);
+            });
+        })();
+    </script>
+</body>
+</html>

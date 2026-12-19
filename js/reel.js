@@ -142,6 +142,7 @@
 
   cards.forEach(function (card) {
     card.addEventListener("click", function (event) {
+      if (event.target.closest("a")) return;
       if (moved) {
         event.preventDefault();
         return;

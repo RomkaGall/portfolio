@@ -204,33 +204,36 @@
     var caseMetrics = document.getElementById("case-metrics");
     var casePoints = document.getElementById("case-points");
     var caseLink = document.getElementById("case-link");
+    var casePage = document.getElementById("case-page");
 
     var cases = {
         evamats: {
             kicker: "Custom theme · configurator · search",
             title: "Evamats",
-            meta: "Poland · EVA car mats · ongoing",
+            meta: "Poland · EVA car mats",
             points: [
                 "The buyer picks car model, mat type, color, and edging, and sees the result before adding to cart.",
                 "No app could handle the option logic, so the configurator lives in the theme.",
                 "The same configurator runs on Carvion across six EU markets."
             ],
-            href: "https://evamats.pl/"
+            href: "https://evamats.pl/",
+            page: "/work/evamats/"
         },
         carvion: {
             kicker: "Custom theme · configurator · search",
             title: "Carvion Auto",
-            meta: "EU · EVA car mats · ongoing",
+            meta: "EU · EVA car mats",
             points: [
                 "New theme from a Figma design, with the configurator and search by car model.",
                 "One store on Shopify Markets, a domain per country: .de, .cz, .it, .es, .fr, .lv."
             ],
-            href: "https://carvionauto.cz/"
+            href: "https://carvionauto.cz/",
+            page: "/work/carvion-auto/"
         },
         vector: {
             kicker: "From scratch · SEO",
             title: "Vector Ebike",
-            meta: "Germany · e-bikes · ongoing",
+            meta: "Germany · e-bikes",
             metrics: [
                 { value: "50 → 1,050", label: "clicks / month" },
                 { value: "1,000 → 35,000", label: "impressions / month" }
@@ -241,12 +244,13 @@
                 "E-bike articles I drafted. The client checked the facts.",
                 "Google Search Console, Nov 2025 → Oct 2026."
             ],
-            href: "https://vectorebike.com/"
+            href: "https://vectorebike.com/",
+            page: "/work/vector-ebike/"
         },
         udc: {
             kicker: "From scratch · fitment search · B2B",
             title: "UDC Parts",
-            meta: "USA · garden and small-engine parts · ongoing",
+            meta: "USA · garden and small-engine parts",
             points: [
                 "Store from scratch, with search by part brand and model.",
                 "SEO tasks from the client's specialist: JSON-LD, redirects, and meta templates.",
@@ -254,19 +258,21 @@
                 "Homepage CSS and JS are one bundle, product CSS and JS another, and a shared file loads on both.",
                 "Moved B2B from the BSS app to Shopify B2B."
             ],
-            href: "https://udcparts.com/"
+            href: "https://udcparts.com/",
+            page: "/work/udc-parts/"
         },
         alia: {
             kicker: "Migration · customizer · apps",
             title: "Alia Lingerie",
-            meta: "Poland · lingerie · ongoing",
+            meta: "Poland · lingerie",
             points: [
                 "WooCommerce to Shopify on a free theme. Moved orders, customers, and products.",
                 "Product customizer built from scratch.",
                 "A small app updates prices in bulk, in one click.",
                 "A Telegram bot tracks new orders and callback requests, and changes internal order statuses."
             ],
-            href: "https://alialingerie.pl/"
+            href: "https://alialingerie.pl/",
+            page: "/work/alia-lingerie/"
         },
         clixo: {
             kicker: "From scratch · Figma · team",
@@ -276,7 +282,8 @@
                 "Store from scratch from a Figma design.",
                 "Worked with the project manager, the designer, and a second developer."
             ],
-            href: "https://clixo.com/"
+            href: "https://clixo.com/",
+            page: "/work/clixo/"
         },
         gloves: {
             kicker: "Redesign · Figma · subscriptions",
@@ -286,17 +293,19 @@
                 "Redesign of the live store from a Figma design.",
                 "Subscriptions through an app."
             ],
-            href: "https://www.glovesinabottle.com/"
+            href: "https://www.glovesinabottle.com/",
+            page: "/work/gloves-in-a-bottle/"
         },
         lila: {
             kicker: "Free theme · custom design · subscriptions",
             title: "The Lila Code",
-            meta: "USA · artist's site · ongoing",
+            meta: "USA · artist's site",
             points: [
                 "An artist's site on a free theme.",
                 "Design from the client's references, plus subscriptions."
             ],
-            href: "https://thelilacode.com/"
+            href: "https://thelilacode.com/",
+            page: "/work/the-lila-code/"
         }
     };
 
@@ -305,6 +314,8 @@
         caseTitle.textContent = data.title;
         caseMeta.textContent = data.meta;
         caseLink.href = data.href;
+        casePage.hidden = !data.page;
+        if (data.page) casePage.href = data.page;
 
         caseMetrics.replaceChildren();
         if (data.metrics && data.metrics.length) {

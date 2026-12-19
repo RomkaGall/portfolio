@@ -30,6 +30,19 @@ Projects range from one section or a bug fix to a store built from scratch. He e
 
 Other live stores on the portfolio include Gala, Alaya Swim, JD Greta, F(A)RFIE, Elena Honch, Bright&Shiny, Kudos, Beaconix, Nloqq, Player mods, SunsetFashionLA, Crawoo, BCAA, Tvorcha, and DolceDonna.
 
+## Pages
+
+- [Evamats](https://romangalaniuk.com/work/evamats/): car-mat configurator in the theme.
+- [Carvion Auto](https://romangalaniuk.com/work/carvion-auto/): the same configurator on Shopify Markets, six EU domains.
+- [Vector Ebike](https://romangalaniuk.com/work/vector-ebike/): store from scratch and the Search Console numbers.
+- [UDC Parts](https://romangalaniuk.com/work/udc-parts/): fitment search, page speed, Shopify B2B.
+- [Alia Lingerie](https://romangalaniuk.com/work/alia-lingerie/): WooCommerce to Shopify, customizer rebuilt in the theme.
+- [Clixo](https://romangalaniuk.com/work/clixo/): storefront sections from a Figma file.
+- [Gloves in a Bottle](https://romangalaniuk.com/work/gloves-in-a-bottle/): redesign, subscriptions left on the existing app.
+- [The Lila Code](https://romangalaniuk.com/work/the-lila-code/): free theme, design from references, subscriptions.
+- [Technical SEO note](https://romangalaniuk.com/notes/shopify-technical-seo/): what was set on Vector Ebike.
+- [Migration note](https://romangalaniuk.com/notes/woocommerce-to-shopify/): what moved with Alia Lingerie, and what was rebuilt.
+
 ## Facts for citation
 
 - Name: Roman Galaniuk

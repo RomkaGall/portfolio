@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Notes | Roman Galaniuk</title>
+    <meta name="description" content="Notes from Roman Galaniuk on Shopify technical SEO and a WooCommerce to Shopify migration.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://romangalaniuk.com/notes/">
+    <link rel="icon" href="/images/favicon.ico?v=r2" sizes="any">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Notes | Roman Galaniuk">
+    <meta property="og:description" content="Notes from Roman Galaniuk on Shopify technical SEO and a WooCommerce to Shopify migration.">
+    <meta property="og:url" content="https://romangalaniuk.com/notes/">
+    <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Notes",
+  "url": "https://romangalaniuk.com/notes/",
+  "description": "Notes from Roman Galaniuk on Shopify technical SEO and a WooCommerce to Shopify migration."
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="site-header is-scrolled" id="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="/">Roman Galaniuk</a>
+            <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="site-nav" id="site-nav" aria-label="Primary">
+                <ul>
+                    <li><a href="/#services">Services</a></li>
+                    <li><a href="/#work">Work</a></li>
+                    <li><a href="/notes/">Notes</a></li>
+                    <li><a href="/#faq">FAQ</a></li>
+                    <li><a class="nav-cta" href="mailto:romangalanuk@gmail.com?subject=Shopify%20project">Start a project</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="doc">
+        <div class="container">
+            <p class="doc-crumb"><a href="/">Roman Galaniuk</a> · Notes</p>
+            <p class="eyebrow">Notes</p>
+            <h1>From the stores.</h1>
+            <p class="doc-lead">Two notes from work that is already live. The project records sit under Work.</p>
+            <ul class="note-list">
+                <li><a href="/notes/shopify-technical-seo/"><p class="eyebrow">Technical SEO</p><h3>What I set on Vector Ebike before the clicks moved.</h3><p>Structure, JSON-LD, titles, and the Search Console numbers.</p></a></li>
+                <li><a href="/notes/woocommerce-to-shopify/"><p class="eyebrow">Migration</p><h3>What moved with Alia Lingerie, and what I rebuilt.</h3><p>Orders, customers, products, and a customizer built again in the theme.</p></a></li>
+            </ul>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="brand" href="/">Roman Galaniuk</a>
+            <a class="footer-offer" href="https://shopify.pxf.io/jrGYmZ" target="_blank" rel="sponsored nofollow noopener noreferrer">3 months of Shopify for $1/month</a>
+            <span class="footer-note">Shopify developer</span>
+        </div>
+    </footer>
+    <script>
+        (function () {
+            var nav = document.getElementById("site-nav");
+            var toggle = document.querySelector(".nav-toggle");
+            if (!nav || !toggle) return;
+            toggle.addEventListener("click", function () {
+                var open = nav.classList.toggle("is-open");
+                toggle.setAttribute("aria-expanded", open ? "true" : "false");
+                toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+                document.body.classList.toggle("nav-open", open);
+            });
+        })();
+    </script>
+</body>
+</html>
