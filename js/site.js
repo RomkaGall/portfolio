@@ -24,10 +24,9 @@
 
         function setCollapsedHeight() {
             if (!workBoard.classList.contains("is-collapsed") || workCards.length < 12) return;
-            var boardTop = workBoard.getBoundingClientRect().top;
-            var tenthBottom = workCards[9].getBoundingClientRect().bottom;
-            var peek = workCards[10].getBoundingClientRect().height * 0.28;
-            workBoard.style.maxHeight = Math.round(tenthBottom - boardTop + peek) + "px";
+            workBoard.scrollTop = 0;
+            var peek = workCards[10].offsetHeight * 0.28;
+            workBoard.style.maxHeight = Math.round(workCards[9].offsetTop + workCards[9].offsetHeight + peek) + "px";
             workMore.parentElement.style.height = Math.max(88, Math.round(peek)) + "px";
         }
 
