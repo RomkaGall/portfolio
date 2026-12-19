@@ -1,12 +1,12 @@
 # Roman Galaniuk
 
-> Roman Galaniuk is a freelance Shopify developer in Odesa, Ukraine. He builds themes from Figma, product configurators, fitment search, and technical SEO, and migrates stores from WooCommerce to Shopify. Web since 2018, Shopify since 2020. English, Ukrainian, and Russian.
+> Roman Galaniuk is a freelance Shopify developer in Odesa, Ukraine. He builds themes from Figma, product configurators, fitment search, and technical SEO, and migrates stores from WooCommerce to Shopify. Web since 2018, Shopify since 2020. 150+ client projects, from small fixes to full stores. 23 live stores are on the portfolio. English, Ukrainian, and Russian.
 
 Portfolio: https://romangalaniuk.com/
 Email: romangalanuk@gmail.com
 Reviews: https://freelancehunt.com/freelancer/RomanGalaniuk.html (5.0 from 30 reviews)
 
-Send a store URL. He replies within 24 hours with a free site analysis and an estimate. The fixes themselves are paid work.
+Send a store URL, your email, and what needs to change. He replies within 24 hours with a free site analysis and an estimate. The fixes themselves are paid work.
 
 ## Services
 
@@ -20,29 +20,29 @@ Send a store URL. He replies within 24 hours with a free site analysis and an es
 
 ## Cases
 
-- [Evamats](https://romangalaniuk.com/work/evamats/): custom theme and in-theme car-mat configurator.
-- [Carvion Auto](https://romangalaniuk.com/work/carvion-auto/): theme from Figma, configurator, car-model search, Shopify Markets on .de, .cz, .it, .es, .fr, .lv.
-- [Vector Ebike](https://romangalaniuk.com/work/vector-ebike/): electric motorcycles, Germany, built from scratch. Google Search Console, Nov 2025–Oct 2026: 50 to 1,050 clicks/month and 1,000 to 35,000 impressions/month.
+- [Evamats](https://romangalaniuk.com/work/evamats/): custom theme and in-theme car-mat configurator. The same configurator is live on Carvion across six EU markets.
+- [Carvion Auto](https://romangalaniuk.com/work/carvion-auto/): live in six EU markets. Theme from Figma, configurator, car-model search, Shopify Markets on .de, .cz, .it, .es, .fr, .lv.
+- [Vector Ebike](https://romangalaniuk.com/work/vector-ebike/): electric motorcycles, Germany, built from scratch. Google Search Console, Nov 2025–Oct 2026: 50 to 1,050 clicks/month and 1,000 to 35,000 impressions/month. Over 16 months, excluding the brand query “Vector”: 69.7K clicks. The store also runs in English, German, and nine more European languages.
 - [UDC Parts](https://romangalaniuk.com/work/udc-parts/): built from scratch from Figma. Garden and small-engine parts, search by part brand and model. SEO work included JSON-LD, redirects, and meta templates. Mobile PageSpeed 40 to 75–80.
 - [Alia Lingerie](https://romangalaniuk.com/work/alia-lingerie/): WooCommerce to Shopify, customizer rebuilt in the theme.
 - [Clixo](https://romangalaniuk.com/work/clixo/): storefront sections from Figma as part of a team.
 - [Gloves in a Bottle](https://romangalaniuk.com/work/gloves-in-a-bottle/): live-store redesign from Figma, existing subscription app kept.
 - [The Lila Code](https://romangalaniuk.com/work/the-lila-code/): free theme, client references, subscriptions.
-- [Gala](https://romangalaniuk.com/work/gala/): luxury fashion boutique in Dubai.
-- [Alaya Swim](https://romangalaniuk.com/work/alaya-swim/): tan-through swimwear.
-- [JD Greta](https://romangalaniuk.com/work/jd-greta/): kitchen furniture in the UK.
-- [F(A)RFIE](https://romangalaniuk.com/work/farfie/): Ukrainian streetwear.
-- [Elena Honch](https://romangalaniuk.com/work/elena-honch/): personalized wedding gifts.
-- [Bright&Shiny](https://romangalaniuk.com/work/bright-and-shiny/): made-to-order latex, vinyl, and spandex clothing.
-- [Kudos](https://romangalaniuk.com/work/kudos/): stream overlay packages.
-- [Beaconix](https://romangalaniuk.com/work/beaconix/): compact festival flashlight.
-- [Nloqq](https://romangalaniuk.com/work/nloqq/): in-game promo codes and gift cards.
-- [Player mods](https://romangalaniuk.com/work/player-mods/): custom rebuilt iPod Classic players.
-- [SunsetFashionLA](https://romangalaniuk.com/work/sunset-fashion-la/): women’s fashion store.
-- [Crawoo](https://romangalaniuk.com/work/crawoo/): custom wooden decor and gifts.
-- [BCAA](https://romangalaniuk.com/work/bcaa/): sports nutrition store in Ukraine.
-- [Tvorcha](https://romangalaniuk.com/work/tvorcha/): craft and scrapbooking supplies in Ukraine.
-- [DolceDonna](https://romangalaniuk.com/work/dolce-donna/): designer women’s clothing by Elena Golets.
+- [Gala](https://romangalaniuk.com/work/gala/): live Shopify storefront.
+- [Alaya Swim](https://romangalaniuk.com/work/alaya-swim/): live Shopify storefront.
+- [JD Greta](https://romangalaniuk.com/work/jd-greta/): live Shopify storefront.
+- [F(A)RFIE](https://romangalaniuk.com/work/farfie/): live Shopify storefront.
+- [Elena Honch](https://romangalaniuk.com/work/elena-honch/): live Shopify storefront.
+- [Bright&Shiny](https://romangalaniuk.com/work/bright-and-shiny/): live Shopify storefront.
+- [Kudos](https://romangalaniuk.com/work/kudos/): live Shopify storefront.
+- [Beaconix](https://romangalaniuk.com/work/beaconix/): live Shopify storefront.
+- [Nloqq](https://romangalaniuk.com/work/nloqq/): live Shopify storefront.
+- [Player mods](https://romangalaniuk.com/work/player-mods/): live Shopify storefront.
+- [SunsetFashionLA](https://romangalaniuk.com/work/sunset-fashion-la/): live Shopify storefront.
+- [Crawoo](https://romangalaniuk.com/work/crawoo/): live Shopify storefront.
+- [BCAA](https://romangalaniuk.com/work/bcaa/): live Shopify storefront.
+- [Tvorcha](https://romangalaniuk.com/work/tvorcha/): live Shopify storefront.
+- [DolceDonna](https://romangalaniuk.com/work/dolce-donna/): live Shopify storefront.
 
 ## Notes
 

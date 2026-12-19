@@ -10,14 +10,20 @@
   <link rel="icon" href="/images/favicon.ico?v=r3" sizes="any">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png?v=r3">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Roman Galaniuk">
   <meta property="og:title" content="Evamats Shopify Car Mat Configurator | Roman Galaniuk">
   <meta property="og:description" content="How I built a Shopify theme and car mat configurator for Evamats, with a preview of the buyer’s choices before they add the mat to cart.">
   <meta property="og:url" content="https://romangalaniuk.com/work/evamats/">
   <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Roman Galaniuk, Shopify developer">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=cards5">
+  <link rel="stylesheet" href="/css/style.css?v=hover1">
 </head>
 <body><header class="site-header">
   <div class="wrap header-inner">
@@ -29,7 +35,7 @@
         <li><a href="/#work" aria-current="page">Work</a></li>
         <li><a href="/studios/">Studios</a></li>
         <li><a href="/notes/">Notes</a></li>
-        <li><a href="mailto:romangalanuk@gmail.com?subject=Store%20URL&body=Store%20URL%3A%0A" class="nav-cta">Email your store URL</a></li>
+        <li><a href="#contact" class="nav-cta">Send your store URL</a></li>
       </ul>
     </nav>
   </div>
@@ -40,22 +46,36 @@
      <section><h2>Why an app didn’t fit</h2><p>Evamats sells EVA car mats in Poland. Buyers needed to choose a car model, mat type, color, and edging. No app covered the rules for those choices.</p></section>
      <section><h2>What I built</h2><p>I built a custom Shopify theme and put the configurator in the theme. Buyers select their options and see what the mat will look like before adding it to cart.</p>
      <figure class="figure"><img src="/images/evamats_2.webp" width="1417" height="989" alt="Evamats configurator showing car model, mat type, color, and edging options beside the mat preview"></figure></section>
-     <section><h2>What the buyer can do</h2><p>The buyer picks the car model, mat type, color, and edging. The preview updates before the mat goes into the cart. That option logic lived in the theme, because no app covered it.</p>
-     <p>I reused the configurator for the same client on <a class="inline-link" href="/work/carvion-auto/">Carvion Auto</a>. See <a class="inline-link" href="/services/shopify-product-configurator/">how I scope a product configurator</a>.</p>
-     <p class="live-link"><a class="btn btn-ghost" href="https://evamats.pl/">evamats.pl</a></p></section><section class="cta-box">
+     <section><h2>What went live</h2><p>The configurator is live on evamats.pl. The buyer picks the car model, mat type, color, and edging, and sees the mat before it goes into the cart. That option logic lived in the theme, because no app covered it.</p>
+     <p>I reused the same configurator for the same client on <a class="inline-link" href="/work/carvion-auto/">Carvion Auto</a>, which is live in six EU markets. See <a class="inline-link" href="/services/shopify-product-configurator/">how I scope a product configurator</a>.</p>
+     <p class="live-link"><a class="btn btn-ghost" href="https://evamats.pl/">evamats.pl</a></p></section><section class="cta-box" id="contact">
   <h2>Send your store URL</h2>
-  <p class="offer">Send your store URL. I’ll reply within 24 hours with a free site analysis and an estimate.</p>
-  <p class="cta-row"><a class="btn" href="mailto:romangalanuk@gmail.com?subject=Store%20URL&body=Store%20URL%3A%0A">Email me your store URL</a></p>
+  <p class="offer">I’ll reply within 24 hours with a free site analysis and an estimate.</p>
+  <p class="contact-email">Email: <button class="email-copy" type="button">romangalanuk@gmail.com</button></p>
+  <form class="contact-form" action="https://formspree.io/f/mdezwnko" method="POST">
+    <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label>Store URL
+      <input name="store" type="text" inputmode="url" autocomplete="url" required placeholder="https://yourstore.com">
+    </label>
+    <label>Your email
+      <input name="email" type="email" autocomplete="email" required placeholder="you@store.com">
+    </label>
+    <label>What needs to change
+      <textarea name="change" rows="4" required placeholder="Slow pages, a missing feature, or a theme change"></textarea>
+    </label>
+    <button class="btn" type="submit">Send</button>
+    <p class="form-status" role="status" hidden></p>
+  </form>
 </section></div>
 </div></main><footer class="site-footer">
   <div class="wrap footer-inner">
     <span>Roman Galaniuk</span>
     <span>Shopify developer in Odesa</span>
     <a href="/notes/">Notes</a>
-    <a href="mailto:romangalanuk@gmail.com?subject=Store%20URL&body=Store%20URL%3A%0A">Email</a>
+    <button class="email-copy" type="button">romangalanuk@gmail.com</button>
   </div>
 </footer>
-<div class="dock"><a class="btn" href="mailto:romangalanuk@gmail.com?subject=Store%20URL&body=Store%20URL%3A%0A">Email your store URL</a></div>
-<script src="/js/site.js"></script>
+<div class="dock"><a class="btn" href="#contact">Send your store URL</a></div>
+<script src="/js/site.js?v=formspree1"></script>
 </body>
 </html>

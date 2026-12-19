@@ -10,14 +10,20 @@
   <link rel="icon" href="/images/favicon.ico?v=r3" sizes="any">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png?v=r3">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Roman Galaniuk">
   <meta property="og:title" content="Shopify Speed Optimization Service | Roman Galaniuk">
   <meta property="og:description" content="Find out what slows down your Shopify pages. Agree on what to test, what can change, and how to compare before-and-after results.">
   <meta property="og:url" content="https://romangalaniuk.com/services/shopify-speed-optimization/">
   <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Roman Galaniuk, Shopify developer">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=cards5">
+  <link rel="stylesheet" href="/css/style.css?v=hover1">
 </head>
 <body><header class="site-header">
   <div class="wrap header-inner">
@@ -29,7 +35,7 @@
         <li><a href="/#work">Work</a></li>
         <li><a href="/studios/">Studios</a></li>
         <li><a href="/notes/">Notes</a></li>
-        <li><a href="mailto:romangalanuk@gmail.com?subject=Store%20URL&body=Store%20URL%3A%0A" class="nav-cta">Email your store URL</a></li>
+        <li><a href="#contact" class="nav-cta">Send your store URL</a></li>
       </ul>
     </nav>
   </div>
@@ -40,20 +46,34 @@
      <section><h2>Pick the pages to measure</h2><p>Start with the URLs shoppers use and where the wait is noticeable. We’ll agree which pages to test and record how we tested them.</p></section>
      <section><h2>Decide what can change</h2><p>We’ll check what each page loads, including fonts, images, and app scripts. Then we’ll agree which changes are in scope and what must keep working.</p></section>
      <section><h2>Compare like with like</h2><p>Review the changes on a preview theme. For before-and-after measurements, use comparable pages and test conditions. The estimate covers the agreed work, not a promised score.</p>
-     <p><a class="inline-link" href="/work/udc-parts/">See the mobile PageSpeed result for UDC Parts</a>.</p></section><section class="cta-box">
+     <p><a class="inline-link" href="/work/udc-parts/">See the mobile PageSpeed result for UDC Parts</a>.</p></section><section class="cta-box" id="contact">
   <h2>Send your store URL</h2>
-  <p class="offer">Send your store URL. I’ll reply within 24 hours with a free site analysis and an estimate.</p>
-  <p class="cta-row"><a class="btn" href="mailto:romangalanuk@gmail.com?subject=Store%20URL&body=Store%20URL%3A%0A">Email me your store URL</a></p>
+  <p class="offer">I’ll reply within 24 hours with a free site analysis and an estimate.</p>
+  <p class="contact-email">Email: <button class="email-copy" type="button">romangalanuk@gmail.com</button></p>
+  <form class="contact-form" action="https://formspree.io/f/mdezwnko" method="POST">
+    <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label>Store URL
+      <input name="store" type="text" inputmode="url" autocomplete="url" required placeholder="https://yourstore.com">
+    </label>
+    <label>Your email
+      <input name="email" type="email" autocomplete="email" required placeholder="you@store.com">
+    </label>
+    <label>What needs to change
+      <textarea name="change" rows="4" required placeholder="Slow pages, a missing feature, or a theme change"></textarea>
+    </label>
+    <button class="btn" type="submit">Send</button>
+    <p class="form-status" role="status" hidden></p>
+  </form>
 </section></div>
 </div></main><footer class="site-footer">
   <div class="wrap footer-inner">
     <span>Roman Galaniuk</span>
     <span>Shopify developer in Odesa</span>
     <a href="/notes/">Notes</a>
-    <a href="mailto:romangalanuk@gmail.com?subject=Store%20URL&body=Store%20URL%3A%0A">Email</a>
+    <button class="email-copy" type="button">romangalanuk@gmail.com</button>
   </div>
 </footer>
-<div class="dock"><a class="btn" href="mailto:romangalanuk@gmail.com?subject=Store%20URL&body=Store%20URL%3A%0A">Email your store URL</a></div>
-<script src="/js/site.js"></script>
+<div class="dock"><a class="btn" href="#contact">Send your store URL</a></div>
+<script src="/js/site.js?v=formspree1"></script>
 </body>
 </html>

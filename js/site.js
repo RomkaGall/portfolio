@@ -1,4 +1,94 @@
 (function () {
+    var emailAddress = "romangalanuk@gmail.com";
+
+    function copyText(value) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            return navigator.clipboard.writeText(value);
+        }
+        return new Promise(function (resolve, reject) {
+            var area = document.createElement("textarea");
+            area.value = value;
+            area.setAttribute("readonly", "");
+            area.style.position = "fixed";
+            area.style.left = "-9999px";
+            document.body.appendChild(area);
+            area.select();
+            try {
+                document.execCommand("copy") ? resolve() : reject();
+            } catch (error) {
+                reject(error);
+            }
+            document.body.removeChild(area);
+        });
+    }
+
+    document.querySelectorAll(".email-copy").forEach(function (button) {
+        button.addEventListener("click", function () {
+            copyText(emailAddress).then(function () {
+                var original = button.getAttribute("data-label") || button.textContent;
+                button.setAttribute("data-label", original);
+                button.textContent = "Copied";
+                window.setTimeout(function () {
+                    button.textContent = original;
+                }, 1600);
+            });
+        });
+    });
+
+    document.querySelectorAll(".contact-form").forEach(function (form) {
+        var status = form.querySelector(".form-status");
+        var button = form.querySelector('button[type="submit"]');
+
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+            var store = form.store.value.trim();
+            var email = form.email.value.trim();
+            var change = form.change.value.trim();
+            if (!store || !email || !change) {
+                form.reportValidity();
+                return;
+            }
+            if (!/^https?:\/\//i.test(store)) store = "https://" + store;
+
+            status.hidden = false;
+            status.classList.remove("is-error");
+            status.textContent = "Sending…";
+            button.disabled = true;
+
+            fetch("https://formspree.io/f/mdezwnko", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                    Accept: "application/json"
+                },
+                body: JSON.stringify({
+                    store: store,
+                    email: email,
+                    change: change,
+                    _replyto: email,
+                    _subject: "Store analysis request",
+                    _gotcha: form._gotcha ? form._gotcha.value : ""
+                })
+            }).then(function (response) {
+                return response.json().then(function (data) {
+                    return { ok: response.ok, data: data };
+                });
+            }).then(function (result) {
+                var success = result.ok && result.data && result.data.ok !== false && !result.data.error;
+                if (!success) {
+                    throw new Error("send failed");
+                }
+                form.reset();
+                status.textContent = "Sent. I’ll reply within 24 hours.";
+            }).catch(function () {
+                status.classList.add("is-error");
+                status.textContent = "The form did not send. Write to " + emailAddress + ".";
+            }).then(function () {
+                button.disabled = false;
+            });
+        });
+    });
+
     var toggle = document.querySelector(".nav-toggle");
     var nav = document.getElementById("site-nav");
     if (toggle && nav) {
@@ -73,6 +163,8 @@
         ".case",
         ".steps li",
         ".studio-band",
+        ".quote",
+        ".faq details",
         ".close",
         ".cta-box",
         ".doc h1",
