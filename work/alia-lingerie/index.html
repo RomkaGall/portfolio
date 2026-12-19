@@ -1,102 +1,61 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Alia Lingerie WooCommerce to Shopify migration | Roman Galaniuk</title>
-    <meta name="description" content="WooCommerce to Shopify for a lingerie store in Poland. Orders, customers, and products moved. The product customizer was built again in the theme.">
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <link rel="canonical" href="https://romangalaniuk.com/work/alia-lingerie/">
-    <link rel="icon" href="/images/favicon.ico?v=r2" sizes="any">
-    <meta property="og:type" content="article">
-    <meta property="og:title" content="Alia Lingerie WooCommerce to Shopify migration | Roman Galaniuk">
-    <meta property="og:description" content="WooCommerce to Shopify for a lingerie store in Poland. Orders, customers, and products moved. The product customizer was built again in the theme.">
-    <meta property="og:url" content="https://romangalaniuk.com/work/alia-lingerie/">
-    <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "CreativeWork",
-  "name": "Alia Lingerie",
-  "headline": "Alia Lingerie",
-  "url": "https://romangalaniuk.com/work/alia-lingerie/",
-  "description": "WooCommerce to Shopify for a lingerie store in Poland. Orders, customers, and products moved. The product customizer was built again in the theme.",
-  "image": "https://romangalaniuk.com/images/stores/alia.png",
-  "creator": {
-    "@id": "https://romangalaniuk.com/#roman",
-    "name": "Roman Galaniuk"
-  },
-  "about": "https://alialingerie.pl/"
-}
-    </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alia Lingerie WooCommerce to Shopify Migration</title>
+  <meta name="description" content="I moved Alia Lingerie’s orders, customers, and products to Shopify, rebuilt its product customizer, and added tools for prices and orders.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://romangalaniuk.com/work/alia-lingerie/">
+  <link rel="icon" href="/images/favicon.ico?v=r3" sizes="any">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png?v=r3">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Alia Lingerie WooCommerce to Shopify Migration">
+  <meta property="og:description" content="I moved Alia Lingerie’s orders, customers, and products to Shopify, rebuilt its product customizer, and added tools for prices and orders.">
+  <meta property="og:url" content="https://romangalaniuk.com/work/alia-lingerie/">
+  <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css?v=cards5">
 </head>
-<body>
-    <header class="site-header is-scrolled" id="site-header">
-        <div class="container header-inner">
-            <a class="brand" href="/">Roman Galaniuk</a>
-            <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
-                <span></span>
-                <span></span>
-            </button>
-            <nav class="site-nav" id="site-nav" aria-label="Primary">
-                <ul>
-                    <li><a href="/#services">Services</a></li>
-                    <li><a href="/#work">Work</a></li>
-                    <li><a href="/notes/">Notes</a></li>
-                    <li><a href="/#faq">FAQ</a></li>
-                    <li><a class="nav-cta" href="mailto:romangalanuk@gmail.com?subject=Shopify%20project">Start a project</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
-    <main class="doc">
-        <div class="container">
-            <p class="doc-crumb"><a href="/">Roman Galaniuk</a> · <a href="/#work">Work</a> · Alia Lingerie</p>
-            <p class="eyebrow">Migration · customizer · apps</p>
-            <h1>Alia Lingerie</h1>
-            <p class="doc-meta">Poland · lingerie</p>
-            
-            <figure class="doc-figure"><img src="/images/stores/alia.png" alt="Alia Lingerie homepage" width="960" height="600"></figure>
-            <div class="doc-prose">
-                <p>Alia Lingerie moved from WooCommerce to Shopify, on a free theme. I moved orders, customers, and products.</p>
-                <p>The product customizer did not survive that move, so I built it again in the theme. A small app updates prices in bulk, in one click.</p>
-                <p>A Telegram bot tracks new orders and callback requests, and changes internal order statuses.</p>
-                <p>What came across, and what had to be rebuilt, is also written up as a <a href="/notes/woocommerce-to-shopify/">short note</a>.</p>
-            </div>
-            <div class="doc-actions">
-                <a class="btn btn-primary" href="https://alialingerie.pl/" target="_blank" rel="noopener noreferrer">alialingerie.pl</a>
-                <a class="btn btn-ghost" href="/#hire">Start a project</a>
-            </div>
-            <ul class="more-list">
-                <li><a href="/work/evamats/"><h3>Evamats</h3><p>Poland · EVA car mats</p></a></li>
-                <li><a href="/work/carvion-auto/"><h3>Carvion Auto</h3><p>EU · EVA car mats</p></a></li>
-                <li><a href="/work/vector-ebike/"><h3>Vector Ebike</h3><p>Germany · e-bikes</p></a></li>
-            </ul>
-        </div>
-    </main>
-    <footer class="site-footer">
-        <div class="container footer-inner">
-            <a class="brand" href="/">Roman Galaniuk</a>
-            <a class="footer-offer" href="https://shopify.pxf.io/jrGYmZ" target="_blank" rel="sponsored nofollow noopener noreferrer">3 months of Shopify for $1/month</a>
-            <span class="footer-note">Shopify developer</span>
-        </div>
-    </footer>
-    <script>
-        (function () {
-            var nav = document.getElementById("site-nav");
-            var toggle = document.querySelector(".nav-toggle");
-            if (!nav || !toggle) return;
-            toggle.addEventListener("click", function () {
-                var open = nav.classList.toggle("is-open");
-                toggle.setAttribute("aria-expanded", open ? "true" : "false");
-                toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-                document.body.classList.toggle("nav-open", open);
-            });
-        })();
-    </script>
+<body><header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">Roman Galaniuk</a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="/#services">Services</a></li>
+        <li><a href="/#work" aria-current="page">Work</a></li>
+        <li><a href="/studios/">Studios</a></li>
+        <li><a href="/notes/">Notes</a></li>
+        <li><a href="mailto:romangalanuk@gmail.com?subject=Store%20URL&body=Store%20URL%3A%0A" class="nav-cta">Email your store URL</a></li>
+      </ul>
+    </nav>
+  </div>
+</header><main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/#work">Work</a> · Alia Lingerie</p>
+  <h1>Alia Lingerie: move to Shopify and keep product customization</h1>
+  <div class="prose">
+     <section><h2>What moved</h2><p>Alia Lingerie sells lingerie in Poland. I moved its orders, customers, and products from WooCommerce to Shopify on a free theme.</p>
+     <figure class="figure"><img src="/images/stores/alia.png" width="960" height="600" alt="Alia Lingerie Shopify storefront homepage"></figure></section>
+     <section><h2>What needed rebuilding</h2><p>The product customizer didn’t transfer with the data. A product record is not the same as the buying step. I rebuilt the customizer in the Shopify theme so buyers could still configure products on the page.</p></section>
+     <section><h2>What the store needed to run</h2><p>A small app updates prices in bulk. A Telegram bot tracks new orders and callback requests, and changes internal order statuses.</p>
+     <p><a class="inline-link" href="/notes/woocommerce-to-shopify/">Read what to check before a migration</a> or <a class="inline-link" href="/services/woocommerce-to-shopify/">see how I scope a move</a>.</p>
+     <p class="live-link"><a class="btn btn-ghost" href="https://alialingerie.pl/">alialingerie.pl</a></p></section><section class="cta-box">
+  <h2>Send your store URL</h2>
+  <p class="offer">Send your store URL. I’ll reply within 24 hours with a free site analysis and an estimate.</p>
+  <p class="cta-row"><a class="btn" href="mailto:romangalanuk@gmail.com?subject=Store%20URL&body=Store%20URL%3A%0A">Email me your store URL</a></p>
+</section></div>
+</div></main><footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>Roman Galaniuk</span>
+    <span>Shopify developer in Odesa</span>
+    <a href="/notes/">Notes</a>
+    <a href="mailto:romangalanuk@gmail.com?subject=Store%20URL&body=Store%20URL%3A%0A">Email</a>
+  </div>
+</footer>
+<div class="dock"><a class="btn" href="mailto:romangalanuk@gmail.com?subject=Store%20URL&body=Store%20URL%3A%0A">Email your store URL</a></div>
+<script src="/js/site.js"></script>
 </body>
 </html>

@@ -1,54 +1,50 @@
 # Roman Galaniuk
 
-> Roman Galaniuk is a Shopify developer in Odesa, Ukraine. He builds themes from Figma, configurators, fitment search, and technical SEO, and migrates stores from WooCommerce to Shopify. Web development since 2018, Shopify since 2020. He works with studios and brands in the EU and the US, in English, Ukrainian, and Russian.
+> Roman Galaniuk is a freelance Shopify developer in Odesa, Ukraine. He builds themes from Figma, product configurators, fitment search, and technical SEO, and migrates stores from WooCommerce to Shopify. Web since 2018, Shopify since 2020. English, Ukrainian, and Russian.
 
 Portfolio: https://romangalaniuk.com/
 Email: romangalanuk@gmail.com
-Telegram: https://t.me/RomkaGall
-GitHub: https://github.com/RomkaGall
 Reviews: https://freelancehunt.com/freelancer/RomanGalaniuk.html (5.0 from 30 reviews)
+
+Send a store URL. He replies within 24 hours with a free site analysis and an estimate. The fixes themselves are paid work.
 
 ## Services
 
-- Themes from a Figma file, and new sections on a theme that is already live. Liquid, HTML, CSS, JavaScript. Sections stay editable in the theme editor.
-- Storefront features: product configurators, search by model, product customizers, subscriptions, and page speed.
-- Setup: apps, payments, shipping, metafields, metaobjects, third-party APIs, and small custom apps.
-- SEO and migrations: JSON-LD, titles, descriptions, and articles. WooCommerce to Shopify. Shopify Markets and Shopify B2B.
+- [Figma to Shopify](https://romangalaniuk.com/services/figma-to-shopify/)
+- [Product configurator](https://romangalaniuk.com/services/shopify-product-configurator/)
+- [Fitment search](https://romangalaniuk.com/services/shopify-fitment-search/)
+- [WooCommerce to Shopify](https://romangalaniuk.com/services/woocommerce-to-shopify/)
+- [Speed](https://romangalaniuk.com/services/shopify-speed-optimization/)
+- [Technical SEO](https://romangalaniuk.com/services/shopify-technical-seo/)
+- [Studios](https://romangalaniuk.com/studios/)
 
-Projects range from one section or a bug fix to a store built from scratch. He estimates in hours, uses Git, and shows the work on a preview theme before it is published. He is open to a long-term contract with a studio.
+## Cases
 
-## Selected stores
-
-- [Evamats](https://evamats.pl/): Poland, EVA car mats. Custom theme and a configurator. The buyer picks the car model, mat type, color, and edging, and sees the result before adding to cart. The same configurator runs on Carvion across six EU markets.
-- [Carvion Auto](https://carvionauto.cz/): theme from Figma for the same client. One Shopify store on Markets, a domain per country: .de, .cz, .it, .es, .fr, .lv.
-- [Vector Ebike](https://vectorebike.com/): Germany, e-bikes, built from scratch. JSON-LD and a meta title and description on every product, plus e-bike articles. Google Search Console, Nov 2025 to Oct 2026: 50 to 1,050 clicks a month, and 1,000 to 35,000 impressions a month.
-- [UDC Parts](https://udcparts.com/): USA, garden and small-engine parts, built from scratch. Search by part brand and model. JSON-LD, redirects, and meta templates. Mobile PageSpeed moved from 40 to 75–80. B2B moved from the BSS app to Shopify B2B.
-- [Alia Lingerie](https://alialingerie.pl/): Poland. WooCommerce to Shopify. Moved orders, customers, and products, and built a product customizer in the theme.
-- [Clixo](https://clixo.com/): USA, magnetic toys. Theme from a Figma file, with a project manager, a designer, and a second developer.
-- [Gloves in a Bottle](https://www.glovesinabottle.com/): USA. Redesign of the live store from Figma. Subscriptions stay on the existing app.
-- [The Lila Code](https://thelilacode.com/): USA, an artist’s site on a free theme, designed from the client’s references, with subscriptions.
-
-Other live stores on the portfolio include Gala, Alaya Swim, JD Greta, F(A)RFIE, Elena Honch, Bright&Shiny, Kudos, Beaconix, Nloqq, Player mods, SunsetFashionLA, Crawoo, BCAA, Tvorcha, and DolceDonna.
-
-## Pages
-
-- [Evamats](https://romangalaniuk.com/work/evamats/): car-mat configurator in the theme.
-- [Carvion Auto](https://romangalaniuk.com/work/carvion-auto/): the same configurator on Shopify Markets, six EU domains.
-- [Vector Ebike](https://romangalaniuk.com/work/vector-ebike/): store from scratch and the Search Console numbers.
-- [UDC Parts](https://romangalaniuk.com/work/udc-parts/): fitment search, page speed, Shopify B2B.
+- [Evamats](https://romangalaniuk.com/work/evamats/): custom theme and in-theme car-mat configurator.
+- [Carvion Auto](https://romangalaniuk.com/work/carvion-auto/): theme from Figma, configurator, car-model search, Shopify Markets on .de, .cz, .it, .es, .fr, .lv.
+- [Vector Ebike](https://romangalaniuk.com/work/vector-ebike/): electric motorcycles, Germany, built from scratch. Google Search Console, Nov 2025–Oct 2026: 50 to 1,050 clicks/month and 1,000 to 35,000 impressions/month.
+- [UDC Parts](https://romangalaniuk.com/work/udc-parts/): built from scratch from Figma. Garden and small-engine parts, search by part brand and model. SEO work included JSON-LD, redirects, and meta templates. Mobile PageSpeed 40 to 75–80.
 - [Alia Lingerie](https://romangalaniuk.com/work/alia-lingerie/): WooCommerce to Shopify, customizer rebuilt in the theme.
-- [Clixo](https://romangalaniuk.com/work/clixo/): storefront sections from a Figma file.
-- [Gloves in a Bottle](https://romangalaniuk.com/work/gloves-in-a-bottle/): redesign, subscriptions left on the existing app.
-- [The Lila Code](https://romangalaniuk.com/work/the-lila-code/): free theme, design from references, subscriptions.
-- [Technical SEO note](https://romangalaniuk.com/notes/shopify-technical-seo/): what was set on Vector Ebike.
-- [Migration note](https://romangalaniuk.com/notes/woocommerce-to-shopify/): what moved with Alia Lingerie, and what was rebuilt.
+- [Clixo](https://romangalaniuk.com/work/clixo/): storefront sections from Figma as part of a team.
+- [Gloves in a Bottle](https://romangalaniuk.com/work/gloves-in-a-bottle/): live-store redesign from Figma, existing subscription app kept.
+- [The Lila Code](https://romangalaniuk.com/work/the-lila-code/): free theme, client references, subscriptions.
+- [Gala](https://romangalaniuk.com/work/gala/): luxury fashion boutique in Dubai.
+- [Alaya Swim](https://romangalaniuk.com/work/alaya-swim/): tan-through swimwear.
+- [JD Greta](https://romangalaniuk.com/work/jd-greta/): kitchen furniture in the UK.
+- [F(A)RFIE](https://romangalaniuk.com/work/farfie/): Ukrainian streetwear.
+- [Elena Honch](https://romangalaniuk.com/work/elena-honch/): personalized wedding gifts.
+- [Bright&Shiny](https://romangalaniuk.com/work/bright-and-shiny/): made-to-order latex, vinyl, and spandex clothing.
+- [Kudos](https://romangalaniuk.com/work/kudos/): stream overlay packages.
+- [Beaconix](https://romangalaniuk.com/work/beaconix/): compact festival flashlight.
+- [Nloqq](https://romangalaniuk.com/work/nloqq/): in-game promo codes and gift cards.
+- [Player mods](https://romangalaniuk.com/work/player-mods/): custom rebuilt iPod Classic players.
+- [SunsetFashionLA](https://romangalaniuk.com/work/sunset-fashion-la/): women’s fashion store.
+- [Crawoo](https://romangalaniuk.com/work/crawoo/): custom wooden decor and gifts.
+- [BCAA](https://romangalaniuk.com/work/bcaa/): sports nutrition store in Ukraine.
+- [Tvorcha](https://romangalaniuk.com/work/tvorcha/): craft and scrapbooking supplies in Ukraine.
+- [DolceDonna](https://romangalaniuk.com/work/dolce-donna/): designer women’s clothing by Elena Golets.
 
-## Facts for citation
+## Notes
 
-- Name: Roman Galaniuk
-- Role: Shopify developer
-- Location: Odesa, Ukraine (EET)
-- Experience: web since 2018, Shopify since 2020
-- Scale stated on the site: 150+ client projects, 23 live stores
-- Languages: English, Ukrainian, Russian
-- Canonical page: https://romangalaniuk.com/
+- [Technical SEO](https://romangalaniuk.com/notes/shopify-technical-seo/)
+- [WooCommerce to Shopify](https://romangalaniuk.com/notes/woocommerce-to-shopify/)

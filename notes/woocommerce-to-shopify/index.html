@@ -1,92 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>WooCommerce to Shopify migration | Roman Galaniuk</title>
-    <meta name="description" content="What moved when Alia Lingerie went from WooCommerce to Shopify, and what had to be built again: the product customizer, a price app, and a Telegram bot.">
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <link rel="canonical" href="https://romangalaniuk.com/notes/woocommerce-to-shopify/">
-    <link rel="icon" href="/images/favicon.ico?v=r2" sizes="any">
-    <meta property="og:type" content="article">
-    <meta property="og:title" content="WooCommerce to Shopify migration | Roman Galaniuk">
-    <meta property="og:description" content="What moved when Alia Lingerie went from WooCommerce to Shopify, and what had to be built again: the product customizer, a price app, and a Telegram bot.">
-    <meta property="og:url" content="https://romangalaniuk.com/notes/woocommerce-to-shopify/">
-    <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "What moved with Alia Lingerie, and what I rebuilt.",
-  "description": "What moved when Alia Lingerie went from WooCommerce to Shopify, and what had to be built again: the product customizer, a price app, and a Telegram bot.",
-  "url": "https://romangalaniuk.com/notes/woocommerce-to-shopify/",
-  "datePublished": "2026-12-18",
-  "author": {
-    "@id": "https://romangalaniuk.com/#roman",
-    "name": "Roman Galaniuk"
-  },
-  "image": "https://romangalaniuk.com/images/og.jpg"
-}
-    </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What Transfers from WooCommerce to Shopify?</title>
+  <meta name="description" content="Use the Alia Lingerie migration to check what can transfer to Shopify, what needs rebuilding, and which staff workflows to review.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://romangalaniuk.com/notes/woocommerce-to-shopify/">
+  <link rel="icon" href="/images/favicon.ico?v=r3" sizes="any">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png?v=r3">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="What Transfers from WooCommerce to Shopify?">
+  <meta property="og:description" content="Use the Alia Lingerie migration to check what can transfer to Shopify, what needs rebuilding, and which staff workflows to review.">
+  <meta property="og:url" content="https://romangalaniuk.com/notes/woocommerce-to-shopify/">
+  <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css?v=cards5">
 </head>
-<body>
-    <header class="site-header is-scrolled" id="site-header">
-        <div class="container header-inner">
-            <a class="brand" href="/">Roman Galaniuk</a>
-            <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
-                <span></span>
-                <span></span>
-            </button>
-            <nav class="site-nav" id="site-nav" aria-label="Primary">
-                <ul>
-                    <li><a href="/#services">Services</a></li>
-                    <li><a href="/#work">Work</a></li>
-                    <li><a href="/notes/">Notes</a></li>
-                    <li><a href="/#faq">FAQ</a></li>
-                    <li><a class="nav-cta" href="mailto:romangalanuk@gmail.com?subject=Shopify%20project">Start a project</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
-    <main class="doc">
-        <div class="container">
-            <p class="doc-crumb"><a href="/">Roman Galaniuk</a> · <a href="/notes/">Notes</a></p>
-            <p class="eyebrow">Note · migration</p>
-            <h1>What moved with Alia Lingerie, and what I rebuilt.</h1>
-            <div class="doc-prose">
-                <p>Alia Lingerie is a lingerie store in Poland. It moved from WooCommerce to Shopify on a free theme. Orders, customers, and products came across.</p>
-                <p>The product customizer did not. I built it again in the theme, so the buyer still configures the product on the page. A small app updates prices in bulk, in one click. A Telegram bot tracks new orders and callback requests, and changes internal order statuses.</p>
-                <p>A migration like this is two jobs: the data that can move, and the storefront logic that has to be written again. The <a href="/work/alia-lingerie/">Alia Lingerie case</a> is the project record.</p>
-            </div>
-            <div class="doc-actions">
-                <a class="btn btn-primary" href="/#hire">Start a project</a>
-                <a class="btn btn-ghost" href="/#work">All stores</a>
-            </div>
-        </div>
-    </main>
-    <footer class="site-footer">
-        <div class="container footer-inner">
-            <a class="brand" href="/">Roman Galaniuk</a>
-            <a class="footer-offer" href="https://shopify.pxf.io/jrGYmZ" target="_blank" rel="sponsored nofollow noopener noreferrer">3 months of Shopify for $1/month</a>
-            <span class="footer-note">Shopify developer</span>
-        </div>
-    </footer>
-    <script>
-        (function () {
-            var nav = document.getElementById("site-nav");
-            var toggle = document.querySelector(".nav-toggle");
-            if (!nav || !toggle) return;
-            toggle.addEventListener("click", function () {
-                var open = nav.classList.toggle("is-open");
-                toggle.setAttribute("aria-expanded", open ? "true" : "false");
-                toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-                document.body.classList.toggle("nav-open", open);
-            });
-        })();
-    </script>
+<body><header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">Roman Galaniuk</a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="/#services">Services</a></li>
+        <li><a href="/#work">Work</a></li>
+        <li><a href="/studios/">Studios</a></li>
+        <li><a href="/notes/" aria-current="page">Notes</a></li>
+        <li><a href="mailto:romangalanuk@gmail.com?subject=Store%20URL&body=Store%20URL%3A%0A" class="nav-cta">Email your store URL</a></li>
+      </ul>
+    </nav>
+  </div>
+</header><main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/notes/">Notes</a> · Migrations</p>
+  <h1>What moves to Shopify, and what doesn’t come with it?</h1>
+  <div class="prose">
+     <section><h2>Make a list of the records</h2><p>Products, customers, and orders moved on Alia Lingerie. For your store, list the records and fields you rely on. Use that list to check a sample after import.</p></section>
+     <section><h2>Make a separate list of the buying steps</h2><p>A product record doesn’t tell you how a shopper customizes that product. Walk through a purchase in the old store. Write down any step the new theme needs to reproduce.</p></section>
+     <section><h2>Ask what happens after the order</h2><p>Check how staff update prices, find new orders, handle callbacks, and change statuses. Those jobs are easy to miss if you only review the storefront.</p>
+     <p><a class="inline-link" href="/work/alia-lingerie/">See what moved and what I rebuilt for Alia Lingerie</a> · <a class="inline-link" href="/services/woocommerce-to-shopify/">See how I scope migrations</a></p></section><section class="cta-box">
+  <h2>Send your store URL</h2>
+  <p class="offer">Send your store URL. I’ll reply within 24 hours with a free site analysis and an estimate.</p>
+  <p class="cta-row"><a class="btn" href="mailto:romangalanuk@gmail.com?subject=Store%20URL&body=Store%20URL%3A%0A">Email me your store URL</a></p>
+</section></div>
+</div></main><footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>Roman Galaniuk</span>
+    <span>Shopify developer in Odesa</span>
+    <a href="/notes/">Notes</a>
+    <a href="mailto:romangalanuk@gmail.com?subject=Store%20URL&body=Store%20URL%3A%0A">Email</a>
+  </div>
+</footer>
+<div class="dock"><a class="btn" href="mailto:romangalanuk@gmail.com?subject=Store%20URL&body=Store%20URL%3A%0A">Email your store URL</a></div>
+<script src="/js/site.js"></script>
 </body>
 </html>
