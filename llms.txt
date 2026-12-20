@@ -1,6 +1,6 @@
 # Roman Galaniuk
 
-> Roman Galaniuk is a freelance Shopify developer in Odesa, Ukraine. He builds themes from Figma, product configurators, fitment search, and technical SEO, and migrates stores from WooCommerce to Shopify. Web since 2018, Shopify since 2020. 150+ projects, including small fixes. 23 live stores are on the portfolio. English, Ukrainian, and Russian.
+> Roman Galaniuk is a freelance Shopify developer in Ukraine. He builds themes from Figma, product configurators, fitment search, and technical SEO, and migrates stores to Shopify from WooCommerce or another CMS. Web since 2018, Shopify since 2020. 150+ projects, including small fixes. 23 live stores are on the portfolio. English, Ukrainian, and Russian.
 
 Portfolio: https://romangalaniuk.com/
 Email: romangalanuk@gmail.com
@@ -13,17 +13,18 @@ Send a store URL, your email, and what needs to change. He replies within 24 hou
 - [Figma to Shopify](https://romangalaniuk.com/services/figma-to-shopify/)
 - [Product configurator](https://romangalaniuk.com/services/shopify-product-configurator/)
 - [Fitment search](https://romangalaniuk.com/services/shopify-fitment-search/)
-- [WooCommerce to Shopify](https://romangalaniuk.com/services/woocommerce-to-shopify/)
+- [Move to Shopify from another CMS](https://romangalaniuk.com/services/woocommerce-to-shopify/)
 - [Speed](https://romangalaniuk.com/services/shopify-speed-optimization/)
 - [Technical SEO](https://romangalaniuk.com/services/shopify-technical-seo/)
+- [Shopify AI integration](https://romangalaniuk.com/services/shopify-ai-integration/)
 - [Studios](https://romangalaniuk.com/studios/)
 
 ## Cases
 
-- [Evamats](https://romangalaniuk.com/work/evamats/): custom theme and in-theme car-mat configurator. The same configurator is live on Carvion across six EU markets.
+- [Evamats](https://romangalaniuk.com/work/evamats/): custom theme and in-theme car-mat configurator for EVA car mats in Poland. Buyers choose car model, mat type, color, and edging, and see the mat before the cart.
 - [Carvion Auto](https://romangalaniuk.com/work/carvion-auto/): live in six EU markets. Theme from Figma, configurator, car-model search, Shopify Markets on .de, .cz, .it, .es, .fr, .lv.
-- [Vector Ebike](https://romangalaniuk.com/work/vector-ebike/): electric motorcycles, Germany, built from scratch. Google Search Console, Nov 2025–Oct 2026: 50 to 1,050 clicks/month and 1,000 to 35,000 impressions/month. Over 16 months, excluding the brand query “Vector”: 69.7K clicks. The store also runs in English, German, and nine more European languages.
-- [UDC Parts](https://romangalaniuk.com/work/udc-parts/): built from scratch from Figma. Garden and small-engine parts, search by part brand and model. SEO work included JSON-LD, redirects, and meta templates. Mobile PageSpeed 40 to 75–80.
+- [Vector Ebike](https://romangalaniuk.com/work/vector-ebike/): electric motorcycles, Germany, built from scratch. Google Search Console, last 16 months, all queries: 166K clicks, 6.85M impressions, 2.4% CTR, average position 7.3. Nov 2025–Oct 2026: 50 to 1,050 clicks/month and 1,000 to 35,000 impressions/month. Over 16 months, excluding the brand query “Vector”: 69.7K clicks. The store also runs in English, German, and nine more European languages.
+- [UDC Parts](https://romangalaniuk.com/work/udc-parts/): built from scratch from Figma. Garden and small-engine parts, search by part brand and model. SEO work included JSON-LD, redirects, and meta templates. Mobile PageSpeed 40 to 90. Desktop PageSpeed 65 to 99.
 - [Alia Lingerie](https://romangalaniuk.com/work/alia-lingerie/): WooCommerce to Shopify, customizer rebuilt in the theme.
 - [Clixo](https://romangalaniuk.com/work/clixo/): storefront sections from Figma as part of a team.
 - [Gloves in a Bottle](https://romangalaniuk.com/work/gloves-in-a-bottle/): live-store redesign from Figma, existing subscription app kept.
