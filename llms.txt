@@ -1,6 +1,6 @@
 # Roman Galaniuk
 
-> Roman Galaniuk is a freelance Shopify developer in Odesa, Ukraine. He builds themes from Figma, product configurators, fitment search, and technical SEO, and migrates stores from WooCommerce to Shopify. Web since 2018, Shopify since 2020. 150+ client projects, from small fixes to full stores. 23 live stores are on the portfolio. English, Ukrainian, and Russian.
+> Roman Galaniuk is a freelance Shopify developer in Odesa, Ukraine. He builds themes from Figma, product configurators, fitment search, and technical SEO, and migrates stores from WooCommerce to Shopify. Web since 2018, Shopify since 2020. 150+ projects, including small fixes. 23 live stores are on the portfolio. English, Ukrainian, and Russian.
 
 Portfolio: https://romangalaniuk.com/
 Email: romangalanuk@gmail.com
@@ -28,21 +28,21 @@ Send a store URL, your email, and what needs to change. He replies within 24 hou
 - [Clixo](https://romangalaniuk.com/work/clixo/): storefront sections from Figma as part of a team.
 - [Gloves in a Bottle](https://romangalaniuk.com/work/gloves-in-a-bottle/): live-store redesign from Figma, existing subscription app kept.
 - [The Lila Code](https://romangalaniuk.com/work/the-lila-code/): free theme, client references, subscriptions.
-- [Gala](https://romangalaniuk.com/work/gala/): live Shopify storefront.
-- [Alaya Swim](https://romangalaniuk.com/work/alaya-swim/): live Shopify storefront.
-- [JD Greta](https://romangalaniuk.com/work/jd-greta/): live Shopify storefront.
-- [F(A)RFIE](https://romangalaniuk.com/work/farfie/): live Shopify storefront.
-- [Elena Honch](https://romangalaniuk.com/work/elena-honch/): live Shopify storefront.
-- [Bright&Shiny](https://romangalaniuk.com/work/bright-and-shiny/): live Shopify storefront.
-- [Kudos](https://romangalaniuk.com/work/kudos/): live Shopify storefront.
-- [Beaconix](https://romangalaniuk.com/work/beaconix/): live Shopify storefront.
-- [Nloqq](https://romangalaniuk.com/work/nloqq/): live Shopify storefront.
-- [Player mods](https://romangalaniuk.com/work/player-mods/): live Shopify storefront.
-- [SunsetFashionLA](https://romangalaniuk.com/work/sunset-fashion-la/): live Shopify storefront.
-- [Crawoo](https://romangalaniuk.com/work/crawoo/): live Shopify storefront.
-- [BCAA](https://romangalaniuk.com/work/bcaa/): live Shopify storefront.
-- [Tvorcha](https://romangalaniuk.com/work/tvorcha/): live Shopify storefront.
-- [DolceDonna](https://romangalaniuk.com/work/dolce-donna/): live Shopify storefront.
+- [Gala](https://romangalaniuk.com/work/gala/): added several sections and edited existing custom code.
+- [Alaya Swim](https://romangalaniuk.com/work/alaya-swim/): support for more than 100 variants, then an update for Shopify’s native options.
+- [JD Greta](https://romangalaniuk.com/work/jd-greta/): built from scratch on a paid theme. Products, metafields, and filters.
+- [F(A)RFIE](https://romangalaniuk.com/work/farfie/): many store edits, loading-speed work, and payment setup.
+- [Elena Honch](https://romangalaniuk.com/work/elena-honch/): product-page personalization and upsells.
+- [Bright&Shiny](https://romangalaniuk.com/work/bright-and-shiny/): configurator set up with an app, and order printouts for production.
+- [Kudos](https://romangalaniuk.com/work/kudos/): many design changes from Figma.
+- [Beaconix](https://romangalaniuk.com/work/beaconix/): built from scratch from a Figma design. Added products.
+- [Nloqq](https://romangalaniuk.com/work/nloqq/): built from scratch from a Figma design. Added products.
+- [Player mods](https://romangalaniuk.com/work/player-mods/): built from scratch from a Figma design, with product-page customization.
+- [SunsetFashionLA](https://romangalaniuk.com/work/sunset-fashion-la/): built from scratch on a paid theme, with many SEO edits from an SEO specialist.
+- [Crawoo](https://romangalaniuk.com/work/crawoo/): many section edits.
+- [BCAA](https://romangalaniuk.com/work/bcaa/): store layout from scratch from a Figma design.
+- [Tvorcha](https://romangalaniuk.com/work/tvorcha/): store layout from scratch from a Figma design.
+- [DolceDonna](https://romangalaniuk.com/work/dolce-donna/): store layout from scratch from a Figma design.
 
 ## Notes
 
