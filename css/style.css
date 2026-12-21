@@ -1038,6 +1038,33 @@ html.motion.is-ready .portrait-frame.is-float {
     margin-bottom: 0.45rem;
 }
 
+.note-card {
+    position: relative;
+    cursor: pointer;
+}
+
+.note-kicker {
+    color: var(--muted);
+    font-size: 0.86rem;
+    margin-bottom: 0.4rem;
+}
+
+.note-card h2 a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+}
+
+.note-card:focus-within {
+    outline: 2px solid var(--ink);
+    outline-offset: 3px;
+}
+
+.note-card h2 a:focus-visible {
+    outline: none;
+}
+
 .prose p + p,
 .prose p + .metrics,
 .prose .metrics + p {
