@@ -181,6 +181,7 @@ h3 {
     color: var(--muted);
 }
 
+.contact-email a,
 .email-copy {
     appearance: none;
     border: 0;
@@ -284,31 +285,89 @@ h3 {
     overflow: hidden;
 }
 
-.hero::before,
-.hero::after {
-    content: "";
+.hero .wrap,
+.section .wrap {
+    position: relative;
+    z-index: 1;
+}
+
+.section {
+    position: relative;
+}
+
+.glass-tile {
     position: absolute;
     border-radius: 18px;
-    background: rgba(255, 255, 255, 0.28);
-    border: 1px solid rgba(255, 255, 255, 0.7);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.5));
+    border: 1px solid rgba(28, 28, 28, 0.08);
+    box-shadow: 0 12px 26px rgba(20, 20, 18, 0.08);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
     pointer-events: none;
+    z-index: 0;
 }
 
-.hero::before {
+.glass-tile-1 {
     width: 72px;
     height: 72px;
-    right: 3%;
-    top: 12%;
+    right: 18px;
+    top: 108px;
 }
 
-.hero::after {
+.glass-tile-2 {
     width: 46px;
     height: 46px;
+    left: 18px;
+    top: 168px;
+}
+
+.glass-tile-3 {
+    width: 34px;
+    height: 34px;
+    left: 28px;
+    bottom: 36px;
+}
+
+.glass-tile-4 {
+    width: 58px;
+    height: 58px;
     right: 28%;
-    bottom: 8%;
-    top: auto;
+    top: 22%;
+}
+
+.glass-tile-5 {
+    width: 40px;
+    height: 40px;
+    right: 16px;
+    top: 42%;
+}
+
+.glass-tile-6 {
+    width: 52px;
+    height: 52px;
+    right: 22px;
+    bottom: 28px;
+}
+
+.glass-tile-7 {
+    width: 44px;
+    height: 44px;
+    left: 16px;
+    top: 28px;
+}
+
+.glass-tile-8 {
+    width: 62px;
+    height: 62px;
+    right: 14px;
+    bottom: 36px;
+}
+
+.glass-tile-9 {
+    width: 48px;
+    height: 48px;
+    right: 16px;
+    top: 18px;
 }
 
 .kicker,
@@ -329,6 +388,10 @@ h1 {
     font-size: clamp(2.15rem, 5.2vw, 4.1rem);
     max-width: 18ch;
     font-weight: 420;
+}
+
+.hero h1 {
+    max-width: 18ch;
 }
 
 .doc h1 {
@@ -739,14 +802,22 @@ html.motion .reveal.is-in {
     filter: none;
 }
 
-html.motion .hero::before,
-html.motion .hero::after {
+html.motion .glass-tile {
     animation: glass-float 7s ease-in-out infinite;
 }
 
-html.motion .hero::after {
+html.motion .glass-tile-2,
+html.motion .glass-tile-5,
+html.motion .glass-tile-8 {
     animation-duration: 9s;
     animation-delay: -2s;
+}
+
+html.motion .glass-tile-3,
+html.motion .glass-tile-6,
+html.motion .glass-tile-9 {
+    animation-duration: 8s;
+    animation-delay: -4s;
 }
 
 html.motion.is-ready .portrait-frame.is-float {
@@ -796,11 +867,11 @@ html.motion.is-ready .portrait-frame.is-float {
     0%,
     100% {
         transform: translate3d(0, 0, 0);
-        opacity: 0.85;
+        opacity: 1;
     }
     50% {
         transform: translate3d(10px, -14px, 0);
-        opacity: 0.45;
+        opacity: 0.78;
     }
 }
 
@@ -1054,10 +1125,15 @@ html.motion.is-ready .portrait-frame.is-float {
     }
 }
 
+@media (max-width: 1179px) {
+    .glass-tile {
+        display: none;
+    }
+}
+
 @media (max-width: 799px) {
     .portrait-frame,
-    .hero::before,
-    .hero::after {
+    .glass-tile {
         display: none;
     }
 
@@ -1185,6 +1261,7 @@ html.motion.is-ready .portrait-frame.is-float {
         transition: none;
     }
 
+    html.motion .glass-tile,
     html.motion .hero .kicker,
     html.motion .hero h1,
     html.motion .hero .lead,

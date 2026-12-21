@@ -41,14 +41,16 @@
 
         form.addEventListener("submit", function (event) {
             event.preventDefault();
-            var store = form.store.value.trim();
+            var store = form.store ? form.store.value.trim() : "";
             var email = form.email.value.trim();
             var change = form.change.value.trim();
-            if (!store || !email || !change) {
+            var storeOptional = form.hasAttribute("data-optional-store");
+            if ((!store && !storeOptional) || !email || !change) {
                 form.reportValidity();
                 return;
             }
-            if (!/^https?:\/\//i.test(store)) store = "https://" + store;
+            if (store && !/^https?:\/\//i.test(store)) store = "https://" + store;
+            if (!store) store = "Not live yet";
 
             status.hidden = false;
             status.classList.remove("is-error");
@@ -66,7 +68,7 @@
                     email: email,
                     change: change,
                     _replyto: email,
-                    _subject: "Store analysis request",
+                    _subject: form.hasAttribute("data-optional-store") ? "Studio brief" : "Store analysis request",
                     _gotcha: form._gotcha ? form._gotcha.value : ""
                 })
             }).then(function (response) {
