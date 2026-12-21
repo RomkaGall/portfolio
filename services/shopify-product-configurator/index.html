@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shopify Product Configurator Development | Roman Galaniuk</title>
-  <meta name="description" content="Build or set up a Shopify configurator around valid choices, the preview shoppers need, and what must appear in the cart and order.">
+  <meta name="description" content="Build a Shopify product configurator in the theme, or set one up with an app. Agree the choices, the preview, and what reaches the cart and order.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://romangalaniuk.com/services/shopify-product-configurator/">
   <link rel="icon" href="/images/favicon.ico?v=r3" sizes="any">
@@ -13,7 +13,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Roman Galaniuk">
   <meta property="og:title" content="Shopify Product Configurator Development | Roman Galaniuk">
-  <meta property="og:description" content="Build or set up a Shopify configurator around valid choices, the preview shoppers need, and what must appear in the cart and order.">
+  <meta property="og:description" content="Build a Shopify product configurator in the theme, or set one up with an app. Agree the choices, the preview, and what reaches the cart and order.">
   <meta property="og:url" content="https://romangalaniuk.com/services/shopify-product-configurator/">
   <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
   <meta property="og:image:width" content="1200">
@@ -24,6 +24,31 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css?v=edit1">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://romangalaniuk.com/services/shopify-product-configurator/#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Roman Galaniuk", "item": "https://romangalaniuk.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Product configurator", "item": "https://romangalaniuk.com/services/shopify-product-configurator/" }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://romangalaniuk.com/services/shopify-product-configurator/#service",
+        "name": "Shopify product configurator",
+        "serviceType": "Shopify product configurator development",
+        "description": "Build a Shopify product configurator in the theme, or set one up with an app. Agree the choices, the preview, and what reaches the cart and order.",
+        "url": "https://romangalaniuk.com/services/shopify-product-configurator/",
+        "provider": { "@id": "https://romangalaniuk.com/#roman" },
+        "areaServed": "EU and US"
+      }
+    ]
+  }
+  </script>
 </head>
 <body><header class="site-header">
   <div class="wrap header-inner">
@@ -43,12 +68,39 @@
   <p class="crumb"><a href="/">Roman Galaniuk</a> · Product configurator</p>
   <h1>Shopify product configurator development</h1>
   <div class="prose">
-     <section><p>Shoppers can choose options, but can they see what they’re buying?</p></section>
-     <section><h2>Start with the option rules</h2><p>List what the buyer can choose and which choices depend on earlier ones. Give me an example of a valid combination and one the store should prevent.</p></section>
-     <section><h2>Define the preview and the cart</h2><p>Decide what the preview needs to show and when it should update. We’ll also agree which selections must appear in the cart and on the order.</p></section>
-     <section><h2>Decide what belongs in the theme</h2><p>I start with what the buyer can select. Show me one valid combination and one the store should prevent. Then write down what the buyer should see before adding to cart and what staff need to see on the order. I check an existing app against that list before recommending a build in the theme.</p>
-     <p>For Evamats, no app covered the option rules, so I built the configurator in the theme. At Bright&amp;Shiny, I set up an app and made an order printout for production. Review the agreed combinations before publishing. Finding a compatible product is a separate search task.</p>
-     <p>Examples: <a class="inline-link" href="/work/evamats/">Evamats’ in-theme configurator</a> · <a class="inline-link" href="/work/bright-and-shiny/">Bright&amp;Shiny’s app-based configurator</a>. See <a class="inline-link" href="/services/shopify-fitment-search/">Shopify fitment search</a> or <a class="inline-link" href="/notes/shopify-product-configurator-app/">whether you need an app for a Shopify product configurator</a>.</p></section><section class="cta-box" id="contact">
+     <section>
+       <p>I build a Shopify product configurator in the theme, or set one up with an app. The brief is the same either way: which choices the buyer can make, which combinations the store should prevent, what the preview shows before the cart, and which selections have to appear in the cart and on the order.</p>
+     </section>
+     <section>
+       <h2>App or theme: I check the rules first</h2>
+       <p>An app is enough when it can show the choices, hide the combinations the store should prevent, and put the selection in the cart. I check the current app against that list before I recommend a build in the theme.</p>
+       <p>On <a class="inline-link" href="/work/bright-and-shiny/">Bright&amp;Shiny</a> the app covered the store’s choices. I set up the configurator with that app and made an order printout for production. On <a class="inline-link" href="/work/evamats/">Evamats</a> no app covered the option rules, so I built a custom theme and put the configurator in the theme. The option logic lived there because the available apps did not cover it.</p>
+       <p>The longer comparison is <a class="inline-link" href="/notes/shopify-product-configurator-app/">Do you need an app for a Shopify product configurator?</a></p>
+     </section>
+     <section>
+       <h2>What a theme configurator has to do</h2>
+       <ul>
+         <li>Choices that depend on earlier ones. Evamats buyers choose a car model, a mat type, a color, and an edging. Some of those choices describe the car. Others describe the mat.</li>
+         <li>A preview that updates before add to cart. On Evamats the shopper looks at the mat with the chosen color and edging. The preview is part of the purchase, not a separate gallery of sample mats.</li>
+         <li>The order record. We’ll write down which selections staff need to see in the cart and on the order, then review those combinations on the unpublished theme before publishing.</li>
+       </ul>
+       <p>A customizer can also mean keeping a buying step that an import will not bring over. On <a class="inline-link" href="/work/alia-lingerie/">Alia Lingerie</a> the WooCommerce product customizer did not transfer with the products, so I rebuilt it in the Shopify theme. Shoppers could still configure the product on the page. Evamats is the case where they also see the configured mat before the cart.</p>
+     </section>
+     <section>
+       <h2>The same configurator on a second store</h2>
+       <p><a class="inline-link" href="/work/carvion-auto/">Carvion Auto</a> reused the Evamats configurator after a new theme from Figma. The shopper searches by car model, then configures the mat, then adds it to the cart. Finding a compatible product is <a class="inline-link" href="/services/shopify-fitment-search/">fitment search</a>. Choosing the mat is this page.</p>
+       <p><a class="inline-link" href="/work/evamats/">Evamats case</a> · <a class="inline-link" href="/work/bright-and-shiny/">Bright&amp;Shiny case</a> · <a class="inline-link" href="/work/alia-lingerie/">Alia Lingerie customizer</a> · <a class="inline-link" href="/work/carvion-auto/">Carvion Auto</a> · <a class="inline-link" href="/notes/shopify-product-configurator-app/">App or theme note</a></p>
+     </section>
+     <section>
+       <h2>Questions about Shopify product configurators</h2>
+       <h3>What should I send before you estimate?</h3>
+       <p>List what the buyer can choose and which choices depend on earlier ones. Give one valid combination and one the store should prevent. Say what the preview must show and when it must update, and which selections must appear in the cart and on the order.</p>
+       <h3>Will you replace a configurator app that already works?</h3>
+       <p>Only if the app misses a choice, a preview, or an order detail you still need. Replacing a working app is a separate decision from adding a preview the app does not show. If you already use one, start there and we’ll check it against the list.</p>
+       <h3>Does the configurator include vehicle search?</h3>
+       <p>Search and configuration are different steps. On Carvion Auto the shopper finds the car first, then configures the mat with the in-theme configurator. Scope the search on the <a class="inline-link" href="/services/shopify-fitment-search/">fitment search</a> page.</p>
+     </section>
+     <section class="cta-box" id="contact">
   <h2>Send your store URL</h2>
   <p class="offer">I’ll reply within 24 hours with a free site analysis and an estimate. Implementation is paid.</p>
   <p class="contact-email">Email: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a> · <button class="email-copy" type="button">Copy email</button></p>
@@ -71,6 +123,7 @@
   <div class="wrap footer-inner">
     <span>Roman Galaniuk</span>
     <span>Shopify developer in Ukraine</span>
+    <a href="/about/">About</a>
     <a href="/notes/">Notes</a>
     <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
     <button class="email-copy" type="button">Copy email</button>

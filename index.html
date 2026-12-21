@@ -27,32 +27,46 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "@id": "https://romangalaniuk.com/#roman",
-    "name": "Roman Galaniuk",
-    "jobTitle": "Shopify Developer",
-    "description": "Roman Galaniuk is a freelance Shopify developer based in Ukraine. He builds themes from Figma, configurators, fitment search, and technical SEO, and organizes product data for catalog work.",
-    "url": "https://romangalaniuk.com/",
-    "image": "https://romangalaniuk.com/images/1.jpg",
-    "email": "mailto:romangalanuk@gmail.com",
-    "address": {
-      "@type": "PostalAddress",
-      "addressCountry": "UA"
-    },
-    "knowsLanguage": ["en", "uk", "ru"],
-    "knowsAbout": [
-      "Shopify",
-      "Shopify Liquid",
-      "Theme development",
-      "Technical SEO",
-      "WooCommerce migration",
-      "Shopify AI integration",
-      "Shopify catalog data",
-      "Shopify theme customization"
-    ],
-    "sameAs": [
-      "https://github.com/RomkaGall",
-      "https://freelancehunt.com/freelancer/RomanGalaniuk.html"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://romangalaniuk.com/#website",
+        "url": "https://romangalaniuk.com/",
+        "name": "Roman Galaniuk",
+        "publisher": { "@id": "https://romangalaniuk.com/#roman" },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://romangalaniuk.com/#roman",
+        "name": "Roman Galaniuk",
+        "jobTitle": "Shopify Developer",
+        "description": "Roman Galaniuk is a freelance Shopify developer based in Ukraine. He builds themes from Figma, configurators, fitment search, and technical SEO, and organizes product data for catalog work.",
+        "url": "https://romangalaniuk.com/about/",
+        "image": "https://romangalaniuk.com/images/1.jpg",
+        "email": "mailto:romangalanuk@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "UA"
+        },
+        "knowsLanguage": ["en", "uk", "ru"],
+        "knowsAbout": [
+          "Shopify",
+          "Shopify Liquid",
+          "Theme development",
+          "Technical SEO",
+          "WooCommerce migration",
+          "AI-assisted catalog work",
+          "Shopify catalog data",
+          "Shopify theme customization",
+          "Product configurators",
+          "Fitment search"
+        ],
+        "sameAs": [
+          "https://github.com/RomkaGall",
+          "https://freelancehunt.com/freelancer/RomanGalaniuk.html"
+        ]
+      }
     ]
   }
   </script>
@@ -361,6 +375,7 @@
       <h2>About</h2>
       <div class="studio-band about-band">
         <p>I’m Roman, a Shopify developer based in Ukraine. I work on live Shopify stores and new builds for brands in the EU and the US: themes from Figma, configurators, fitment search, WooCommerce migrations, speed work, and technical SEO. I write Liquid, JavaScript, HTML, and CSS, and I can build a small custom Shopify app when no existing app fits. I work in English, Ukrainian, and Russian.</p>
+        <p class="cta-row"><a class="btn btn-ghost" href="/about/">About Roman Galaniuk</a></p>
       </div>
     </div>
   </section>
@@ -401,6 +416,7 @@
   <div class="wrap footer-inner">
     <span>Roman Galaniuk</span>
     <span>Shopify developer in Ukraine</span>
+    <a href="/about/">About</a>
     <a href="/notes/">Notes</a>
     <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
     <button class="email-copy" type="button">Copy email</button>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>WooCommerce to Shopify Migration | Roman Galaniuk</title>
-  <meta name="description" content="Move products, customers, and orders from WooCommerce to Shopify. Plan the features to rebuild, redirects to map, and checks before launch.">
+  <meta name="description" content="Move WooCommerce products, variants, images, customers, and orders to Shopify. Rebuild buying steps that do not transfer, and map old URLs before launch.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://romangalaniuk.com/services/woocommerce-to-shopify/">
   <link rel="icon" href="/images/favicon.ico?v=r3" sizes="any">
@@ -13,7 +13,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Roman Galaniuk">
   <meta property="og:title" content="WooCommerce to Shopify Migration | Roman Galaniuk">
-  <meta property="og:description" content="Move products, customers, and orders from WooCommerce to Shopify. Plan the features to rebuild, redirects to map, and checks before launch.">
+  <meta property="og:description" content="Move WooCommerce products, variants, images, customers, and orders to Shopify. Rebuild buying steps that do not transfer, and map old URLs before launch.">
   <meta property="og:url" content="https://romangalaniuk.com/services/woocommerce-to-shopify/">
   <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
   <meta property="og:image:width" content="1200">
@@ -24,6 +24,31 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css?v=edit1">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://romangalaniuk.com/services/woocommerce-to-shopify/#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Roman Galaniuk", "item": "https://romangalaniuk.com/" },
+          { "@type": "ListItem", "position": 2, "name": "WooCommerce to Shopify", "item": "https://romangalaniuk.com/services/woocommerce-to-shopify/" }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://romangalaniuk.com/services/woocommerce-to-shopify/#service",
+        "name": "WooCommerce to Shopify migration",
+        "serviceType": "WooCommerce to Shopify migration",
+        "description": "Move WooCommerce products, variants, images, customers, and orders to Shopify. Rebuild buying steps that do not transfer, and map old URLs before launch.",
+        "url": "https://romangalaniuk.com/services/woocommerce-to-shopify/",
+        "provider": { "@id": "https://romangalaniuk.com/#roman" },
+        "areaServed": "EU and US"
+      }
+    ]
+  }
+  </script>
 </head>
 <body><header class="site-header">
   <div class="wrap header-inner">
@@ -43,11 +68,40 @@
   <p class="crumb"><a href="/">Roman Galaniuk</a> · WooCommerce to Shopify</p>
   <h1>WooCommerce to Shopify migration</h1>
   <div class="prose">
-     <section><h2>Start from the store you use now</h2><p>Make two lists before the move: store records to transfer and buying or staff workflows the new store still needs. For Alia Lingerie I moved products, customers, and orders. The product customizer did not come with those records, so I rebuilt it in the Shopify theme.</p></section>
-     <section><h2>List the records you need</h2><p>Start with products, customers, and orders. We’ll agree which records and fields matter, and what you want to check after the import.</p></section>
-     <section><h2>List what the store has to do</h2><p>Show me the features your staff and shoppers rely on. A product customizer or another CMS-specific workflow may need to be rebuilt.</p></section>
-     <section><h2>Agree what to check before switching</h2><p>Before switching, compare a sample of imported products, customers, and orders with WooCommerce. Try any rebuilt buying step separately and check where sample old URLs redirect. If you run another platform, send the store URL and I’ll assess what can move and what needs rebuilding.</p>
-     <p><a class="inline-link" href="/work/alia-lingerie/">See the Alia Lingerie migration</a> · <a class="inline-link" href="/notes/woocommerce-to-shopify/">Read the migration note</a> · <a class="inline-link" href="/services/shopify-product-configurator/">Rebuilding product configuration</a> · <a class="inline-link" href="/services/shopify-technical-seo/">Technical SEO and redirects</a></p></section><section class="cta-box" id="contact">
+     <section>
+       <p>I migrate stores from WooCommerce to Shopify. The published example is <a class="inline-link" href="/work/alia-lingerie/">Alia Lingerie</a>, a lingerie store in Poland: products, customers, and orders moved onto a free theme, and I rebuilt the product customizer in the theme because it did not come with the records. If you use another platform, send the store URL and I’ll assess what can move and what needs rebuilding.</p>
+     </section>
+     <section>
+       <h2>Records that can move</h2>
+       <ul>
+         <li>Products: title, description, SKU, price, inventory, variants, and images, including the image a shopper sees first. After import, open the same sample products and compare those fields with WooCommerce.</li>
+         <li>Collections. Shopify uses collections. Write down which WooCommerce groups shoppers browse, then check those groups after import. A category does not choose the new collection structure by itself.</li>
+         <li>Customers and orders. On Alia Lingerie both moved with the products. Check a sample customer and a sample order: who the customer is, what they bought, and whether the order status is usable for staff.</li>
+         <li>Meta titles and descriptions. A product name on the page is a different field from the search title. Put the SEO title and meta description on the transfer list, then open a product and check the title tag and the meta description on Shopify.</li>
+       </ul>
+       <p>Customer passwords do not come across with the customer record. With <a class="inline-link" href="https://help.shopify.com/en/manual/customers/customer-accounts">Shopify customer accounts</a>, the default email sign-in sends a one-time code. If the store still uses passwords, plan the activation or reset steps that setup requires. Test a migrated profile on the sign-in flow you plan to launch, and tell staff what to say when a returning customer asks how to sign in.</p>
+     </section>
+     <section>
+       <h2>What has to be rebuilt</h2>
+       <p>A product import does not bring the old buying step. On Alia Lingerie shoppers configured products on the page. I rebuilt that customizer in the Shopify theme and reviewed it separately from the imported records: look up a sample order for the data, and try configuring a product for the page. That rebuild is the kind of work on the <a class="inline-link" href="/services/shopify-product-configurator/">product configurator</a> page.</p>
+       <p>WooCommerce plugins do not become Shopify apps by import. List the plugins staff use for prices, shipping, email, or order status. On Alia, after the move, a small app updates prices in bulk. A Telegram bot tracks new orders and callback requests, and it changes internal order statuses. Those are staff jobs. A storefront review will not show them.</p>
+     </section>
+     <section>
+       <h2>URLs before the switch</h2>
+       <p>Old links keep arriving after launch: bookmarks, emails, ads, and search results. WooCommerce product URLs often look like <code>/product/product-name/</code>. Shopify product URLs look like <code>/products/product-name</code>. Make the redirect list before the switch. Map each old product URL you still need, and the category URLs that still receive visits, with a 301 to the new page.</p>
+       <p>Then open a sample old <code>/product/</code> URL and confirm it lands on the matching <code>/products/</code> URL. A redirect that sends every old product to the homepage, or that leaves the old URL as a 404, is not finished. After launch, Search Console is where forgotten redirects show up as missing pages. Keep the launch date with any later search report. Redirect checks are also part of <a class="inline-link" href="/services/shopify-technical-seo/">technical SEO</a>.</p>
+       <p><a class="inline-link" href="/work/alia-lingerie/">Alia Lingerie migration</a> · <a class="inline-link" href="/notes/woocommerce-to-shopify/">What transfers from WooCommerce to Shopify</a> · <a class="inline-link" href="/services/shopify-product-configurator/">Rebuilding product configuration</a> · <a class="inline-link" href="/services/shopify-technical-seo/">Technical SEO and redirects</a></p>
+     </section>
+     <section>
+       <h2>Questions about a WooCommerce to Shopify migration</h2>
+       <h3>Do images, variants, customers, and orders move with the products?</h3>
+       <p>Put each of them on the list if the store uses them. On Alia Lingerie, products, customers, and orders moved. Variants and images belong on the same check when the old store uses them. A finished product import is not the check for the other records. Compare a sample of each with WooCommerce before switching.</p>
+       <h3>Can returning customers use their old password?</h3>
+       <p>No. The customer record can include a name, email, and addresses. The old password stays behind. Decide the Shopify sign-in flow before launch and test it with a migrated profile.</p>
+       <h3>What should I send?</h3>
+       <p>The store URL and the records you cannot lose. Add one product that shoppers configure, one sample order, and the staff jobs that happen after someone orders: prices, new orders, callbacks, statuses.</p>
+     </section>
+     <section class="cta-box" id="contact">
   <h2>Send your store URL</h2>
   <p class="offer">I’ll reply within 24 hours with a free site analysis and an estimate. Implementation is paid.</p>
   <p class="contact-email">Email: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a> · <button class="email-copy" type="button">Copy email</button></p>
@@ -70,6 +124,7 @@
   <div class="wrap footer-inner">
     <span>Roman Galaniuk</span>
     <span>Shopify developer in Ukraine</span>
+    <a href="/about/">About</a>
     <a href="/notes/">Notes</a>
     <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
     <button class="email-copy" type="button">Copy email</button>

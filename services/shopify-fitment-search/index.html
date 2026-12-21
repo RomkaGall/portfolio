@@ -24,6 +24,31 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css?v=edit1">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://romangalaniuk.com/services/shopify-fitment-search/#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Roman Galaniuk", "item": "https://romangalaniuk.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Fitment search", "item": "https://romangalaniuk.com/services/shopify-fitment-search/" }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://romangalaniuk.com/services/shopify-fitment-search/#service",
+        "name": "Shopify fitment search",
+        "serviceType": "Shopify fitment search",
+        "description": "Help Shopify shoppers find compatible parts by car model or part brand and model. Define the matching rules and test them on a preview.",
+        "url": "https://romangalaniuk.com/services/shopify-fitment-search/",
+        "provider": { "@id": "https://romangalaniuk.com/#roman" },
+        "areaServed": "EU and US"
+      }
+    ]
+  }
+  </script>
 </head>
 <body><header class="site-header">
   <div class="wrap header-inner">
@@ -43,12 +68,35 @@
   <p class="crumb"><a href="/">Roman Galaniuk</a> · Fitment search</p>
   <h1>Shopify fitment search for parts and accessories</h1>
   <div class="prose">
-     <section><p>Shopify fitment search helps a buyer find products that match a vehicle or part. At Carvion Auto the shopper starts with a car model. At UDC Parts the shopper searches by part brand and model.</p></section>
-     <section><h2>Show me how you know a product fits</h2><p>Start with a sample of the data that connects products to compatible models. The search might start with a car model or with a part brand and model.</p></section>
-     <section><h2>Decide what a match means</h2><p>We’ll agree what to show when several parts fit, when a model name is incomplete, and when there’s no match. We’ll also decide where shoppers start the search.</p></section>
-     <section><h2>Check the rules before publishing</h2><p>Bring examples of products that should match and products that should not. Use those examples to check the search on a preview theme.</p>
-     <p>Send a sample of the data that connects a model to a product. Include a search with one match, a search with several if your catalog allows it, and one that should return none. We’ll use those examples to review what the search returns on the unpublished theme. If shoppers also need to choose a finish or another order option, scope that separately from search.</p>
-     <p>Examples: <a class="inline-link" href="/work/carvion-auto/">Carvion Auto’s car-model search</a> · <a class="inline-link" href="/work/udc-parts/">UDC Parts’ brand and model search</a>. After a shopper finds the right product, a configurator can collect the order options. See <a class="inline-link" href="/services/shopify-product-configurator/">custom Shopify product configurator</a>.</p></section><section class="cta-box" id="contact">
+     <section>
+       <p>I build Shopify fitment search so a shopper can start from the thing they already know and reach the products that match. At <a class="inline-link" href="/work/carvion-auto/">Carvion Auto</a> that starting point is a car model. At <a class="inline-link" href="/work/udc-parts/">UDC Parts</a> it is the brand and model of the part.</p>
+     </section>
+     <section>
+       <h2>Car model, or part brand and model</h2>
+       <p>The search input changes the data and the expected result. Carvion Auto sells car mats. The shopper looks up a car and reaches the mats for that car. UDC Parts sells garden and small-engine parts, including to business buyers. The shopper already knows the brand and model of the part and wants a match in the catalog.</p>
+       <p>I use the starting point in the brief. A vehicle search and a part-brand search need different sample pairs, and a reviewer needs a known query with a known product at the end of it.</p>
+     </section>
+     <section>
+       <h2>What a match means</h2>
+       <p>Send a sample of the data that connects a model to a product. Include a search with one match, a search with several if the catalog allows it, and one that should return none. We’ll also agree what to show when a model name is incomplete, and where on the storefront the search starts.</p>
+       <p>On UDC Parts the useful review sample was one brand and model pair and the product it should lead to. The check on the unpublished theme is that result, not only that a search box is visible. The visual pass against Figma was a separate review from the search pass.</p>
+     </section>
+     <section>
+       <h2>Search, then the order options</h2>
+       <p>On Carvion Auto the shopper finds the car, then configures the mat with the in-theme configurator first built for <a class="inline-link" href="/work/evamats/">Evamats</a>: mat type, color, and edging, with the mat visible before the cart. I kept those as two steps. If shoppers also need to choose a finish or another order option, that belongs on the <a class="inline-link" href="/services/shopify-product-configurator/">product configurator</a> scope.</p>
+       <p>Carvion Auto serves that flow from one Shopify Markets store across six country domains. The <a class="inline-link" href="/notes/shopify-markets-domains/">Markets note</a> is about those domains. The search rules are the same job as on this page: the shopper can still start from a car model.</p>
+       <p><a class="inline-link" href="/work/carvion-auto/">Carvion Auto’s car-model search</a> · <a class="inline-link" href="/work/udc-parts/">UDC Parts’ brand and model search</a> · <a class="inline-link" href="/work/evamats/">Evamats configurator</a> · <a class="inline-link" href="/services/shopify-product-configurator/">Product configurator</a></p>
+     </section>
+     <section>
+       <h2>Questions about Shopify fitment search</h2>
+       <h3>Can the search start from a vehicle and from a part brand?</h3>
+       <p>Yes, as two different briefs. Carvion Auto starts from the car. UDC Parts starts from the part brand and model. Tell me which one your shopper knows first, and send the sample pairs for that path.</p>
+       <h3>What do we do when nothing matches?</h3>
+       <p>We agree that state before publishing, along with the several-match state and the incomplete model name. Bring a query that should return none so the preview can be checked against it.</p>
+       <h3>Is the parts finder the same as a product configurator?</h3>
+       <p>The finder returns compatible products. The configurator collects what the buyer orders after that. Carvion Auto uses both, in that order.</p>
+     </section>
+     <section class="cta-box" id="contact">
   <h2>Send your store URL</h2>
   <p class="offer">I’ll reply within 24 hours with a free site analysis and an estimate. Implementation is paid.</p>
   <p class="contact-email">Email: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a> · <button class="email-copy" type="button">Copy email</button></p>
@@ -71,6 +119,7 @@
   <div class="wrap footer-inner">
     <span>Roman Galaniuk</span>
     <span>Shopify developer in Ukraine</span>
+    <a href="/about/">About</a>
     <a href="/notes/">Notes</a>
     <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
     <button class="email-copy" type="button">Copy email</button>

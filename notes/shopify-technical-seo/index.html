@@ -37,17 +37,40 @@
     "dateModified": "2026-12-21",
     "author": {
       "@type": "Person",
+      "@id": "https://romangalaniuk.com/#roman",
       "name": "Roman Galaniuk",
-      "url": "https://romangalaniuk.com/"
+      "url": "https://romangalaniuk.com/about/"
     },
-    "publisher": {
-      "@type": "Person",
-      "name": "Roman Galaniuk",
-      "url": "https://romangalaniuk.com/"
-    },
+    "publisher": { "@id": "https://romangalaniuk.com/#roman" },
     "mainEntityOfPage": "https://romangalaniuk.com/notes/shopify-technical-seo/",
     "image": "https://romangalaniuk.com/images/og.jpg",
     "inLanguage": "en"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Roman Galaniuk",
+        "item": "https://romangalaniuk.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Notes",
+        "item": "https://romangalaniuk.com/notes/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Technical SEO",
+        "item": "https://romangalaniuk.com/notes/shopify-technical-seo/"
+      }
+    ]
   }
   </script>
 </head>
@@ -68,7 +91,7 @@
 </header><main class="doc"><div class="wrap">
   <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/notes/">Notes</a> · Technical SEO</p>
   <h1>Shopify product page SEO checklist</h1>
-  <p class="article-meta">By <a href="/">Roman Galaniuk</a> · Published <time datetime="2026-12-19">19 December 2026</time> · Updated <time datetime="2026-12-21">21 December 2026</time></p>
+  <p class="article-meta">By <a href="/about/">Roman Galaniuk</a> · Published <time datetime="2026-12-19">19 December 2026</time> · Updated <time datetime="2026-12-21">21 December 2026</time></p>
   <div class="prose">
      <section>
        <p>Open one product URL and check the items below before rewriting titles across the catalog. The published examples are <a class="inline-link" href="/work/vector-ebike/">Vector Ebike</a> and <a class="inline-link" href="/work/udc-parts/">UDC Parts</a>. On Vector Ebike I set the catalog structure, added JSON-LD, and wrote a meta title and description for every product. On UDC Parts the SEO work included JSON-LD, redirects, and meta templates.</p>
@@ -137,6 +160,7 @@
   <div class="wrap footer-inner">
     <span>Roman Galaniuk</span>
     <span>Shopify developer in Ukraine</span>
+    <a href="/about/">About</a>
     <a href="/notes/">Notes</a>
     <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
     <button class="email-copy" type="button">Copy email</button>

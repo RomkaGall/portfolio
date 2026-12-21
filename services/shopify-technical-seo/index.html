@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shopify Technical SEO Services | Roman Galaniuk</title>
-  <meta name="description" content="Fix Shopify catalog structure, product metadata, JSON-LD, or redirects. Bring an SEO task list or send the pages that need work.">
+  <meta name="description" content="Shopify technical SEO for catalog structure, canonicals, product metadata, JSON-LD, hreflang, and redirects. Bring a task list or one page that needs work.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://romangalaniuk.com/services/shopify-technical-seo/">
   <link rel="icon" href="/images/favicon.ico?v=r3" sizes="any">
@@ -13,7 +13,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Roman Galaniuk">
   <meta property="og:title" content="Shopify Technical SEO Services | Roman Galaniuk">
-  <meta property="og:description" content="Fix Shopify catalog structure, product metadata, JSON-LD, or redirects. Bring an SEO task list or send the pages that need work.">
+  <meta property="og:description" content="Shopify technical SEO for catalog structure, canonicals, product metadata, JSON-LD, hreflang, and redirects. Bring a task list or one page that needs work.">
   <meta property="og:url" content="https://romangalaniuk.com/services/shopify-technical-seo/">
   <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
   <meta property="og:image:width" content="1200">
@@ -24,6 +24,31 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css?v=edit1">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://romangalaniuk.com/services/shopify-technical-seo/#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Roman Galaniuk", "item": "https://romangalaniuk.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Technical SEO", "item": "https://romangalaniuk.com/services/shopify-technical-seo/" }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://romangalaniuk.com/services/shopify-technical-seo/#service",
+        "name": "Shopify technical SEO",
+        "serviceType": "Shopify technical SEO",
+        "description": "Shopify technical SEO for catalog structure, canonicals, product metadata, JSON-LD, hreflang, and redirects.",
+        "url": "https://romangalaniuk.com/services/shopify-technical-seo/",
+        "provider": { "@id": "https://romangalaniuk.com/#roman" },
+        "areaServed": "EU and US"
+      }
+    ]
+  }
+  </script>
 </head>
 <body><header class="site-header">
   <div class="wrap header-inner">
@@ -43,10 +68,42 @@
   <p class="crumb"><a href="/">Roman Galaniuk</a> · Technical SEO</p>
   <h1>Technical SEO implementation for Shopify stores</h1>
   <div class="prose">
-     <section><h2>Choose what needs fixing</h2><p>We’ll agree which parts of the catalog need work. That could mean store structure, product titles and descriptions, structured data, or redirects.</p></section>
-     <section><h2>Send your SEO task list, or show me one page that needs work</h2><p>Send one product URL and the issue you can see: a wrong search title, mismatched structured data, or an old URL that reaches the wrong page. If an SEO specialist has already written a task list, I can work from it. We’ll agree which templates, products, or redirects are in scope.</p></section>
-     <section><h2>Check the work separately from the rankings</h2><p>Review the change where it was made: open the revised product page, check the metadata or JSON-LD, or follow the old URL to its destination. Search Console is a separate check. Agree what to watch and keep the reporting dates with the numbers. Rankings aren’t a deliverable.</p>
-     <p><a class="inline-link" href="/work/vector-ebike/">See the Vector Ebike case</a> · <a class="inline-link" href="/work/udc-parts/">See the UDC Parts case</a> · <a class="inline-link" href="/notes/shopify-technical-seo/">Read the technical SEO note</a> · <a class="inline-link" href="/work/sunset-fashion-la/">SunsetFashionLA specialist handoff</a> · <a class="inline-link" href="/services/shopify-ai-integration/">AI-assisted catalog work</a></p></section><section class="cta-box" id="contact">
+     <section>
+       <p>I implement technical SEO on Shopify stores: catalog structure, canonicals, product metadata, Product and Offer JSON-LD, hreflang, and redirects. Send an SEO task list or one product URL that is wrong. I estimate the implementation. Search Console stays a separate check, with the dates kept next to the numbers.</p>
+     </section>
+     <section>
+       <h2>What I check on a Shopify catalog</h2>
+       <ul>
+         <li>Duplicate product URLs. Shopify can serve the same product at <code>/products/product-name</code> and at <code>/collections/collection-name/products/product-name</code>. When the clean product URL is the one you want indexed, the collection path should canonical to it, and the clean URL should canonical to itself.</li>
+         <li>Filters and variants. A filtered collection such as <code>?filter.v.option.color=Black</code>, and a product URL with <code>?variant=</code>, keep a shopper’s selection in the address. If that selection should not be indexed on its own, the filtered collection should point to the main collection and the variant URL should point to the main product page.</li>
+         <li>Structured data. JSON-LD on a product page should include <code>Product</code> and <code>Offer</code>, and the name, image, price, currency, and availability should match the page a shopper sees.</li>
+         <li>Search titles. A visible product heading, a meta title, and a meta description are separate fields. A large catalog can use a meta template, or a title and description written for each product, depending on the brief.</li>
+         <li>Old addresses. A product that moved gets a 301 to the relevant page. A product that is gone, with no replacement, should return a real 404. I don’t send unrelated old URLs to the homepage.</li>
+         <li>More than one language or market. Each language or country URL should list the others in hreflang, and those versions should point back.</li>
+       </ul>
+       <p>The URL-by-URL version of this list is the <a class="inline-link" href="/notes/shopify-technical-seo/">Shopify product page SEO checklist</a>. A canonical states the URL you prefer. Search Console is where you see which URL Google selected.</p>
+     </section>
+     <section>
+       <h2>What is in scope</h2>
+       <p>We’ll agree which templates, products, or redirects are in the job. If an SEO specialist has already written the list, I implement that list. On <a class="inline-link" href="/work/sunset-fashion-la/">SunsetFashionLA</a> the specialist owned the SEO requests and I carried out the developer’s part: the page or template, the change, and how a reviewer can tell it is done.</p>
+       <p>The acceptance check is the change itself. Open the revised product page, read the metadata or JSON-LD, or follow the old URL to its destination. Rankings are not the deliverable.</p>
+     </section>
+     <section>
+       <h2>Where this work already shipped</h2>
+       <p>On <a class="inline-link" href="/work/vector-ebike/">Vector Ebike</a> I set the catalog structure, added JSON-LD, and wrote a meta title and description for every product. The store runs in English, German, and nine more European languages, so one product has more than one URL. The Search Console figures in that case belong to that store and those dates.</p>
+       <p>On <a class="inline-link" href="/work/udc-parts/">UDC Parts</a> the SEO work included JSON-LD, redirects, and meta templates. <a class="inline-link" href="/work/carvion-auto/">Carvion Auto</a> uses one Shopify Markets store with a domain for Germany, Czechia, Italy, Spain, France, and Latvia. Those domains create several URLs for the same mat. The Markets note covers that setup, and the checklist covers the hreflang check on a live product URL.</p>
+       <p><a class="inline-link" href="/work/vector-ebike/">Vector Ebike case</a> · <a class="inline-link" href="/work/udc-parts/">UDC Parts case</a> · <a class="inline-link" href="/notes/shopify-technical-seo/">Product page SEO checklist</a> · <a class="inline-link" href="/notes/shopify-markets-domains/">Carvion Auto’s country domains</a> · <a class="inline-link" href="/services/woocommerce-to-shopify/">Redirects during a WooCommerce migration</a> · <a class="inline-link" href="/services/shopify-ai-integration/">AI-assisted catalog work</a></p>
+     </section>
+     <section>
+       <h2>Questions about Shopify technical SEO</h2>
+       <h3>Can you fix metadata across a large catalog?</h3>
+       <p>Yes, in the form the catalog needs. On UDC Parts I used meta templates. On Vector Ebike I wrote a meta title and description for every product. Send a sample product and say whether you want a template or a title per product. If the copy is drafted with AI, a person still checks the facts before publication. That catalog step is <a class="inline-link" href="/services/shopify-ai-integration/">AI-assisted catalog work</a>.</p>
+       <h3>How do you keep search traffic when URLs change?</h3>
+       <p>WooCommerce product URLs often look like <code>/product/product-name/</code>. Shopify product URLs look like <code>/products/product-name</code>. I put the old addresses you still need on a redirect list and test a sample of 301s before the switch. The <a class="inline-link" href="/notes/woocommerce-to-shopify/">migration note</a> lists the records and the Search Console check after launch. A change in clicks in the first days after a URL change is not a finished result.</p>
+       <h3>How will we know the work is done?</h3>
+       <p>By the page or the redirect we agreed. We’ll also agree what to watch in Search Console and keep the reporting dates with the numbers.</p>
+     </section>
+     <section class="cta-box" id="contact">
   <h2>Send your store URL</h2>
   <p class="offer">I’ll reply within 24 hours with a free site analysis and an estimate. Implementation is paid.</p>
   <p class="contact-email">Email: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a> · <button class="email-copy" type="button">Copy email</button></p>
@@ -69,6 +126,7 @@
   <div class="wrap footer-inner">
     <span>Roman Galaniuk</span>
     <span>Shopify developer in Ukraine</span>
+    <a href="/about/">About</a>
     <a href="/notes/">Notes</a>
     <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
     <button class="email-copy" type="button">Copy email</button>
