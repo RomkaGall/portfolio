@@ -19,6 +19,7 @@ Studios can send a Figma link or a task list if the store is not live yet: https
 - [Speed](https://romangalaniuk.com/services/shopify-speed-optimization/)
 - [Technical SEO](https://romangalaniuk.com/services/shopify-technical-seo/)
 - [Shopify AI catalog work](https://romangalaniuk.com/services/shopify-ai-integration/)
+- [Shopify theme customization](https://romangalaniuk.com/services/shopify-theme-customization/)
 - [Studios](https://romangalaniuk.com/studios/)
 
 ## Cases
@@ -51,3 +52,6 @@ Studios can send a Figma link or a task list if the store is not live yet: https
 
 - [Shopify product page SEO checklist](https://romangalaniuk.com/notes/shopify-technical-seo/)
 - [What transfers from WooCommerce to Shopify](https://romangalaniuk.com/notes/woocommerce-to-shopify/)
+- [Do you need an app for a Shopify product configurator?](https://romangalaniuk.com/notes/shopify-product-configurator-app/)
+- [Shopify B2B or the BSS app: what changed on UDC Parts](https://romangalaniuk.com/notes/shopify-b2b-bss/)
+- [Shopify Markets with several domains: Carvion Auto in six EU countries](https://romangalaniuk.com/notes/shopify-markets-domains/)

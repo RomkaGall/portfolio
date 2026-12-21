@@ -4,26 +4,52 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shopify Product Page SEO Checklist | Roman Galaniuk</title>
-  <meta name="description" content="Check a Shopify product page for catalog context, metadata, and structured data. Learn what to document before comparing Search Console results.">
+  <meta name="description" content="Check a Shopify product page for duplicate collection URLs, canonical tags on filters and variants, Product and Offer JSON-LD, hreflang, alt text, and 404s.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://romangalaniuk.com/notes/shopify-technical-seo/">
   <link rel="icon" href="/images/favicon.ico?v=r3" sizes="any">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png?v=r3">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="article">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Roman Galaniuk">
   <meta property="og:title" content="Shopify Product Page SEO Checklist | Roman Galaniuk">
-  <meta property="og:description" content="Check a Shopify product page for catalog context, metadata, and structured data. Learn what to document before comparing Search Console results.">
+  <meta property="og:description" content="Check a Shopify product page for duplicate collection URLs, canonical tags on filters and variants, Product and Offer JSON-LD, hreflang, alt text, and 404s.">
   <meta property="og:url" content="https://romangalaniuk.com/notes/shopify-technical-seo/">
   <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Roman Galaniuk, Shopify developer">
+  <meta property="article:published_time" content="2026-12-19">
+  <meta property="article:modified_time" content="2026-12-21">
+  <meta property="article:author" content="Roman Galaniuk">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=seo1">
+  <link rel="stylesheet" href="/css/style.css?v=notes2">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Shopify product page SEO checklist",
+    "description": "Check a Shopify product page for duplicate collection URLs, canonical tags on filters and variants, Product and Offer JSON-LD, hreflang, alt text, and 404s.",
+    "datePublished": "2026-12-19",
+    "dateModified": "2026-12-21",
+    "author": {
+      "@type": "Person",
+      "name": "Roman Galaniuk",
+      "url": "https://romangalaniuk.com/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Roman Galaniuk",
+      "url": "https://romangalaniuk.com/"
+    },
+    "mainEntityOfPage": "https://romangalaniuk.com/notes/shopify-technical-seo/",
+    "image": "https://romangalaniuk.com/images/og.jpg",
+    "inLanguage": "en"
+  }
+  </script>
 </head>
 <body><header class="site-header">
   <div class="wrap header-inner">
@@ -42,11 +68,54 @@
 </header><main class="doc"><div class="wrap">
   <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/notes/">Notes</a> · Technical SEO</p>
   <h1>Shopify product page SEO checklist</h1>
+  <p class="article-meta">By <a href="/">Roman Galaniuk</a> · Published <time datetime="2026-12-19">19 December 2026</time> · Updated <time datetime="2026-12-21">21 December 2026</time></p>
   <div class="prose">
-     <section><h2>Look at the catalog before rewriting titles</h2><p>Start with how products are grouped and where their pages sit in the store. Then open a product page. Check its meta title, description, and structured data separately.</p></section>
-     <section><h2>Check who owns the product facts</h2><p>Metadata and structured data don’t replace clear product information. On Vector Ebike, I drafted articles and the client checked the facts before they went live.</p></section>
-     <section><h2>Keep the work and the measurement separate</h2><p>Record what you changed and keep the reporting window attached to the numbers. A change in clicks or impressions doesn’t tell you which edit made the difference.</p>
-     <p>The <a class="inline-link" href="/work/vector-ebike/">Vector Ebike case</a> records the work and the dated monthly figures. If you need help implementing changes, see <a class="inline-link" href="/services/shopify-technical-seo/">technical SEO services</a>.</p></section><section class="cta-box" id="contact">
+     <section>
+       <p>Open one product URL and check the items below before rewriting titles across the catalog. The published examples are <a class="inline-link" href="/work/vector-ebike/">Vector Ebike</a> and <a class="inline-link" href="/work/udc-parts/">UDC Parts</a>. On Vector Ebike I set the catalog structure, added JSON-LD, and wrote a meta title and description for every product. On UDC Parts the SEO work included JSON-LD, redirects, and meta templates.</p>
+       <p>This checklist is the page-level check. It does not replace a Search Console report, and a change in clicks does not show which item on this list made the difference.</p>
+     </section>
+     <section>
+       <h2>Start with the catalog, then the product URL</h2>
+       <p>Look at how products are grouped and where their pages sit in the store. Then open one product page. Check the visible product facts, the meta title, the meta description, and the structured data separately. A clear product title on the page does not prove that the search title, the canonical URL, or the JSON-LD match it.</p>
+       <p>On Vector Ebike, product, collection, and article texts were drafted with AI. Specs were checked against official documents, and the client checked the facts before publication. Metadata does not replace that product information.</p>
+     </section>
+     <section>
+       <h2>Duplicate URLs: /collections/x/products/y</h2>
+       <p>Shopify can serve the same product at more than one address. The clean product URL looks like <code>/products/product-name</code>. The same product can also open as <code>/collections/collection-name/products/product-name</code> when a shopper arrives from a collection.</p>
+       <p>Open both URLs for one product. The collection URL should point search engines at the clean <code>/products/</code> URL, usually through the canonical tag. If both URLs are indexable and describe themselves as the main page, the product is split across duplicates. Check a product that belongs to more than one collection, because that is where extra paths appear.</p>
+     </section>
+     <section>
+       <h2>Canonical tags on filters and variants</h2>
+       <p>Filtered collection URLs often add a query such as <code>?filter.v.option.color=Black</code> or another <code>?filter</code> parameter. Variant URLs add <code>?variant=</code> and a variant ID. Those addresses help a shopper keep a selection. They are usually not separate pages that should each be indexed as the product.</p>
+       <p>Open a filtered collection URL and a product URL with <code>?variant=</code>. Read the canonical tag. It should name the URL you want indexed: the clean collection URL for a filter, and the clean product URL for a variant, unless you have a deliberate reason to index that variant as its own page.</p>
+       <p>Also check the page title and description on those query URLs. A filter or variant URL that repeats the same indexable title as the clean page adds another duplicate, even when the canonical tag is present.</p>
+     </section>
+     <section>
+       <h2>JSON-LD for Product and Offer</h2>
+       <p>Structured data on a product page should describe the product a shopper can see. Check that the JSON-LD includes a <code>Product</code> and an <code>Offer</code>, and that the name, image, price, currency, and availability match the page.</p>
+       <p>A mismatch is a page problem, not a ranking theory. If the visible price is one amount and the Offer price is another, fix the source of that data before adding more markup. On Vector Ebike and UDC Parts, JSON-LD was part of the SEO work. The useful check is still the same: compare the markup with the product page in front of you.</p>
+     </section>
+     <section>
+       <h2>Hreflang when the store uses Markets or more than one language</h2>
+       <p>If the store serves more than one language or country, check hreflang on the product page. Each language or market URL should list the other versions, and those other versions should point back.</p>
+       <p><a class="inline-link" href="/work/carvion-auto/">Carvion Auto</a> uses one Shopify Markets store with a domain for each country: .de, .cz, .it, .es, .fr, and .lv. Vector Ebike runs in English, German, and nine more European languages. Those setups create more than one product URL. Hreflang is how a search engine can tell that the pages are versions of the same product, not unrelated duplicates. Confirm the tags on a live product URL. A Markets domain or a translated page does not prove the tags are present.</p>
+     </section>
+     <section>
+       <h2>Alt text on product images</h2>
+       <p>Open the product images and read the alt text. It should describe the product or the view in the image, such as the product name and the color, not a file name and not a repeated keyword list.</p>
+       <p>Check the first image and at least one variant image. A variant photo with empty or copied alt text is easy to miss if the review only looks at the product title.</p>
+     </section>
+     <section>
+       <h2>404s and old product URLs</h2>
+       <p>A product that was renamed, unpublished, or moved from another platform can leave an old URL behind. Open Search Console and look for 404s that still receive visits. Then open one of those URLs on the store.</p>
+       <p>If the product still exists, the old URL should 301 to the current product URL. If the product is gone, the URL should return a real 404, not a soft error page that looks like a product. On UDC Parts, redirects were part of the SEO work. After any catalog change, recheck a sample of old URLs rather than assuming the earlier redirects still match.</p>
+     </section>
+     <section>
+       <h2>Keep the work and the measurement separate</h2>
+       <p>Record what you changed on the product page: the URL, the canonical tag, the JSON-LD field, the alt text, or the redirect. Keep the reporting window attached to the Search Console numbers.</p>
+       <p>The <a class="inline-link" href="/work/vector-ebike/">Vector Ebike case</a> records the work and the dated monthly figures. Those figures belong to that store and those dates. They are not a promise that another catalog will move by the same amount. If you need help implementing changes, see <a class="inline-link" href="/services/shopify-technical-seo/">Shopify technical SEO services</a>.</p>
+     </section>
+     <section class="cta-box" id="contact">
   <h2>Send your store URL</h2>
   <p class="offer">I’ll reply within 24 hours with a free site analysis and an estimate.</p>
   <p class="contact-email">Email: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a> · <button class="email-copy" type="button">Copy email</button></p>
