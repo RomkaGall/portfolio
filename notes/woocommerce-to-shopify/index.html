@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=notes2">
+  <link rel="stylesheet" href="/css/style.css?v=edit1">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -91,9 +91,9 @@
        <p>After import, check a sample customer and a sample order: who the customer is, what they bought, and whether the order status is usable for staff. Do not treat a finished product import as proof that customers and orders arrived intact.</p>
      </section>
      <section>
-       <h2>Customer passwords do not transfer</h2>
-       <p>WooCommerce customer passwords do not import into Shopify. The two platforms do not share the same password hashes, so an imported customer cannot sign in with the old password.</p>
-       <p>Plan a password-reset email before launch. Tell staff that returning customers may need that reset before they can open an account on the new store. This is a customer step, not a product field, and it is easy to miss if the review only checks the catalog.</p>
+       <h2>Customer passwords do not transfer. Test how customers will sign in.</h2>
+       <p>Importing a WooCommerce customer record does not bring the customer’s old password into Shopify. Decide how returning customers will sign in before you switch stores. With <a class="inline-link" href="https://help.shopify.com/en/manual/customers/customer-accounts">Shopify customer accounts</a>, the default email sign-in sends a one-time code instead of asking for a password. If your store still uses a password-based account setup, plan for the activation or reset steps that setup requires.</p>
+       <p>Test a migrated customer profile using the sign-in flow you plan to launch. Check that the customer reaches the right account and can find the order history you expect to be available. Then tell staff what to say when returning customers ask how to sign in.</p>
      </section>
      <section>
        <h2>Theme features, plugins, and staff tools</h2>

@@ -6,7 +6,7 @@ Portfolio: https://romangalaniuk.com/
 Email: romangalanuk@gmail.com
 Reviews: https://freelancehunt.com/freelancer/RomanGalaniuk.html (5.0 from 30 reviews)
 
-Send a store URL, your email, and what needs to change. He replies within 24 hours with a free site analysis and an estimate. The fixes themselves are paid work.
+Send a store URL, your email, and what needs to change. He replies within 24 hours with a free site analysis and an estimate. Implementation is paid.
 
 Studios can send a Figma link or a task list if the store is not live yet: https://romangalaniuk.com/studios/
 
@@ -25,10 +25,10 @@ Studios can send a Figma link or a task list if the store is not live yet: https
 ## Cases
 
 - [Evamats](https://romangalaniuk.com/work/evamats/): custom theme and in-theme car-mat configurator for EVA car mats in Poland. Buyers choose car model, mat type, color, and edging, and see the mat before the cart.
-- [Carvion Auto](https://romangalaniuk.com/work/carvion-auto/): live in six EU markets. Theme from Figma, configurator, car-model search, Shopify Markets on .de, .cz, .it, .es, .fr, .lv.
-- [Vector Ebike](https://romangalaniuk.com/work/vector-ebike/): electric motorcycles, Germany, built from scratch. Google Search Console, last 16 months, all queries: 166K clicks, 6.85M impressions, 2.4% CTR, average position 7.3. Nov 2025–Oct 2026: 50 to 1,050 clicks/month and 1,000 to 35,000 impressions/month. Over 16 months, excluding the query “Vector”: 69.7K clicks. Other branded queries may still be included. The store also runs in English, German, and nine more European languages.
-- [UDC Parts](https://romangalaniuk.com/work/udc-parts/): built from scratch from Figma. Garden and small-engine parts, search by part brand and model. SEO work included JSON-LD, redirects, and meta templates. PageSpeed Insights lab performance scores: mobile 40 to 90, desktop 65 to 99.
-- [Alia Lingerie](https://romangalaniuk.com/work/alia-lingerie/): WooCommerce to Shopify, customizer rebuilt in the theme.
+- [Carvion Auto](https://romangalaniuk.com/work/carvion-auto/): live in six EU markets. Theme from Figma, car-model search, and the in-theme configurator reused from Evamats. One Shopify Markets store serves .de, .cz, .it, .es, .fr, and .lv.
+- [Vector Ebike](https://romangalaniuk.com/work/vector-ebike/): electric motorcycles, Germany, built from scratch. Google Search Console for vectorebike.com, search type Web. Last 16 months, all queries, brand name included: 166K clicks, 6.85M impressions, 2.4% CTR, average position 7.3. Monthly, Nov 2025–Oct 2026: 50 to 1,050 clicks and 1,000 to 35,000 impressions per month. Separate 16-month view excluding the query “Vector”: 69.7K clicks and 3.37M impressions. Other branded queries may still be included. AI drafted product, collection, and article copy; specs were checked against official documents, and the client checked the facts before publication. The store also runs in English, German, and nine more European languages.
+- [UDC Parts](https://romangalaniuk.com/work/udc-parts/): built from scratch from Figma. Garden and small-engine parts, search by part brand and model. SEO work included JSON-LD, redirects, and meta templates. B2B moved from the BSS app to Shopify B2B. PageSpeed Insights lab scores for the tested page: mobile 40 to 90, desktop 65 to 99. These are not field Core Web Vitals.
+- [Alia Lingerie](https://romangalaniuk.com/work/alia-lingerie/): WooCommerce to Shopify on a free theme. Products, customers, and orders moved; the product customizer was rebuilt in the theme.
 - [Clixo](https://romangalaniuk.com/work/clixo/): storefront sections from Figma as part of a team.
 - [Gloves in a Bottle](https://romangalaniuk.com/work/gloves-in-a-bottle/): live-store redesign from Figma, existing subscription app kept.
 - [The Lila Code](https://romangalaniuk.com/work/the-lila-code/): free theme, client references, subscriptions.
@@ -44,6 +44,11 @@ Studios can send a Figma link or a task list if the store is not live yet: https
 - [Player mods](https://romangalaniuk.com/work/player-mods/): built from scratch from a Figma design, with product-page customization.
 - [SunsetFashionLA](https://romangalaniuk.com/work/sunset-fashion-la/): built from scratch on a paid theme, with many SEO edits from an SEO specialist.
 - [Crawoo](https://romangalaniuk.com/work/crawoo/): many section edits.
+
+## Early storefront layout work
+
+These three projects were not built on Shopify.
+
 - [BCAA](https://romangalaniuk.com/work/bcaa/): storefront layout from Figma. One of the first large independent projects.
 - [Tvorcha](https://romangalaniuk.com/work/tvorcha/): storefront layout from Figma. One of the first large independent projects.
 - [DolceDonna](https://romangalaniuk.com/work/dolce-donna/): storefront layout from Figma. One of the first large independent projects.

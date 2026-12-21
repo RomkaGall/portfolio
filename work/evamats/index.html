@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Evamats Shopify Car Mat Configurator | Roman Galaniuk</title>
-  <meta name="description" content="How I built a Shopify theme and car mat configurator for Evamats, with a preview of the buyer’s choices before they add the mat to cart.">
+  <title>Evamats: Shopify Car Mat Configurator in the Theme</title>
+  <meta name="description" content="I built Evamats’ Shopify theme and car mat configurator. Shoppers choose model, mat type, color, and edging, and see the mat before adding to cart.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://romangalaniuk.com/work/evamats/">
   <link rel="icon" href="/images/favicon.ico?v=r3" sizes="any">
@@ -12,8 +12,8 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Roman Galaniuk">
-  <meta property="og:title" content="Evamats Shopify Car Mat Configurator | Roman Galaniuk">
-  <meta property="og:description" content="How I built a Shopify theme and car mat configurator for Evamats, with a preview of the buyer’s choices before they add the mat to cart.">
+  <meta property="og:title" content="Evamats: Shopify Car Mat Configurator in the Theme">
+  <meta property="og:description" content="I built Evamats’ Shopify theme and car mat configurator. Shoppers choose model, mat type, color, and edging, and see the mat before adding to cart.">
   <meta property="og:url" content="https://romangalaniuk.com/work/evamats/">
   <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
   <meta property="og:image:width" content="1200">
@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=seo1">
+  <link rel="stylesheet" href="/css/style.css?v=edit1">
 </head>
 <body><header class="site-header">
   <div class="wrap header-inner">
@@ -41,16 +41,11 @@
   </div>
 </header><main class="doc"><div class="wrap">
   <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/#work">Work</a> · Evamats</p>
-  <h1>Evamats: show buyers the mat they’ve configured</h1>
+  <h1>Evamats: a Shopify car mat configurator built into the theme</h1>
   <div class="prose">
-     <section><h2>Why an app didn’t fit</h2><p>Evamats sells EVA car mats in Poland. Buyers needed to choose a car model, mat type, color, and edging. No app covered the rules for those choices.</p></section>
-     <section><h2>What I built</h2><p>I built a custom Shopify theme and put the configurator in the theme. Buyers select their options and see what the mat will look like before adding it to cart.</p>
-     <figure class="figure"><img src="/images/evamats_2.webp" width="1417" height="989" alt="Evamats configurator showing car model, mat type, color, and edging options beside the mat preview"></figure></section>
-     <section><h2>What went live</h2><p>The configurator is live on evamats.pl. The buyer picks the car model, mat type, color, and edging, and sees the mat before it goes into the cart. That option logic lived in the theme, because no app covered it.</p>
-     <p>I reused the same configurator for the same client on <a class="inline-link" href="/work/carvion-auto/">Carvion Auto</a>, which is live in six EU markets. See <a class="inline-link" href="/services/shopify-product-configurator/">how I scope a product configurator</a> or <a class="inline-link" href="/notes/shopify-product-configurator-app/">whether a Shopify product configurator needs an app</a>.</p>
-     <p class="live-link"><a class="btn btn-ghost" href="https://evamats.pl/">evamats.pl</a></p></section><section class="cta-box" id="contact">
+     <section><h2>What the buyer needed to choose</h2><p>Evamats sells EVA car mats in Poland. The buyer needs to choose a car model, a mat type, a color, and an edging. Some of those choices describe the car; others describe the mat. The store needed to handle the rules that connect those choices and show the buyer what they were about to order.</p><p>The preview was part of the purchase, not a separate gallery of sample mats. A shopper could choose the color and edging and look at the mat with those choices before adding it to the cart. That is a more specific job than putting a list of colors next to a product image.</p><figure class="figure"><img src="/images/evamats_2.webp" width="1417" height="989" alt="Evamats car mat configurator with car model, mat type, color, and edging controls beside the mat preview."></figure></section><section><h2>Why I put the configurator in the theme</h2><p>No app covered the option rules Evamats needed. I built a custom Shopify theme and wrote the configurator into it. The theme handles the mat choices and the preview. The buyer can put together a configuration and look at it on the storefront instead of having to infer the result from a list of options.</p><p>I don’t start every configuration job by ruling out apps. Here the rules made the decision. An app has to cover the actual combinations a store sells and show whatever the buyer needs to confirm. If an app only covers part of that job, it does not answer the original brief.</p></section><section><h2>What we reviewed before publishing</h2><p>I used an unpublished theme to review the choices alongside the preview. The useful check was to walk through a configuration from the car model to the mat preview, then make sure the displayed mat still represented the choices after changing a selection. I worked through QA feedback on the theme before it was approved for publication.</p><p>That review looks at the two jobs together. A preview is not useful if it shows the wrong choice. Equally, a form that records the choices is not the whole job if the buyer cannot see what the mat will look like.</p></section><section><h2>Where the configurator went next</h2><p>The configurator went live on evamats.pl. I later reused it for the same client on Carvion Auto. The reuse is the connection between the two projects: Evamats is where I built the in-theme configurator, and Carvion is where it became part of a new storefront and multi-country rollout.</p><p>If you sell a product with dependent options, <a class="inline-link" href="#contact">send your store URL</a> with an example of a combination you sell and one you don’t. Say what the buyer should see before adding to cart. That gives me a starting point for the analysis and estimate.</p><p>See <a class="inline-link" href="/work/carvion-auto/">Carvion Auto’s reuse of the configurator</a>, <a class="inline-link" href="/services/shopify-product-configurator/">Shopify configurator development</a>, and <a class="inline-link" href="/notes/shopify-product-configurator-app/">how I decide between an app and a theme build</a>.</p><p class="live-link"><a class="btn btn-ghost" href="https://evamats.pl/">evamats.pl</a></p></section><section class="cta-box" id="contact">
   <h2>Send your store URL</h2>
-  <p class="offer">I’ll reply within 24 hours with a free site analysis and an estimate.</p>
+  <p class="offer">I’ll reply within 24 hours with a free site analysis and an estimate. Implementation is paid.</p>
   <p class="contact-email">Email: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a> · <button class="email-copy" type="button">Copy email</button></p>
   <form class="contact-form" action="https://formspree.io/f/mdezwnko" method="POST">
     <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">

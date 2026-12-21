@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=notes2">
+  <link rel="stylesheet" href="/css/style.css?v=edit1">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -81,14 +81,13 @@
      </section>
      <section>
        <h2>Duplicate URLs: /collections/x/products/y</h2>
-       <p>Shopify can serve the same product at more than one address. The clean product URL looks like <code>/products/product-name</code>. The same product can also open as <code>/collections/collection-name/products/product-name</code> when a shopper arrives from a collection.</p>
-       <p>Open both URLs for one product. The collection URL should point search engines at the clean <code>/products/</code> URL, usually through the canonical tag. If both URLs are indexable and describe themselves as the main page, the product is split across duplicates. Check a product that belongs to more than one collection, because that is where extra paths appear.</p>
+       <p>Shopify can serve the same product at <code>/products/product-name</code> and at <code>/collections/collection-name/products/product-name</code>. Open both paths for the same product. If the clean <code>/products/</code> address is the version you want indexed, check that the collection path points to it with a canonical tag. On the clean product URL, check that the canonical points back to itself.</p>
+       <p>Start with a product that belongs to more than one collection. If two paths each name themselves as canonical, check the theme and inspect the URLs in Google Search Console. A canonical tells Google which URL you prefer; it is not proof of which one Google selected.</p>
      </section>
      <section>
        <h2>Canonical tags on filters and variants</h2>
-       <p>Filtered collection URLs often add a query such as <code>?filter.v.option.color=Black</code> or another <code>?filter</code> parameter. Variant URLs add <code>?variant=</code> and a variant ID. Those addresses help a shopper keep a selection. They are usually not separate pages that should each be indexed as the product.</p>
-       <p>Open a filtered collection URL and a product URL with <code>?variant=</code>. Read the canonical tag. It should name the URL you want indexed: the clean collection URL for a filter, and the clean product URL for a variant, unless you have a deliberate reason to index that variant as its own page.</p>
-       <p>Also check the page title and description on those query URLs. A filter or variant URL that repeats the same indexable title as the clean page adds another duplicate, even when the canonical tag is present.</p>
+       <p>Open a filtered collection, for example <code>?filter.v.option.color=Black</code>, and a product variant URL with <code>?variant=</code> followed by its ID. These parameters keep a shopper’s selection in the URL. If you don’t intend to index the selection separately, check that the filtered collection points to the main collection and the variant points to the main product page.</p>
+       <p>Use the page title and description to spot URLs that may be serving the same content. Matching titles alone do not prove that both URLs are indexed. If you intentionally want a particular page indexed on its own, check its canonical and inspect the URL in Search Console rather than assuming a query parameter does or doesn’t make it indexable.</p>
      </section>
      <section>
        <h2>JSON-LD for Product and Offer</h2>
@@ -107,8 +106,8 @@
      </section>
      <section>
        <h2>404s and old product URLs</h2>
-       <p>A product that was renamed, unpublished, or moved from another platform can leave an old URL behind. Open Search Console and look for 404s that still receive visits. Then open one of those URLs on the store.</p>
-       <p>If the product still exists, the old URL should 301 to the current product URL. If the product is gone, the URL should return a real 404, not a soft error page that looks like a product. On UDC Parts, redirects were part of the SEO work. After any catalog change, recheck a sample of old URLs rather than assuming the earlier redirects still match.</p>
+       <p>Check old URLs reported as not found in Search Console, and start with addresses that customers or other sites still link to. Open a sample. If a product moved or has a direct replacement, use a 301 redirect to the relevant page. If there is no relevant replacement and the product is gone for good, return a real 404. Don’t redirect unrelated products to the homepage or serve a page that says “not found” with a success status.</p>
+       <p>On UDC Parts, redirects were part of the SEO work. After a product URL change, open several old addresses and confirm both the redirect and the destination instead of assuming the previous mapping still fits.</p>
      </section>
      <section>
        <h2>Keep the work and the measurement separate</h2>

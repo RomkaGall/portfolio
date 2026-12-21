@@ -632,6 +632,25 @@ html.motion .work-board.is-collapsed .case:nth-child(n+11).reveal.is-in {
     font-size: 0.95rem;
 }
 
+.case > p.case-note {
+    display: block;
+    -webkit-line-clamp: none;
+    overflow: visible;
+    margin-top: 0.75rem;
+}
+
+.work-early {
+    margin: 2.75rem 0 1.35rem;
+}
+
+.work-early h2 {
+    margin-bottom: 0.5rem;
+}
+
+.work-early p {
+    color: var(--muted);
+}
+
 .proof strong,
 .metric b {
     display: block;
