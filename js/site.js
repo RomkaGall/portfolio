@@ -1,5 +1,11 @@
 (function () {
     var emailAddress = "romangalanuk@gmail.com";
+    var lang = document.documentElement.lang === "uk" ? "uk" : "en";
+
+    function track(name, params) {
+        if (typeof window.gtag !== "function") return;
+        window.gtag("event", name, params || {});
+    }
 
     function copyText(value) {
         if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -22,7 +28,7 @@
         });
     }
 
-    var uk = document.documentElement.lang === "uk";
+    var uk = lang === "uk";
     var copy = {
         copied: uk ? "Скопійовано" : "Copied",
         sending: uk ? "Надсилаю…" : "Sending…",
@@ -37,6 +43,7 @@
 
     document.querySelectorAll(".email-copy").forEach(function (button) {
         button.addEventListener("click", function () {
+            track("contact_intent", { method: "copy", lang: lang });
             copyText(emailAddress).then(function () {
                 var original = button.getAttribute("data-label") || button.textContent;
                 button.setAttribute("data-label", original);
@@ -46,6 +53,43 @@
                 }, 1600);
             });
         });
+    });
+
+    document.addEventListener("click", function (event) {
+        var mailto = event.target.closest('a[href^="mailto:"]');
+        if (mailto) {
+            track("contact_intent", { method: "mailto", lang: lang });
+            return;
+        }
+
+        var langLink = event.target.closest(".lang-switch a");
+        if (langLink) {
+            var to = (langLink.getAttribute("hreflang") || langLink.lang || "").toLowerCase();
+            if (to === "en" || to === "uk") {
+                track("lang_switch", { to: to, lang: lang });
+            }
+            return;
+        }
+
+        var caseLink = event.target.closest(".case a");
+        if (caseLink) {
+            var path = caseLink.pathname || "";
+            var match = path.match(/\/work\/([^/]+)/);
+            if (match) {
+                track("case_open", { case_slug: match[1], lang: lang });
+            }
+            return;
+        }
+
+        var cta = event.target.closest(".nav-cta, .dock .btn, a.btn[href='#contact'], a.btn[href$='/#contact']");
+        if (cta) {
+            var ctaId = "cta";
+            if (cta.classList.contains("nav-cta")) ctaId = "nav";
+            else if (cta.closest(".dock")) ctaId = "dock";
+            else if (cta.closest(".hero")) ctaId = "hero";
+            else ctaId = "btn_contact";
+            track("cta_click", { cta_id: ctaId, lang: lang });
+        }
     });
 
     document.querySelectorAll(".contact-form").forEach(function (form) {
@@ -93,6 +137,10 @@
                 if (!success) {
                     throw new Error("send failed");
                 }
+                track("generate_lead", {
+                    form_type: storeOptional ? "studio" : "store",
+                    lang: lang
+                });
                 form.reset();
                 status.textContent = copy.sent;
             }).catch(function () {
@@ -136,6 +184,7 @@
         }
 
         function expandWork() {
+            track("show_more_work", { lang: lang });
             workBoard.classList.remove("is-collapsed");
             workBoard.style.maxHeight = "";
             workMore.setAttribute("aria-expanded", "true");
@@ -163,6 +212,36 @@
         window.addEventListener("load", setCollapsedHeight);
         workBoard.querySelectorAll("img").forEach(function (img) {
             if (!img.complete) img.addEventListener("load", setCollapsedHeight);
+        });
+    }
+
+    var sectionNodes = document.querySelectorAll("main .section[id]");
+    if (sectionNodes.length && "IntersectionObserver" in window) {
+        var seenKey = "ga_sections_" + location.pathname;
+        var seen = {};
+        try {
+            seen = JSON.parse(sessionStorage.getItem(seenKey) || "{}") || {};
+        } catch (error) {
+            seen = {};
+        }
+
+        var sectionObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (!entry.isIntersecting) return;
+                var sectionId = entry.target.id;
+                if (!sectionId || seen[sectionId]) return;
+                seen[sectionId] = 1;
+                try {
+                    sessionStorage.setItem(seenKey, JSON.stringify(seen));
+                } catch (error) {}
+                track("section_view", { section_id: sectionId, lang: lang });
+                sectionObserver.unobserve(entry.target);
+            });
+        }, { threshold: 0.35, rootMargin: "0px 0px -10% 0px" });
+
+        sectionNodes.forEach(function (section) {
+            if (seen[section.id]) return;
+            sectionObserver.observe(section);
         });
     }
 

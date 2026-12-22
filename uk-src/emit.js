@@ -87,6 +87,13 @@ ${canonicalTag}  <link rel="alternate" hreflang="uk" href="${canonical}">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css?v=uk3">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-R40ZEQTCLN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-R40ZEQTCLN');
+  </script>
 ${jsonld}</head>
 <body>${headerFixed}${page.main}
 <footer class="site-footer">
@@ -100,7 +107,7 @@ ${jsonld}</head>
   </div>
 </footer>
 <div class="dock"><a class="btn" href="${dockHref}">${dockLabel}</a></div>
-<script src="/js/site.js?v=uk1"></script>
+<script src="/js/site.js?v=ga1"></script>
 </body>
 </html>
 `;
