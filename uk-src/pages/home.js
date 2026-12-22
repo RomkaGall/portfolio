@@ -47,7 +47,7 @@ module.exports = {
       <div>
         <p class="kicker">Працюю в Україні</p>
         <h1>Фриланс Shopify-розробник для живих магазинів і нових збірок</h1>
-        <p class="lead">Я Роман Галанюк, Shopify-розробник з України. Збираю теми з Figma і лагоджу магазини, які вже продають: повільні сторінки, пошук товарів і кроки покупки — коли треба підібрати сумісну деталь або зібрати товар під замовлення.</p>
+        <p class="lead">Я Роман Галанюк, Shopify-розробник з України. Збираю теми з Figma і лагоджу магазини, які вже продають: повільні сторінки, пошук товарів і шлях покупця — коли треба підібрати сумісну деталь або зібрати товар під замовлення.</p>
         <ul class="hero-stats">
           <li><b>8</b><span>років у вебі</span></li>
           <li><b>6</b><span>років на Shopify</span></li>
@@ -72,7 +72,7 @@ module.exports = {
     <span class="glass-tile glass-tile-7" aria-hidden="true"></span>
     <span class="glass-tile glass-tile-8" aria-hidden="true"></span>
     <div class="wrap">
-      <h2>Яка Shopify-робота потрібна вашому магазину?</h2>
+      <h2>Яка робота на Shopify потрібна вашому магазину?</h2>
       <ul class="problem">
         <li><h3><a href="/uk/services/figma-to-shopify/">Тема Shopify з макета Figma</a></h3><p>Перетворю дизайн на нову тему або оновлю ту, якою ви вже користуєтесь. <a href="/uk/work/carvion-auto/">Carvion Auto</a> · <a href="/uk/work/clixo/">Clixo</a></p></li>
         <li><h3><a href="/uk/services/shopify-product-configurator/">Конфігуратор товару в Shopify</a></h3><p>Покупець збирає товар і бачить свій вибір ще до кошика. <a href="/uk/work/evamats/">Evamats</a></p></li>
@@ -88,111 +88,131 @@ module.exports = {
 
   <section class="section" id="work">
     <div class="wrap">
-      <h2>Обрані роботи на Shopify</h2>
+      <h2>Вибрані роботи на Shopify</h2>
       <div class="work-board is-collapsed" id="work-board">
       <div class="cases">
-        <article class="case">
+        <article class="case case-lead">
+          <p class="case-tag">SEO</p>
           <h3><a href="/uk/work/vector-ebike/">Vector Ebike</a></h3>
           <p>Зібрав Shopify-магазин з нуля для німецького продавця електромотоциклів.</p>
           <div class="metrics"><p class="metric"><b>50 → 1 050</b><span>кліків / місяць</span></p><p class="metric"><b>1 000 → 35 000</b><span>показів / місяць</span></p><p class="metric"><b>69,7 тис.</b><span>кліків без запиту «Vector», 16 місяців</span></p></div>
           <p class="case-note">Google Search Console, листопад 2025 — жовтень 2026: з 50 до 1 050 кліків на місяць; з 1 000 до 35 000 показів на місяць. В окремому зрізі за 16 місяців без запиту «Vector» лишилось 69,7 тис. кліків. Інші брендові запити там ще можуть бути.</p>
           <a href="/uk/work/vector-ebike/" aria-label="Відкрити кейс Vector Ebike"><img loading="lazy" decoding="async" src="/images/stores/vector.webp" width="960" height="600" alt="Головна вітрини Vector Ebike на Shopify"></a>
         </article>
-        <article class="case">
+        <article class="case case-lead">
+          <p class="case-tag">Пошук</p>
           <h3><a href="/uk/work/udc-parts/">UDC Parts</a></h3>
           <p>Зібрав магазин з нуля за Figma. Пошук за брендом і моделлю деталі, швидкість і SEO.</p>
-          <div class="metrics"><p class="metric"><b>40 → 90</b><span>PageSpeed, лабораторія, телефон</span></p><p class="metric"><b>65 → 99</b><span>PageSpeed, лабораторія, комп’ютер</span></p></div>
+          <div class="metrics"><p class="metric"><b>40 → 90</b><span>PageSpeed, лабораторна оцінка, телефон</span></p><p class="metric"><b>65 → 99</b><span>PageSpeed, лабораторна оцінка, комп’ютер</span></p></div>
           <p class="case-note">Лабораторні оцінки PageSpeed Insights для перевіреної сторінки: телефон з 40 до 90, комп’ютер з 65 до 99. Це не польові Core Web Vitals.</p>
           <a href="/uk/work/udc-parts/" aria-label="Відкрити кейс UDC Parts"><img loading="lazy" decoding="async" src="/images/stores/udc.webp" width="960" height="600" alt="Головна вітрини UDC Parts на Shopify"></a>
         </article>
-        <article class="case">
+        <article class="case case-lead">
+          <p class="case-tag">Конфігуратор</p>
           <h3><a href="/uk/work/evamats/">Evamats</a></h3>
           <p>Зробив тему і конфігуратор у ній. Покупець обирає модель авто, тип килимка, колір і окантовку — і бачить килимок до кошика.</p>
           <div class="metrics"><p class="metric"><b>Свій</b><span>конфігуратор без застосунку</span></p></div>
           <a href="/uk/work/evamats/" aria-label="Відкрити кейс Evamats"><img loading="lazy" decoding="async" src="/images/stores/evamats.webp" width="960" height="600" alt="Головна вітрини Evamats на Shopify"></a>
         </article>
-        <article class="case">
+        <article class="case case-lead">
+          <p class="case-tag">Ринки</p>
           <h3><a href="/uk/work/carvion-auto/">Carvion Auto</a></h3>
           <p>Тема з Figma, конфігуратор і пошук за моделлю авто. Один магазин, шість доменів країн.</p>
           <div class="metrics"><p class="metric"><b>Працює</b><span>на шести ринках ЄС</span></p></div>
           <a href="/uk/work/carvion-auto/" aria-label="Відкрити кейс Carvion Auto"><img loading="lazy" decoding="async" src="/images/stores/carvion.webp" width="960" height="600" alt="Головна вітрини Carvion Auto на Shopify"></a>
         </article>
         <article class="case">
+          <p class="case-tag">Перенесення</p>
           <h3><a href="/uk/work/alia-lingerie/">Alia Lingerie</a></h3>
           <p>З WooCommerce на Shopify. Конструктор товару зібрав наново в темі.</p>
           <a href="/uk/work/alia-lingerie/" aria-label="Відкрити кейс Alia Lingerie"><img loading="lazy" decoding="async" src="/images/stores/alia.webp" width="960" height="600" alt="Головна вітрини Alia Lingerie на Shopify"></a>
         </article>
         <article class="case">
+          <p class="case-tag">Секції</p>
           <h3><a href="/uk/work/clixo/">Clixo</a></h3>
           <p>Секції вітрини з Figma, у складі команди.</p>
           <a href="/uk/work/clixo/" aria-label="Відкрити кейс Clixo"><img loading="lazy" decoding="async" src="/images/stores/clixo.webp" width="960" height="600" alt="Головна вітрини Clixo на Shopify"></a>
         </article>
         <article class="case">
+          <p class="case-tag">Редизайн</p>
           <h3><a href="/uk/work/gloves-in-a-bottle/">Gloves in a Bottle</a></h3>
           <p>Редизайн з Figma, наявний застосунок підписок лишився.</p>
           <a href="/uk/work/gloves-in-a-bottle/" aria-label="Відкрити кейс Gloves in a Bottle"><img loading="lazy" decoding="async" src="/images/stores/gloves.webp" width="960" height="600" alt="Головна вітрини Gloves in a Bottle на Shopify"></a>
         </article>
         <article class="case">
+          <p class="case-tag">Підписки</p>
           <h3><a href="/uk/work/the-lila-code/">The Lila Code</a></h3>
           <p>Вітрина художниці на безкоштовній темі, за референсами клієнта, з підписками.</p>
           <a href="/uk/work/the-lila-code/" aria-label="Відкрити кейс The Lila Code"><img loading="lazy" decoding="async" src="/images/stores/lila.webp" width="960" height="600" alt="Головна вітрини The Lila Code на Shopify"></a>
         </article>
         <article class="case">
+          <p class="case-tag">Правки теми</p>
           <h3><a href="/uk/work/gala/">Gala</a></h3>
           <p>Додав кілька секцій і поправив уже наявний кастомний код.</p>
           <a href="/uk/work/gala/" aria-label="Відкрити кейс Gala"><img loading="lazy" decoding="async" src="/images/stores/gala.webp" width="960" height="600" alt="Вітрина Gala на Shopify"></a>
         </article>
         <article class="case">
+          <p class="case-tag">Варіанти</p>
           <h3><a href="/uk/work/alaya-swim/">Alaya Swim</a></h3>
           <p>Підтримка понад 100 варіантів, потім оновлення теми під рідні опції Shopify.</p>
           <a href="/uk/work/alaya-swim/" aria-label="Відкрити кейс Alaya Swim"><img loading="lazy" decoding="async" src="/images/stores/alaya.webp" width="960" height="600" alt="Вітрина Alaya Swim на Shopify"></a>
         </article>
         <article class="case">
+          <p class="case-tag">Збірка</p>
           <h3><a href="/uk/work/jd-greta/">JD Greta</a></h3>
           <p>З нуля на платній темі. Завантажив товари, налаштував метаполя і фільтри.</p>
           <a href="/uk/work/jd-greta/" aria-label="Відкрити кейс JD Greta"><img loading="lazy" decoding="async" src="/images/stores/jdgreta.webp" width="960" height="600" alt="Вітрина JD Greta на Shopify"></a>
         </article>
         <article class="case">
+          <p class="case-tag">Швидкість</p>
           <h3><a href="/uk/work/farfie/">F(A)RFIE</a></h3>
           <p>Багато правок у магазині, швидше завантаження і налаштування оплати.</p>
           <a href="/uk/work/farfie/" aria-label="Відкрити кейс F(A)RFIE"><img loading="lazy" decoding="async" src="/images/stores/farfie.webp" width="960" height="600" alt="Вітрина F(A)RFIE на Shopify"></a>
         </article>
         <article class="case">
+          <p class="case-tag">Сторінка товару</p>
           <h3><a href="/uk/work/elena-honch/">Elena Honch</a></h3>
           <p>Персоналізація на сторінці товару і допродажі.</p>
           <a href="/uk/work/elena-honch/" aria-label="Відкрити кейс Elena Honch"><img loading="lazy" decoding="async" src="/images/stores/elena.webp" width="960" height="600" alt="Вітрина Elena Honch на Shopify"></a>
         </article>
         <article class="case">
+          <p class="case-tag">Конфігуратор</p>
           <h3><a href="/uk/work/bright-and-shiny/">Bright&amp;Shiny</a></h3>
           <p>Конфігуратор через застосунок і друк замовлення для виробництва.</p>
           <a href="/uk/work/bright-and-shiny/" aria-label="Відкрити кейс Bright and Shiny"><img loading="lazy" decoding="async" src="/images/stores/bright.webp" width="960" height="600" alt="Вітрина Bright and Shiny на Shopify"></a>
         </article>
         <article class="case">
+          <p class="case-tag">Дизайн</p>
           <h3><a href="/uk/work/kudos/">Kudos</a></h3>
           <p>Багато змін у дизайні за Figma.</p>
           <a href="/uk/work/kudos/" aria-label="Відкрити кейс Kudos"><img loading="lazy" decoding="async" src="/images/stores/kudos.webp" width="960" height="600" alt="Вітрина Kudos на Shopify"></a>
         </article>
         <article class="case">
+          <p class="case-tag">Новий магазин</p>
           <h3><a href="/uk/work/beaconix/">Beaconix</a></h3>
           <p>З нуля за макетом Figma. Додав товари.</p>
           <a href="/uk/work/beaconix/" aria-label="Відкрити кейс Beaconix"><img loading="lazy" decoding="async" src="/images/stores/beaconix.webp" width="960" height="600" alt="Вітрина Beaconix на Shopify"></a>
         </article>
         <article class="case">
+          <p class="case-tag">Новий магазин</p>
           <h3><a href="/uk/work/nloqq/">Nloqq</a></h3>
           <p>З нуля за макетом Figma. Додав товари.</p>
           <a href="/uk/work/nloqq/" aria-label="Відкрити кейс Nloqq"><img loading="lazy" decoding="async" src="/images/stores/nloqq.webp" width="960" height="600" alt="Вітрина Nloqq на Shopify"></a>
         </article>
         <article class="case">
+          <p class="case-tag">Кастомізація</p>
           <h3><a href="/uk/work/player-mods/">Player mods</a></h3>
           <p>З нуля за Figma, з кастомізацією на сторінці товару.</p>
           <a href="/uk/work/player-mods/" aria-label="Відкрити кейс Player mods"><img loading="lazy" decoding="async" src="/images/stores/mods.webp" width="960" height="600" alt="Вітрина Player mods на Shopify"></a>
         </article>
         <article class="case">
+          <p class="case-tag">SEO</p>
           <h3><a href="/uk/work/sunset-fashion-la/">SunsetFashionLA</a></h3>
           <p>З нуля на платній темі, багато SEO-правок від SEO-спеціаліста.</p>
           <a href="/uk/work/sunset-fashion-la/" aria-label="Відкрити кейс SunsetFashionLA"><img loading="lazy" decoding="async" src="/images/stores/sunset.webp" width="960" height="600" alt="Вітрина SunsetFashionLA на Shopify"></a>
         </article>
         <article class="case">
+          <p class="case-tag">Секції</p>
           <h3><a href="/uk/work/crawoo/">Crawoo</a></h3>
           <p>Багато правок у секціях.</p>
           <a href="/uk/work/crawoo/" aria-label="Відкрити кейс Crawoo"><img loading="lazy" decoding="async" src="/images/stores/crawoo.webp" width="960" height="600" alt="Вітрина Crawoo на Shopify"></a>
@@ -204,16 +224,19 @@ module.exports = {
       </div>
       <div class="cases">
         <article class="case">
+          <p class="case-tag">Верстка</p>
           <h3><a href="/uk/work/bcaa/">BCAA</a></h3>
           <p>Один із перших великих самостійних проєктів. Зверстав вітрину за Figma.</p>
           <a href="/uk/work/bcaa/" aria-label="Відкрити кейс BCAA"><img loading="lazy" decoding="async" src="/images/stores/bcaa.webp" width="960" height="600" alt="Вітрина магазину спортивного харчування BCAA"></a>
         </article>
         <article class="case">
+          <p class="case-tag">Верстка</p>
           <h3><a href="/uk/work/tvorcha/">Tvorcha</a></h3>
           <p>Один із перших великих самостійних проєктів. Зверстав вітрину за Figma.</p>
           <a href="/uk/work/tvorcha/" aria-label="Відкрити кейс Tvorcha"><img loading="lazy" decoding="async" src="/images/stores/tvorcha.webp" width="960" height="600" alt="Вітрина крамниці Tvorcha"></a>
         </article>
         <article class="case">
+          <p class="case-tag">Верстка</p>
           <h3><a href="/uk/work/dolce-donna/">DolceDonna</a></h3>
           <p>Один із перших великих самостійних проєктів. Зверстав вітрину за Figma.</p>
           <a href="/uk/work/dolce-donna/" aria-label="Відкрити кейс DolceDonna"><img loading="lazy" decoding="async" src="/images/stores/dolce.webp" width="960" height="600" alt="Вітрина магазину одягу DolceDonna"></a>
@@ -286,7 +309,7 @@ module.exports = {
         </details>
         <details>
           <summary>Живий магазин зміниться до того, як я подивлюсь роботу?</summary>
-          <p>Ні. Ви дивитесь роботу на неопублікованій темі, перш ніж вона буде опублікована.</p>
+          <p>Ні. Ви бачите зміни в темі, яку ще не опублікували.</p>
         </details>
         <details>
           <summary>Що надіслати?</summary>
@@ -298,11 +321,11 @@ module.exports = {
         </details>
         <details>
           <summary>Ви тільки збираєте нові магазини?</summary>
-          <p>Ні. Я також лагоджу живі: повільні сторінки, браковані функції, <a href="/uk/services/shopify-theme-customization/">доопрацювання теми</a>, пошук і технічне SEO.</p>
+          <p>Ні. Я також лагоджу магазини, які вже працюють: повільні сторінки, функції, яких бракує, <a href="/uk/services/shopify-theme-customization/">доопрацювання теми</a>, пошук і технічне SEO.</p>
         </details>
         <details>
           <summary>Який доступ потрібен?</summary>
-          <p>Доступ до адмінки Shopify або акаунт співробітника, щоб я міг правити тему. Роботу ви дивитесь на неопублікованій темі, перш ніж вона піде в ефір.</p>
+          <p>Доступ до адмінки Shopify або обліковий запис співробітника, щоб я міг правити тему. Роботу ви дивитесь на неопублікованій темі, перш ніж вона піде в ефір.</p>
         </details>
         <details>
           <summary>Що після запуску?</summary>

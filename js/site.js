@@ -33,7 +33,7 @@
         copied: uk ? "Скопійовано" : "Copied",
         sending: uk ? "Надсилаю…" : "Sending…",
         sent: uk ? "Надіслано. Відповім протягом 24 годин." : "Sent. I’ll reply within 24 hours.",
-        failed: uk ? "Форма не пішла. Напишіть на " : "The form did not send. Write to ",
+        failed: uk ? "Форма не надіслалась. Напишіть на " : "The form did not send. Write to ",
         notLive: uk ? "Ще не запущено" : "Not live yet",
         studioSubject: uk ? "Бриф від студії" : "Studio brief",
         storeSubject: uk ? "Запит на розбір магазину" : "Store analysis request",

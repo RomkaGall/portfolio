@@ -71,7 +71,7 @@ module.exports = {
         <li><a class="inline-link" href="/uk/services/shopify-speed-optimization/">Швидкість</a> і <a class="inline-link" href="/uk/services/shopify-technical-seo/">технічне SEO</a></li>
         <li><a class="inline-link" href="/uk/services/shopify-ai-integration/">Каталог з допомогою ШІ</a>, коли людина перевіряє факти до публікації</li>
         <li><a class="inline-link" href="/uk/services/shopify-theme-customization/">Доопрацювання теми</a> на живих магазинах</li>
-        <li><a class="inline-link" href="/uk/studios/">Розробка на підмогу ecommerce-студіям</a></li>
+        <li><a class="inline-link" href="/uk/studios/">Розробка для ecommerce-студій</a></li>
       </ul>
     </section>
     <section>
@@ -79,7 +79,7 @@ module.exports = {
       <p>Пишу на Liquid, JavaScript, HTML і CSS. Можу зібрати невеликий власний застосунок Shopify, коли жоден готовий не підходить. Працюю українською, англійською і російською. Коли магазин уже запущений, можу й далі його підтримувати: додавати функції і виправляти помилки.</p>
     </section>
     <section>
-      <h2>Обрані роботи</h2>
+      <h2>Вибрані роботи</h2>
       <ul>
         <li><a class="inline-link" href="/uk/work/evamats/">Evamats</a> — своя тема і конфігуратор автокилимків у темі</li>
         <li><a class="inline-link" href="/uk/work/carvion-auto/">Carvion Auto</a> — тема з Figma, пошук за моделлю авто, шість доменів країн ЄС</li>
