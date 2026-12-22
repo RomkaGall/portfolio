@@ -22,12 +22,25 @@
         });
     }
 
+    var uk = document.documentElement.lang === "uk";
+    var copy = {
+        copied: uk ? "Скопійовано" : "Copied",
+        sending: uk ? "Надсилаю…" : "Sending…",
+        sent: uk ? "Надіслано. Відповім протягом 24 годин." : "Sent. I’ll reply within 24 hours.",
+        failed: uk ? "Форма не пішла. Напишіть на " : "The form did not send. Write to ",
+        notLive: uk ? "Ще не запущено" : "Not live yet",
+        studioSubject: uk ? "Бриф від студії" : "Studio brief",
+        storeSubject: uk ? "Запит на розбір магазину" : "Store analysis request",
+        openMenu: uk ? "Відкрити меню" : "Open menu",
+        closeMenu: uk ? "Закрити меню" : "Close menu"
+    };
+
     document.querySelectorAll(".email-copy").forEach(function (button) {
         button.addEventListener("click", function () {
             copyText(emailAddress).then(function () {
                 var original = button.getAttribute("data-label") || button.textContent;
                 button.setAttribute("data-label", original);
-                button.textContent = "Copied";
+                button.textContent = copy.copied;
                 window.setTimeout(function () {
                     button.textContent = original;
                 }, 1600);
@@ -50,11 +63,11 @@
                 return;
             }
             if (store && !/^https?:\/\//i.test(store)) store = "https://" + store;
-            if (!store) store = "Not live yet";
+            if (!store) store = copy.notLive;
 
             status.hidden = false;
             status.classList.remove("is-error");
-            status.textContent = "Sending…";
+            status.textContent = copy.sending;
             button.disabled = true;
 
             fetch("https://formspree.io/f/mdezwnko", {
@@ -68,7 +81,7 @@
                     email: email,
                     change: change,
                     _replyto: email,
-                    _subject: form.hasAttribute("data-optional-store") ? "Studio brief" : "Store analysis request",
+                    _subject: (form.hasAttribute("data-optional-store") ? copy.studioSubject : copy.storeSubject) + (uk ? " (UK)" : " (EN)"),
                     _gotcha: form._gotcha ? form._gotcha.value : ""
                 })
             }).then(function (response) {
@@ -81,10 +94,10 @@
                     throw new Error("send failed");
                 }
                 form.reset();
-                status.textContent = "Sent. I’ll reply within 24 hours.";
+                status.textContent = copy.sent;
             }).catch(function () {
                 status.classList.add("is-error");
-                status.textContent = "The form did not send. Write to " + emailAddress + ".";
+                status.textContent = copy.failed + emailAddress + ".";
             }).then(function () {
                 button.disabled = false;
             });
@@ -97,14 +110,14 @@
         toggle.addEventListener("click", function () {
             var open = nav.classList.toggle("is-open");
             toggle.setAttribute("aria-expanded", open ? "true" : "false");
-            toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+            toggle.setAttribute("aria-label", open ? copy.closeMenu : copy.openMenu);
         });
 
         nav.addEventListener("click", function (event) {
             if (event.target.closest("a")) {
                 nav.classList.remove("is-open");
                 toggle.setAttribute("aria-expanded", "false");
-                toggle.setAttribute("aria-label", "Open menu");
+                toggle.setAttribute("aria-label", copy.openMenu);
             }
         });
     }

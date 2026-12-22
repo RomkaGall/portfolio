@@ -1,13 +1,14 @@
 # Roman Galaniuk
 
-> Roman Galaniuk is a freelance Shopify developer based in Ukraine. He builds themes from Figma, custom product configurators, and fitment search, and works on live Shopify stores. He migrates stores from WooCommerce to Shopify. Web since 2018, Shopify since 2020. 150+ projects, including small fixes. 23 projects are in the portfolio. English, Ukrainian, and Russian.
+> Roman Galaniuk is a freelance Shopify developer based in Ukraine. He builds themes from Figma, custom product configurators, and fitment search, and works on live Shopify stores. He moves stores onto Shopify from another CMS. WooCommerce is one example. Web since 2018, Shopify since 2020. 150+ projects, including small fixes. 23 projects are in the portfolio. English, Ukrainian, and Russian.
 
 Portfolio: https://romangalaniuk.com/
+Ukrainian: https://romangalaniuk.com/uk/
 About: https://romangalaniuk.com/about/
 Email: romangalanuk@gmail.com
 Reviews: https://freelancehunt.com/freelancer/RomanGalaniuk.html (5.0 from 30 reviews)
 
-Send a store URL, your email, and what needs to change. He replies within 24 hours with a free site analysis and an estimate. Implementation is paid.
+Send a store URL, your email, and what needs to change. He replies within 24 hours with a free site analysis and an estimate.
 
 Studios can send a Figma link or a task list if the store is not live yet: https://romangalaniuk.com/studios/
 
@@ -16,7 +17,7 @@ Studios can send a Figma link or a task list if the store is not live yet: https
 - [Figma to Shopify](https://romangalaniuk.com/services/figma-to-shopify/)
 - [Product configurator](https://romangalaniuk.com/services/shopify-product-configurator/)
 - [Fitment search](https://romangalaniuk.com/services/shopify-fitment-search/)
-- [WooCommerce to Shopify](https://romangalaniuk.com/services/woocommerce-to-shopify/)
+- [Moving a store to Shopify](https://romangalaniuk.com/services/woocommerce-to-shopify/)
 - [Speed](https://romangalaniuk.com/services/shopify-speed-optimization/)
 - [Technical SEO](https://romangalaniuk.com/services/shopify-technical-seo/)
 - [Shopify AI catalog work](https://romangalaniuk.com/services/shopify-ai-integration/)

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Що переїжджає з WooCommerce на Shopify | Роман Галанюк</title>
+  <meta name="description" content="Чеклист перенесення: товари, варіанти, зображення, клієнти, замовлення, паролі, плагіни, редіректи 301 і метазаголовки. Приклад — Alia Lingerie.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://romangalaniuk.com/uk/notes/woocommerce-to-shopify/">
+  <link rel="alternate" hreflang="uk" href="https://romangalaniuk.com/uk/notes/woocommerce-to-shopify/">
+  <link rel="alternate" hreflang="en" href="https://romangalaniuk.com/notes/woocommerce-to-shopify/">
+  <link rel="alternate" hreflang="x-default" href="https://romangalaniuk.com/notes/woocommerce-to-shopify/">
+  <link rel="icon" href="/images/favicon.ico?v=r3" sizes="any">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png?v=r3">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="Роман Галанюк">
+  <meta property="og:title" content="Що переїжджає з WooCommerce на Shopify | Роман Галанюк">
+  <meta property="og:description" content="Чеклист перенесення: товари, варіанти, зображення, клієнти, замовлення, паролі, плагіни, редіректи 301 і метазаголовки. Приклад — Alia Lingerie.">
+  <meta property="og:url" content="https://romangalaniuk.com/uk/notes/woocommerce-to-shopify/">
+  <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Роман Галанюк, Shopify-розробник">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css?v=uk3">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Роман Галанюк", "item": "https://romangalaniuk.com/uk/" },
+      { "@type": "ListItem", "position": 2, "name": "Нотатки", "item": "https://romangalaniuk.com/uk/notes/" },
+      { "@type": "ListItem", "position": 3, "name": "Міграції", "item": "https://romangalaniuk.com/uk/notes/woocommerce-to-shopify/" }
+    ]
+  }
+  </script>
+</head>
+<body><header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/uk/">Роман Галанюк</a>
+    <button class="nav-toggle" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Головне">
+      <ul>
+        <li><a href="/uk/#services">Послуги</a></li>
+        <li><a href="/uk/#work">Роботи</a></li>
+        <li><a href="/uk/studios/">Студіям</a></li>
+        <li><a href="/uk/notes/" aria-current="page">Нотатки</a></li>
+        <li class="lang-switch"><a href="/notes/woocommerce-to-shopify/" hreflang="en" lang="en">EN</a><span aria-hidden="true">/</span><a href="/uk/notes/woocommerce-to-shopify/" hreflang="uk" lang="uk" aria-current="page">UA</a></li>
+        <li><a href="#contact" class="nav-cta">Надіслати магазин</a></li>
+      </ul>
+    </nav>
+  </div>
+</header><main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/uk/">Роман Галанюк</a> · <a href="/uk/notes/">Нотатки</a> · Міграції</p>
+  <h1>Що переїжджає з WooCommerce на Shopify?</h1>
+  <div class="prose">
+
+  <p class="article-meta"><a href="/uk/about/">Роман Галанюк</a> · опубліковано <time datetime="2026-12-19">19 грудня 2026</time> · оновлено <time datetime="2026-12-21">21 грудня 2026</time></p>
+     <section>
+       <p>Це чеклист перенесення для міграції з WooCommerce на Shopify. Опублікований приклад — <a class="inline-link" href="/uk/work/alia-lingerie/">Alia Lingerie</a>, магазин білизни в Польщі. У тому переїзді замовлення, клієнти й товари пішли в Shopify на безкоштовну тему. Конструктор товару з даними не переїхав. Я зібрав його в темі Shopify.</p>
+       <p>Списками нижче користуйтесь на своєму магазині. Вдалий імпорт товарів не доводить, що разом із ними приїхали варіанти, клієнти, замовлення, старі адреси чи заголовки для пошуку.</p>
+     </section>
+     <section>
+       <h2>Товари, варіанти й зображення</h2>
+       <p>Почніть із картки товару. Покладіть ці поля в список перенесення, якщо магазин ними користується:</p>
+       <ul>
+         <li>Назва, опис, SKU, ціна і залишок</li>
+         <li>Варіанти, коли покупець купує розмір, колір або іншу опцію, а не один батьківський товар</li>
+         <li>Зображення товару, зокрема те, яке покупець бачить першим</li>
+       </ul>
+       <p>На Alia Lingerie товари переїхали. Якщо старий магазин має варіанти або зображення, покладіть їх у ту саму перевірку. Після імпорту відкрийте ті самі зразки в Shopify і порівняйте назву, варіанти, ціну, залишок і зображення з WooCommerce.</p>
+       <p>Колекції — окрема перевірка. У Shopify це колекції. Категорія WooCommerce сама не стає тією структурою колекцій, якою ви хочете, щоб покупець користувався. Випишіть групи, якими люди ходять, і перевірте їх після імпорту.</p>
+     </section>
+     <section>
+       <h2>Клієнти й замовлення</h2>
+       <p>Клієнти й замовлення — записи магазину, не дизайн теми. На Alia Lingerie і те, і те переїхало разом із товарами. У картці клієнта можуть бути ім’я, пошта й адреси. Історія замовлень допомагає команді відповісти на питання про минулу покупку.</p>
+       <p>Після імпорту перевірте зразок клієнта і зразок замовлення: хто це, що купив і чи статус замовлення придатний для команди. Не вважайте готовий імпорт товарів доказом, що клієнти й замовлення приїхали цілими.</p>
+     </section>
+     <section>
+       <h2>Паролі клієнтів не переїжджають. Перевірте, як люди входитимуть.</h2>
+       <p>Імпорт картки клієнта з WooCommerce не привозить старий пароль у Shopify. До перемикання магазинів вирішіть, як постійні покупці входитимуть. У <a class="inline-link" href="https://help.shopify.com/en/manual/customers/customer-accounts">акаунтах покупців Shopify</a> вхід поштою за замовчуванням надсилає одноразовий код, а не питає пароль. Якщо магазин і далі на паролях, заплануйте активацію або скидання, яких це налаштування вимагає.</p>
+       <p>Перевірте перенесений профіль на тому вході, з яким збираєтесь запускатись. Переконайтесь, що покупець потрапляє в потрібний акаунт і бачить історію замовлень, яку ви очікуєте. Потім скажіть команді, що відповідати, коли постійні покупці питають, як увійти.</p>
+     </section>
+     <section>
+       <h2>Можливості теми, плагіни й інструменти команди</h2>
+       <p>Картка товару не описує крок покупки. Пройдіть покупку на старому магазині і випишіть будь-який крок, який нова тема має відтворити. На Alia Lingerie таким кроком був конструктор товару. З товарами він не переїхав, тож я зібрав його в темі Shopify.</p>
+       <p>Плагіни WooCommerce імпортом не стають застосунками Shopify. Перелічіть плагіни, якими команда користується для цін, доставки, пошти чи статусу замовлення. На Alia після переїзду невеликий застосунок оновлює ціни пакетом. Telegram-бот стежить за новими замовленнями і заявками на передзвін і змінює внутрішні статуси. Це операції магазину. Їм потрібен свій список.</p>
+       <p>Спитайте, що відбувається після замовлення: як команда оновлює ціни, знаходить нові замовлення, обробляє передзвони і змінює статуси. Перегляд вітрини цих задач не покаже.</p>
+     </section>
+     <section>
+       <h2>301 зі старих адрес товарів</h2>
+       <p>Старі посилання приходять і після міграції: закладки, листи, реклама, результати пошуку. URL товарів WooCommerce часто виглядають як <code>/product/product-name/</code>. У Shopify — як <code>/products/product-name</code>.</p>
+       <p>Список редіректів зробіть до перемикання. Кожен старий URL товару, який ще потрібен, зведіть на новий URL товару в Shopify і поставте 301, щоб стара адреса вела на нову. Те саме зробіть для URL категорій і інших сторінок, на які ще заходять.</p>
+       <p>Потім перевірте зразок. Відкрийте стару адресу <code>/product/</code> і підтвердьте, що вона сідає на відповідну <code>/products/</code>. Редірект, який кидає кожен старий товар на головну, або лишає стару адресу як 404, ще не готовий. Редіректи кладіть в обсяг міграції. Вони зникають з очей, якщо перевірка лише відкриває нову вітрину.</p>
+     </section>
+     <section>
+       <h2>Метазаголовки й описи</h2>
+       <p>Назва товару — не те саме, що заголовок у пошуку. Багато магазинів WooCommerce тримають SEO-заголовок і метаопис на товарі. Ці поля не допоможуть, якщо лишаться на старому магазині.</p>
+       <p>Додайте метазаголовки й описи до списку перенесення. Після імпорту відкрийте сторінку товару і перевірте тег title і метаопис. У Shopify ця перевірка окрема від видимої назви, яку покупець бачить на сторінці.</p>
+     </section>
+     <section>
+       <h2>Після запуску загляньте в Search Console</h2>
+       <p>Коли новий магазин уже в ефірі, відкрийте Google Search Console. Шукайте 404 зі старих адрес і перевірте, що адреси, які ви хочете в індексі, — це нові адреси Shopify. Забутий редірект з’являється тут як відсутня сторінка, не як проблема дизайну.</p>
+       <p>Дату запуску тримайте поруч із будь-яким пізнішим звітом пошуку. Зміна кліків або показів у перші дні після зміни адрес — ще не готовий результат, і вона не показує, який редірект або заголовок її спричинив.</p>
+     </section>
+     <section>
+       <h2>Що надіслати</h2>
+       <p>Надішліть посилання на магазин і записи, які не можна втратити. Переношу магазини на Shopify з іншої CMS. Цей чеклист — приклад для WooCommerce.</p>
+       <p><a class="inline-link" href="/uk/work/alia-lingerie/">Що переїхало і що я зібрав наново для Alia Lingerie</a> · <a class="inline-link" href="/uk/services/woocommerce-to-shopify/">Перенесення на Shopify</a></p>
+     </section>
+     <section class="cta-box" id="contact">
+  <h2>Надішліть посилання на магазин</h2>
+  <p class="offer">Протягом 24 годин відповім безкоштовним розбором сайту й оцінкою.</p>
+  <p class="contact-email">Пошта: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a> · <button class="email-copy" type="button">Скопіювати пошту</button></p>
+  <form class="contact-form" action="https://formspree.io/f/mdezwnko" method="POST">
+    <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label>Посилання на магазин
+      <input name="store" type="text" inputmode="url" autocomplete="url" required placeholder="https://yourstore.com">
+    </label>
+    <label>Ваша пошта
+      <input name="email" type="email" autocomplete="email" required placeholder="you@store.com">
+    </label>
+    <label>Що треба змінити
+      <textarea name="change" rows="4" required placeholder="Повільні сторінки, бракує функції або треба змінити тему"></textarea>
+    </label>
+    <button class="btn" type="submit">Надіслати</button>
+    <p class="form-status" role="status" hidden></p>
+  </form>
+</section>
+  </div>
+</div></main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>Роман Галанюк</span>
+    <span>Shopify-розробник в Україні</span>
+    <a href="/uk/about/">Про мене</a>
+    <a href="/uk/notes/">Нотатки</a>
+    <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
+    <button class="email-copy" type="button">Скопіювати пошту</button>
+  </div>
+</footer>
+<div class="dock"><a class="btn" href="#contact">Надіслати магазин</a></div>
+<script src="/js/site.js?v=uk1"></script>
+</body>
+</html>

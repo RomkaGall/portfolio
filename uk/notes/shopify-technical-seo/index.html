@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Чеклист SEO для сторінки товару в Shopify | Роман Галанюк</title>
+  <meta name="description" content="Відкрийте один товар у Shopify і перевірте дублі URL, canonical, JSON-LD, hreflang, alt-текст і старі адреси, перш ніж переписувати заголовки всього каталогу.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://romangalaniuk.com/uk/notes/shopify-technical-seo/">
+  <link rel="alternate" hreflang="uk" href="https://romangalaniuk.com/uk/notes/shopify-technical-seo/">
+  <link rel="alternate" hreflang="en" href="https://romangalaniuk.com/notes/shopify-technical-seo/">
+  <link rel="alternate" hreflang="x-default" href="https://romangalaniuk.com/notes/shopify-technical-seo/">
+  <link rel="icon" href="/images/favicon.ico?v=r3" sizes="any">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png?v=r3">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="Роман Галанюк">
+  <meta property="og:title" content="Чеклист SEO для сторінки товару в Shopify | Роман Галанюк">
+  <meta property="og:description" content="Відкрийте один товар у Shopify і перевірте дублі URL, canonical, JSON-LD, hreflang, alt-текст і старі адреси, перш ніж переписувати заголовки всього каталогу.">
+  <meta property="og:url" content="https://romangalaniuk.com/uk/notes/shopify-technical-seo/">
+  <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Роман Галанюк, Shopify-розробник">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css?v=uk3">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Роман Галанюк", "item": "https://romangalaniuk.com/uk/" },
+      { "@type": "ListItem", "position": 2, "name": "Нотатки", "item": "https://romangalaniuk.com/uk/notes/" },
+      { "@type": "ListItem", "position": 3, "name": "Технічне SEO", "item": "https://romangalaniuk.com/uk/notes/shopify-technical-seo/" }
+    ]
+  }
+  </script>
+</head>
+<body><header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/uk/">Роман Галанюк</a>
+    <button class="nav-toggle" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Головне">
+      <ul>
+        <li><a href="/uk/#services">Послуги</a></li>
+        <li><a href="/uk/#work">Роботи</a></li>
+        <li><a href="/uk/studios/">Студіям</a></li>
+        <li><a href="/uk/notes/" aria-current="page">Нотатки</a></li>
+        <li class="lang-switch"><a href="/notes/shopify-technical-seo/" hreflang="en" lang="en">EN</a><span aria-hidden="true">/</span><a href="/uk/notes/shopify-technical-seo/" hreflang="uk" lang="uk" aria-current="page">UA</a></li>
+        <li><a href="#contact" class="nav-cta">Надіслати магазин</a></li>
+      </ul>
+    </nav>
+  </div>
+</header><main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/uk/">Роман Галанюк</a> · <a href="/uk/notes/">Нотатки</a> · Технічне SEO</p>
+  <h1>Чеклист SEO для сторінки товару в Shopify</h1>
+  <div class="prose">
+
+  <p class="article-meta"><a href="/uk/about/">Роман Галанюк</a> · опубліковано <time datetime="2026-12-19">19 грудня 2026</time> · оновлено <time datetime="2026-12-21">21 грудня 2026</time></p>
+     <section>
+       <p>Відкрийте одну адресу товару і перевірте пункти нижче, перш ніж переписувати заголовки по всьому каталогу. Опубліковані приклади — <a class="inline-link" href="/uk/work/vector-ebike/">Vector Ebike</a> і <a class="inline-link" href="/uk/work/udc-parts/">UDC Parts</a>. На Vector Ebike я задав структуру каталогу, додав JSON-LD і написав метазаголовок і опис для кожного товару. На UDC Parts SEO включало JSON-LD, редіректи і шаблони метаданих.</p>
+       <p>Цей чеклист — перевірка на рівні сторінки. Він не замінює звіт Search Console, а зміна кліків не показує, який пункт зі списку щось зрушив.</p>
+     </section>
+     <section>
+       <h2>Спочатку каталог, потім адреса товару</h2>
+       <p>Подивіться, як згруповані товари і де їхні сторінки сидять у магазині. Потім відкрийте одну сторінку товару. Видимі факти товару, метазаголовок, метаопис і структуровані дані перевіряйте окремо. Зрозуміла назва товару на сторінці не доводить, що заголовок у пошуку, канонічний URL або JSON-LD із нею збігаються.</p>
+       <p>На Vector Ebike тексти товарів, колекцій і статей чернетив ШІ. Характеристики звіряли з офіційними документами, а клієнт перевірив факти до публікації. Метадані не замінюють цю інформацію про товар.</p>
+     </section>
+     <section>
+       <h2>Дублі адрес: /collections/x/products/y</h2>
+       <p>Shopify може віддавати той самий товар за <code>/products/product-name</code> і за <code>/collections/collection-name/products/product-name</code>. Відкрийте обидва шляхи одного товару. Якщо в індекс має йти чиста адреса <code>/products/</code>, перевірте, що шлях через колекцію вказує на неї тегом canonical. На чистій адресі товару canonical має вказувати на саму себе.</p>
+       <p>Почніть із товару, який входить у більше ніж одну колекцію. Якщо обидва шляхи називають канонічними себе, перевірте тему і подивіться адреси в Google Search Console. Canonical каже Google, якій адресі ви віддаєте перевагу. Це не доказ того, яку адресу Google обрав.</p>
+     </section>
+     <section>
+       <h2>Canonical на фільтрах і варіантах</h2>
+       <p>Відкрийте відфільтровану колекцію, наприклад <code>?filter.v.option.color=Black</code>, і URL варіанта товару з <code>?variant=</code> та його ID. Ці параметри тримають вибір покупця в адресі. Якщо вибір не треба індексувати окремо, перевірте, що фільтр вказує на основну колекцію, а варіант — на основну сторінку товару.</p>
+       <p>Заголовок і опис сторінки допомагають помітити адреси, які можуть віддавати той самий вміст. Однакові заголовки самі по собі не доводять, що обидві адреси в індексі. Якщо якусь сторінку навмисно треба індексувати окремо, перевірте її canonical і подивіться URL у Search Console, а не припускайте, що параметр запиту сам вирішує індексацію.</p>
+     </section>
+     <section>
+       <h2>JSON-LD для Product і Offer</h2>
+       <p>Структуровані дані на сторінці товару мають описувати товар, який покупець бачить. Перевірте, що JSON-LD містить <code>Product</code> і <code>Offer</code>, а назва, зображення, ціна, валюта і наявність збігаються зі сторінкою.</p>
+       <p>Розбіжність — проблема сторінки, не теорія про позиції. Якщо видима ціна одна, а ціна в Offer інша, спочатку поправте джерело цих даних, а вже потім додавайте розмітку. На Vector Ebike і UDC Parts JSON-LD був частиною SEO-роботи. Корисна перевірка та сама: порівняйте розмітку зі сторінкою товару перед собою.</p>
+     </section>
+     <section>
+       <h2>Hreflang, коли магазин на Markets або кількох мовах</h2>
+       <p>Якщо магазин обслуговує більше ніж одну мову або країну, перевірте hreflang на сторінці товару. Кожна мовна або ринкова адреса має перелічити інші версії, і ті версії мають вказувати назад.</p>
+       <p><a class="inline-link" href="/uk/work/carvion-auto/">Carvion Auto</a> — один магазин Shopify Markets з доменом на кожну країну: .de, .cz, .it, .es, .fr і .lv. Vector Ebike працює англійською, німецькою і ще дев’ятьма європейськими мовами. Такі налаштування дають більше ніж одну адресу товару. Hreflang дає пошуковику зрозуміти, що це версії того самого товару, а не чужі дублі. Підтвердьте теги на живій адресі товару. Домен Markets або перекладена сторінка самі по собі не доводять, що теги на місці.</p>
+     </section>
+     <section>
+       <h2>Alt-текст зображень товару</h2>
+       <p>Відкрийте зображення товару і прочитайте alt-текст. Він має описувати товар або ракурс на знімку, наприклад назву і колір, а не ім’я файлу і не повторюваний список ключових слів.</p>
+       <p>Перевірте перше зображення і щонайменше одне зображення варіанта. Фото варіанта з порожнім або скопійованим alt легко пропустити, якщо дивитись лише на назву товару.</p>
+     </section>
+     <section>
+       <h2>404 і старі адреси товарів</h2>
+       <p>Перевірте старі адреси, які Search Console показує як не знайдені, і почніть із тих, на які досі посилаються покупці або інші сайти. Відкрийте зразок. Якщо товар переїхав або має пряму заміну, поставте 301 на потрібну сторінку. Якщо заміни немає і товар зник назовсім, віддайте справжній 404. Не ведіть чужі товари на головну і не віддавайте сторінку «не знайдено» зі статусом успіху.</p>
+       <p>На UDC Parts редіректи були частиною SEO-роботи. Після зміни адреси товару відкрийте кілька старих адрес і підтвердьте і редірект, і місце призначення, а не припускайте, що стара схема досі пасує.</p>
+     </section>
+     <section>
+       <h2>Роботу і вимір тримайте окремо</h2>
+       <p>Запишіть, що змінили на сторінці товару: адресу, тег canonical, поле JSON-LD, alt-текст чи редірект. Вікно звіту тримайте поруч із числами Search Console.</p>
+       <p><a class="inline-link" href="/uk/work/vector-ebike/">Кейс Vector Ebike</a> фіксує роботу і помісячні цифри з датами. Ці цифри належать тому магазину і тим датам. Це не обіцянка, що інший каталог зрушить на стільки ж. Якщо потрібна допомога з впровадженням, дивіться <a class="inline-link" href="/uk/services/shopify-technical-seo/">послугу технічного SEO для Shopify</a>.</p>
+     </section>
+     <section class="cta-box" id="contact">
+  <h2>Надішліть посилання на магазин</h2>
+  <p class="offer">Протягом 24 годин відповім безкоштовним розбором сайту й оцінкою.</p>
+  <p class="contact-email">Пошта: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a> · <button class="email-copy" type="button">Скопіювати пошту</button></p>
+  <form class="contact-form" action="https://formspree.io/f/mdezwnko" method="POST">
+    <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label>Посилання на магазин
+      <input name="store" type="text" inputmode="url" autocomplete="url" required placeholder="https://yourstore.com">
+    </label>
+    <label>Ваша пошта
+      <input name="email" type="email" autocomplete="email" required placeholder="you@store.com">
+    </label>
+    <label>Що треба змінити
+      <textarea name="change" rows="4" required placeholder="Повільні сторінки, бракує функції або треба змінити тему"></textarea>
+    </label>
+    <button class="btn" type="submit">Надіслати</button>
+    <p class="form-status" role="status" hidden></p>
+  </form>
+</section>
+  </div>
+</div></main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>Роман Галанюк</span>
+    <span>Shopify-розробник в Україні</span>
+    <a href="/uk/about/">Про мене</a>
+    <a href="/uk/notes/">Нотатки</a>
+    <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
+    <button class="email-copy" type="button">Скопіювати пошту</button>
+  </div>
+</footer>
+<div class="dock"><a class="btn" href="#contact">Надіслати магазин</a></div>
+<script src="/js/site.js?v=uk1"></script>
+</body>
+</html>
