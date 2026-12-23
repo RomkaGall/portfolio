@@ -301,12 +301,8 @@
         offer.className = "locale-offer";
         offer.innerHTML =
             '<div class="locale-offer-backdrop" data-locale-stay></div>' +
-            '<div class="locale-offer-card" role="dialog" aria-modal="true" aria-labelledby="locale-offer-title" aria-describedby="locale-offer-text">' +
-            '<p class="locale-offer-kicker">' + (toUk ? "Українська" : "English") + "</p>" +
+            '<div class="locale-offer-card" role="dialog" aria-modal="true" aria-labelledby="locale-offer-title">' +
             "<h2 id=\"locale-offer-title\">" + (toUk ? "Відкрити українську версію?" : "Open the English version?") + "</h2>" +
-            '<p id="locale-offer-text">' + (toUk
-                ? "Можна перейти на українську версію цієї сторінки."
-                : "This page is in Ukrainian. You can open the same page in English.") + "</p>" +
             '<div class="locale-offer-actions">' +
             '<a class="btn" href="' + localePath(target) + '" data-locale-go="' + target + '">' + (toUk ? "Перейти українською" : "Switch to English") + "</a>" +
             '<button class="btn btn-ghost" type="button" data-locale-stay>' + (toUk ? "Залишитись англійською" : "Stay in Ukrainian") + "</button>" +

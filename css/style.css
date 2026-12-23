@@ -1763,7 +1763,9 @@ html.locale-offer-open body {
 
 .locale-offer-card {
     position: relative;
-    width: min(100%, 420px);
+    width: min(100%, 520px);
+    max-width: 100%;
+    min-width: 0;
     padding: 1.25rem 1.2rem 1.15rem;
     border-radius: var(--radius);
     background: var(--glass-strong);
@@ -1771,33 +1773,50 @@ html.locale-offer-open body {
     box-shadow: 0 18px 44px rgba(20, 20, 18, 0.16);
 }
 
-.locale-offer-kicker {
-    color: var(--muted);
-    font-size: 0.82rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-}
-
 .locale-offer-card h2 {
-    margin-top: 0.4rem;
     font-size: 1.45rem;
-}
-
-.locale-offer-card p + p,
-.locale-offer-card h2 + p {
-    margin-top: 0.6rem;
-    color: var(--muted);
 }
 
 .locale-offer-actions {
     display: flex;
-    flex-wrap: wrap;
-    gap: 0.6rem;
+    flex-wrap: nowrap;
+    gap: 0.55rem;
     margin-top: 1.05rem;
+    min-width: 0;
 }
 
 .locale-offer-actions .btn {
+    flex: 1 1 0;
+    min-width: 0;
+    padding-inline: 0.75rem;
+    white-space: nowrap;
     cursor: pointer;
+}
+
+@media (max-width: 560px) {
+    .locale-offer {
+        padding: 0.65rem 0.65rem calc(0.65rem + env(safe-area-inset-bottom));
+    }
+
+    .locale-offer-card {
+        padding: 1.05rem 0.7rem 0.9rem;
+    }
+
+    .locale-offer-card h2 {
+        font-size: 1.2rem;
+    }
+
+    .locale-offer-actions {
+        gap: 0.4rem;
+        margin-top: 0.9rem;
+    }
+
+    .locale-offer-actions .btn {
+        flex: 1 1 auto;
+        font-size: clamp(0.68rem, 3.2vw, 0.82rem);
+        padding-inline: clamp(0.4rem, 1.6vw, 0.55rem);
+        letter-spacing: -0.02em;
+    }
 }
 
 @media (min-width: 800px) {
