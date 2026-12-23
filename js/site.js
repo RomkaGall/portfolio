@@ -66,6 +66,9 @@
         if (langLink) {
             var to = (langLink.getAttribute("hreflang") || langLink.lang || "").toLowerCase();
             if (to === "en" || to === "uk") {
+                try {
+                    localStorage.setItem("rg_locale", to);
+                } catch (error) {}
                 track("lang_switch", { to: to, lang: lang });
             }
             return;
@@ -244,6 +247,116 @@
             sectionObserver.observe(section);
         });
     }
+
+    function saveLocale(choice) {
+        try {
+            localStorage.setItem("rg_locale", choice);
+        } catch (error) {}
+    }
+
+    function readLocale() {
+        try {
+            return localStorage.getItem("rg_locale") || "";
+        } catch (error) {
+            return "";
+        }
+    }
+
+    function localePath(target) {
+        var path = location.pathname || "/";
+        var suffix = location.search + location.hash;
+        if (target === "uk") {
+            if (path === "/uk" || path.indexOf("/uk/") === 0) return path + suffix;
+            if (path === "/404.html") return "/uk/404.html" + suffix;
+            if (path === "/") return "/uk/" + suffix;
+            return "/uk" + path + suffix;
+        }
+        if (path === "/uk" || path === "/uk/") return "/" + suffix;
+        if (path.indexOf("/uk/") === 0) return path.slice(3) + suffix;
+        return path + suffix;
+    }
+
+    function isBot() {
+        return /bot|crawl|spider|slurp|bingpreview|facebookexternalhit/i.test(navigator.userAgent || "");
+    }
+
+    function preferredLocale() {
+        var host = location.hostname;
+        if (host === "localhost" || host === "127.0.0.1") {
+            var forced = new URLSearchParams(location.search).get("hl");
+            if (forced) return /^(uk|ru)(-|$)/i.test(forced) ? "uk" : "en";
+        }
+        var primary = String((navigator.languages && navigator.languages[0]) || navigator.language || navigator.userLanguage || "").toLowerCase();
+        if (primary === "uk" || primary.indexOf("uk-") === 0 || primary === "ru" || primary.indexOf("ru-") === 0) {
+            return "uk";
+        }
+        return "en";
+    }
+
+    function showLocaleOffer(target) {
+        if (document.querySelector(".locale-offer")) return;
+
+        var toUk = target === "uk";
+        var offer = document.createElement("div");
+        offer.className = "locale-offer";
+        offer.innerHTML =
+            '<div class="locale-offer-backdrop" data-locale-stay></div>' +
+            '<div class="locale-offer-card" role="dialog" aria-modal="true" aria-labelledby="locale-offer-title" aria-describedby="locale-offer-text">' +
+            '<p class="locale-offer-kicker">' + (toUk ? "Українська" : "English") + "</p>" +
+            "<h2 id=\"locale-offer-title\">" + (toUk ? "Відкрити українську версію?" : "Open the English version?") + "</h2>" +
+            '<p id="locale-offer-text">' + (toUk
+                ? "Можна перейти на українську версію цієї сторінки."
+                : "This page is in Ukrainian. You can open the same page in English.") + "</p>" +
+            '<div class="locale-offer-actions">' +
+            '<a class="btn" href="' + localePath(target) + '" data-locale-go="' + target + '">' + (toUk ? "Перейти українською" : "Switch to English") + "</a>" +
+            '<button class="btn btn-ghost" type="button" data-locale-stay>' + (toUk ? "Залишитись англійською" : "Stay in Ukrainian") + "</button>" +
+            "</div></div>";
+
+        document.body.appendChild(offer);
+        document.documentElement.classList.add("locale-offer-open");
+        track("locale_offer_show", { to: target, lang: lang });
+
+        var primary = offer.querySelector("[data-locale-go]");
+        if (primary) primary.focus();
+
+        function stay() {
+            saveLocale(lang);
+            track("locale_offer_stay", { lang: lang });
+            offer.remove();
+            document.documentElement.classList.remove("locale-offer-open");
+        }
+
+        offer.addEventListener("click", function (event) {
+            var go = event.target.closest("[data-locale-go]");
+            if (go) {
+                saveLocale(go.getAttribute("data-locale-go"));
+                track("locale_offer_go", { to: go.getAttribute("data-locale-go"), lang: lang });
+                return;
+            }
+            if (event.target.closest("[data-locale-stay]")) stay();
+        });
+
+        document.addEventListener("keydown", function onKey(event) {
+            if (event.key !== "Escape" || !document.querySelector(".locale-offer")) return;
+            document.removeEventListener("keydown", onKey);
+            stay();
+        });
+    }
+
+    function offerLocaleRedirect() {
+        if (isBot()) return;
+
+        var saved = readLocale();
+        if (saved === "en" || saved === "uk") {
+            if (saved !== lang) showLocaleOffer(saved);
+            return;
+        }
+
+        var wanted = preferredLocale();
+        if (wanted !== lang) showLocaleOffer(wanted);
+    }
+
+    offerLocaleRedirect();
 
     var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduce) return;

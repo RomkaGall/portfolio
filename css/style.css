@@ -1738,3 +1738,71 @@ html.motion.is-ready .portrait-frame.is-float {
         margin-top: 0;
     }
 }
+
+html.locale-offer-open,
+html.locale-offer-open body {
+    overflow: hidden;
+}
+
+.locale-offer {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    display: grid;
+    place-items: end center;
+    padding: 1rem 1rem calc(1rem + env(safe-area-inset-bottom));
+}
+
+.locale-offer-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(22, 22, 22, 0.28);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.locale-offer-card {
+    position: relative;
+    width: min(100%, 420px);
+    padding: 1.25rem 1.2rem 1.15rem;
+    border-radius: var(--radius);
+    background: var(--glass-strong);
+    border: 1px solid rgba(255, 255, 255, 0.82);
+    box-shadow: 0 18px 44px rgba(20, 20, 18, 0.16);
+}
+
+.locale-offer-kicker {
+    color: var(--muted);
+    font-size: 0.82rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.locale-offer-card h2 {
+    margin-top: 0.4rem;
+    font-size: 1.45rem;
+}
+
+.locale-offer-card p + p,
+.locale-offer-card h2 + p {
+    margin-top: 0.6rem;
+    color: var(--muted);
+}
+
+.locale-offer-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1.05rem;
+}
+
+.locale-offer-actions .btn {
+    cursor: pointer;
+}
+
+@media (min-width: 800px) {
+    .locale-offer {
+        place-items: center;
+        padding: 1.5rem;
+    }
+}
