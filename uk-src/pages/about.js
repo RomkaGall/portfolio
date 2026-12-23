@@ -22,7 +22,7 @@ module.exports = {
         "url": "https://romangalaniuk.com/uk/about/",
         "name": "Про Романа Галанюка, Shopify-розробника",
         "inLanguage": "uk",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-22T00:00:00+02:00",
         "mainEntity": { "@id": "https://romangalaniuk.com/#roman" }
       },
       {
