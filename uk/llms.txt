@@ -4,6 +4,7 @@
 
 Портфоліо: https://romangalaniuk.com/uk/
 English: https://romangalaniuk.com/
+Deutsch: https://romangalaniuk.com/de/
 Про мене: https://romangalaniuk.com/uk/about/
 Пошта: romangalanuk@gmail.com
 Відгуки: https://freelancehunt.com/freelancer/RomanGalaniuk.html (5.0 з 30 відгуків)
@@ -62,3 +63,6 @@ English: https://romangalaniuk.com/
 - [Чи потрібен застосунок для конфігуратора товару в Shopify?](https://romangalaniuk.com/uk/notes/shopify-product-configurator-app/)
 - [Shopify B2B чи застосунок BSS: що змінилось на UDC Parts](https://romangalaniuk.com/uk/notes/shopify-b2b-bss/)
 - [Shopify Markets з кількома доменами: Carvion Auto в шести країнах ЄС](https://romangalaniuk.com/uk/notes/shopify-markets-domains/)
+- [Пошук за сумісністю в Shopify: почати з авто чи з деталі](https://romangalaniuk.com/uk/notes/shopify-fitment-search/)
+- [Лабораторні оцінки PageSpeed і Core Web Vitals — різні перевірки](https://romangalaniuk.com/uk/notes/shopify-speed-lab-and-cwv/)
+- [Коли правити живу тему Shopify, а коли збирати її наново](https://romangalaniuk.com/uk/notes/shopify-live-theme-or-rebuild/)

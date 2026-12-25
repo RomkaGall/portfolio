@@ -4,8 +4,11 @@
 
 Portfolio: https://romangalaniuk.com/
 Ukrainian: https://romangalaniuk.com/uk/
+German: https://romangalaniuk.com/de/
 About: https://romangalaniuk.com/about/
 Email: romangalanuk@gmail.com
+LinkedIn: https://www.linkedin.com/in/roman-galaniuk-0bba70113/
+Telegram: https://t.me/RomkaGall
 Reviews: https://freelancehunt.com/freelancer/RomanGalaniuk.html (5.0 from 30 reviews)
 
 Send a store URL, your email, and what needs to change. He replies within 24 hours with a free site analysis and an estimate.
@@ -62,3 +65,6 @@ These three projects were not built on Shopify.
 - [Do you need an app for a Shopify product configurator?](https://romangalaniuk.com/notes/shopify-product-configurator-app/)
 - [Shopify B2B or the BSS app: what changed on UDC Parts](https://romangalaniuk.com/notes/shopify-b2b-bss/)
 - [Shopify Markets with several domains: Carvion Auto in six EU countries](https://romangalaniuk.com/notes/shopify-markets-domains/)
+- [Shopify fitment search: start from the car, or from the part](https://romangalaniuk.com/notes/shopify-fitment-search/)
+- [PageSpeed lab scores and Core Web Vitals are different checks](https://romangalaniuk.com/notes/shopify-speed-lab-and-cwv/)
+- [When to edit a live Shopify theme, and when to rebuild it](https://romangalaniuk.com/notes/shopify-live-theme-or-rebuild/)

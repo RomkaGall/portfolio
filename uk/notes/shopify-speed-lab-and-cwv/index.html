@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лабораторні оцінки PageSpeed і Core Web Vitals у Shopify | Роман Галанюк</title>
+  <meta name="description" content="Лабораторна оцінка PageSpeed Insights і польові Core Web Vitals — різні виміри. На UDC Parts лабораторна оцінка пішла з 40 до 90 на телефоні і з 65 до 99 на комп’ютері.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://romangalaniuk.com/uk/notes/shopify-speed-lab-and-cwv/">
+  <link rel="alternate" hreflang="en" href="https://romangalaniuk.com/notes/shopify-speed-lab-and-cwv/">
+  <link rel="alternate" hreflang="uk" href="https://romangalaniuk.com/uk/notes/shopify-speed-lab-and-cwv/">
+  <link rel="alternate" hreflang="de" href="https://romangalaniuk.com/de/notes/shopify-speed-lab-and-cwv/">
+  <link rel="alternate" hreflang="x-default" href="https://romangalaniuk.com/notes/shopify-speed-lab-and-cwv/">
+  
+  <link rel="icon" href="/images/favicon.ico?v=r3" sizes="any">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png?v=r3">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:site_name" content="Роман Галанюк">
+  <meta property="og:title" content="Лабораторні оцінки PageSpeed і Core Web Vitals у Shopify | Роман Галанюк">
+  <meta property="og:description" content="Лабораторна оцінка PageSpeed Insights і польові Core Web Vitals — різні виміри. На UDC Parts лабораторна оцінка пішла з 40 до 90 на телефоні і з 65 до 99 на комп’ютері.">
+  <meta property="og:url" content="https://romangalaniuk.com/uk/notes/shopify-speed-lab-and-cwv/">
+  <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Роман Галанюк, Shopify-розробник">
+  <meta property="article:published_time" content="2026-12-24">
+  <meta property="article:modified_time" content="2026-12-24">
+  <meta property="article:author" content="Roman Galaniuk">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Лабораторні оцінки PageSpeed і Core Web Vitals у Shopify | Роман Галанюк">
+  <meta name="twitter:description" content="Лабораторна оцінка PageSpeed Insights і польові Core Web Vitals — різні виміри. На UDC Parts лабораторна оцінка пішла з 40 до 90 на телефоні і з 65 до 99 на комп’ютері.">
+  <meta name="twitter:image" content="https://romangalaniuk.com/images/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css?v=site1">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Лабораторні оцінки PageSpeed і Core Web Vitals — різні перевірки",
+    "description": "Лабораторна оцінка PageSpeed Insights і польові Core Web Vitals — різні виміри. На UDC Parts лабораторна оцінка пішла з 40 до 90 на телефоні і з 65 до 99 на комп’ютері.",
+    "datePublished": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "author": { "@type": "Person", "@id": "https://romangalaniuk.com/#roman", "name": "Roman Galaniuk", "url": "https://romangalaniuk.com/about/" },
+    "publisher": { "@id": "https://romangalaniuk.com/#roman" },
+    "mainEntityOfPage": "https://romangalaniuk.com/uk/notes/shopify-speed-lab-and-cwv/",
+    "image": "https://romangalaniuk.com/images/og.jpg",
+    "inLanguage": "uk"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Роман Галанюк", "item": "https://romangalaniuk.com/uk/" },
+      { "@type": "ListItem", "position": 2, "name": "Нотатки", "item": "https://romangalaniuk.com/uk/notes/" },
+      { "@type": "ListItem", "position": 3, "name": "Швидкість", "item": "https://romangalaniuk.com/uk/notes/shopify-speed-lab-and-cwv/" }
+    ]
+  }
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-R40ZEQTCLN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-R40ZEQTCLN');
+  </script>
+</head>
+<body><header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/uk/">Роман Галанюк</a>
+    <button class="nav-toggle" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Головне">
+      <ul>
+        <li><a href="/uk/#services">Послуги</a></li>
+        <li><a href="/uk/#work">Роботи</a></li>
+        <li><a href="/uk/studios/">Студіям</a></li>
+        <li><a href="/uk/notes/" aria-current="page">Нотатки</a></li>
+        <li class="lang-switch"><a href="/notes/shopify-speed-lab-and-cwv/" hreflang="en" lang="en">EN</a><span aria-hidden="true">/</span><a href="/uk/notes/shopify-speed-lab-and-cwv/" hreflang="uk" lang="uk" aria-current="page">UA</a><span aria-hidden="true">/</span><a href="/de/notes/shopify-speed-lab-and-cwv/" hreflang="de" lang="de">DE</a></li>
+        <li><a href="#contact" class="nav-cta">Надіслати магазин</a></li>
+      </ul>
+    </nav>
+  </div>
+</header><main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/uk/">Роман Галанюк</a> · <a href="/uk/notes/">Нотатки</a> · Швидкість</p>
+  <h1>Лабораторні оцінки PageSpeed і Core Web Vitals — різні перевірки</h1>
+  <p class="article-meta"><a href="/uk/about/">Роман Галанюк</a> · опубліковано <time datetime="2026-12-24">24 грудня 2026</time></p>
+  <div class="prose">
+     <section><p>Для роботи зі швидкістю Shopify потрібна названа сторінка і названий тип тесту. Лабораторна оцінка PageSpeed Insights — контрольований прогін. Польові Core Web Vitals описують реальні візити, коли такий звіт є. Порівнюю подібне з подібним: та сама адреса, той самий тип тесту, до і після.</p></section>
+     <section><h2>Що означають числа UDC Parts</h2><p>Перевірена сторінка <a class="inline-link" href="/uk/work/udc-parts/">UDC Parts</a> у лабораторних тестах PageSpeed Insights пішла з 40 до 90 на телефоні і з 65 до 99 на комп’ютері. Ці числа належать тій сторінці. Це не польові Core Web Vitals і не оцінка, яку я називаю для іншого магазину.</p><p>На <a class="inline-link" href="/uk/work/farfie/">F(A)RFIE</a> я працював над швидкістю завантаження і не публікував оцінку до і після. Правка живого магазину і порівняння швидкості — різні перевірки.</p></section>
+     <section><h2>Про що домовитись до роботи</h2><p>Назвіть адреси. Скажіть, що ці сторінки й далі мають робити, зокрема крок покупки. Скажіть, чи порівнюємо лабораторний прогін, чи польові Core Web Vitals. Зміни теми лишаються на неопублікованому прев’ю.</p><p>Сторінка послуги — <a class="inline-link" href="/uk/services/shopify-speed-optimization/">прискорення Shopify</a>. Надішліть посилання на магазин, повільну сторінку і коли саме помічаєте очікування.</p></section>
+     <section class="cta-box" id="contact">
+  <h2>Надішліть посилання на магазин</h2>
+  <p class="offer">Протягом 24 годин відповім безкоштовним розбором сайту й оцінкою.</p>
+  <p class="contact-email">Пошта: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a> · <button class="email-copy" type="button">Скопіювати пошту</button></p>
+  <form class="contact-form" action="https://formspree.io/f/mdezwnko" method="POST">
+    <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label>Посилання на магазин
+      <input name="store" type="text" inputmode="url" autocomplete="url" required placeholder="https://yourstore.com">
+    </label>
+    <label>Ваша пошта
+      <input name="email" type="email" autocomplete="email" required placeholder="you@store.com">
+    </label>
+    <label>Що треба змінити
+      <textarea name="change" rows="4" required placeholder="Повільні сторінки, бракує функції або треба змінити тему"></textarea>
+    </label>
+    <button class="btn" type="submit">Надіслати</button>
+    <p class="form-status" role="status" hidden></p>
+  </form>
+</section>
+  </div>
+</div></main><footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>Роман Галанюк</span>
+    <span>Shopify-розробник в Україні</span>
+    <a href="/uk/about/">Про мене</a>
+    <a href="/uk/notes/">Нотатки</a>
+    <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
+    <button class="email-copy" type="button">Скопіювати пошту</button>
+  </div>
+</footer>
+<div class="dock"><a class="btn" href="#contact">Надіслати магазин</a></div>
+<script src="/js/site.js?v=site1"></script>
+</body>
+</html>

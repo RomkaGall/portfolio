@@ -1,6 +1,7 @@
 (function () {
     var emailAddress = "romangalanuk@gmail.com";
-    var lang = document.documentElement.lang === "uk" ? "uk" : "en";
+    var pageLang = (document.documentElement.lang || "en").toLowerCase();
+    var lang = pageLang === "uk" || pageLang === "de" ? pageLang : "en";
 
     function track(name, params) {
         if (typeof window.gtag !== "function") return;
@@ -28,18 +29,45 @@
         });
     }
 
-    var uk = lang === "uk";
-    var copy = {
-        copied: uk ? "Скопійовано" : "Copied",
-        sending: uk ? "Надсилаю…" : "Sending…",
-        sent: uk ? "Надіслано. Відповім протягом 24 годин." : "Sent. I’ll reply within 24 hours.",
-        failed: uk ? "Форма не надіслалась. Напишіть на " : "The form did not send. Write to ",
-        notLive: uk ? "Ще не запущено" : "Not live yet",
-        studioSubject: uk ? "Бриф від студії" : "Studio brief",
-        storeSubject: uk ? "Запит на розбір магазину" : "Store analysis request",
-        openMenu: uk ? "Відкрити меню" : "Open menu",
-        closeMenu: uk ? "Закрити меню" : "Close menu"
+    var copyByLang = {
+        en: {
+            copied: "Copied",
+            sending: "Sending…",
+            sent: "Sent. I’ll reply within 24 hours.",
+            failed: "The form did not send. Write to ",
+            notLive: "Not live yet",
+            studioSubject: "Studio brief",
+            storeSubject: "Store analysis request",
+            openMenu: "Open menu",
+            closeMenu: "Close menu",
+            subjectTag: " (EN)"
+        },
+        uk: {
+            copied: "Скопійовано",
+            sending: "Надсилаю…",
+            sent: "Надіслано. Відповім протягом 24 годин.",
+            failed: "Форма не надіслалась. Напишіть на ",
+            notLive: "Ще не запущено",
+            studioSubject: "Бриф від студії",
+            storeSubject: "Запит на розбір магазину",
+            openMenu: "Відкрити меню",
+            closeMenu: "Закрити меню",
+            subjectTag: " (UK)"
+        },
+        de: {
+            copied: "Kopiert",
+            sending: "Sende…",
+            sent: "Gesendet. Ich antworte innerhalb von 24 Stunden.",
+            failed: "Das Formular wurde nicht gesendet. Schreiben Sie an ",
+            notLive: "Noch nicht live",
+            studioSubject: "Studio-Briefing",
+            storeSubject: "Anfrage zur Shop-Analyse",
+            openMenu: "Menü öffnen",
+            closeMenu: "Menü schließen",
+            subjectTag: " (DE)"
+        }
     };
+    var copy = copyByLang[lang];
 
     document.querySelectorAll(".email-copy").forEach(function (button) {
         button.addEventListener("click", function () {
@@ -65,7 +93,7 @@
         var langLink = event.target.closest(".lang-switch a");
         if (langLink) {
             var to = (langLink.getAttribute("hreflang") || langLink.lang || "").toLowerCase();
-            if (to === "en" || to === "uk") {
+            if (to === "en" || to === "uk" || to === "de") {
                 try {
                     localStorage.setItem("rg_locale", to);
                 } catch (error) {}
@@ -128,7 +156,7 @@
                     email: email,
                     change: change,
                     _replyto: email,
-                    _subject: (form.hasAttribute("data-optional-store") ? copy.studioSubject : copy.storeSubject) + (uk ? " (UK)" : " (EN)"),
+                    _subject: (form.hasAttribute("data-optional-store") ? copy.studioSubject : copy.storeSubject) + copy.subjectTag,
                     _gotcha: form._gotcha ? form._gotcha.value : ""
                 })
             }).then(function (response) {
@@ -262,18 +290,19 @@
         }
     }
 
+    function stripLocale(path) {
+        if (path === "/uk" || path === "/uk/" || path === "/de" || path === "/de/") return "/";
+        if (path.indexOf("/uk/") === 0 || path.indexOf("/de/") === 0) return path.slice(3);
+        return path;
+    }
+
     function localePath(target) {
-        var path = location.pathname || "/";
+        var path = stripLocale(location.pathname || "/");
         var suffix = location.search + location.hash;
-        if (target === "uk") {
-            if (path === "/uk" || path.indexOf("/uk/") === 0) return path + suffix;
-            if (path === "/404.html") return "/uk/404.html" + suffix;
-            if (path === "/") return "/uk/" + suffix;
-            return "/uk" + path + suffix;
-        }
-        if (path === "/uk" || path === "/uk/") return "/" + suffix;
-        if (path.indexOf("/uk/") === 0) return path.slice(3) + suffix;
-        return path + suffix;
+        if (target === "en") return path + suffix;
+        if (path === "/404.html") return "/" + target + "/404.html" + suffix;
+        if (path === "/") return "/" + target + "/" + suffix;
+        return "/" + target + path + suffix;
     }
 
     function isBot() {
@@ -284,28 +313,53 @@
         var host = location.hostname;
         if (host === "localhost" || host === "127.0.0.1") {
             var forced = new URLSearchParams(location.search).get("hl");
-            if (forced) return /^(uk|ru)(-|$)/i.test(forced) ? "uk" : "en";
+            if (forced) {
+                if (/^(uk|ru)(-|$)/i.test(forced)) return "uk";
+                if (/^de(-|$)/i.test(forced)) return "de";
+                return "en";
+            }
         }
         var primary = String((navigator.languages && navigator.languages[0]) || navigator.language || navigator.userLanguage || "").toLowerCase();
         if (primary === "uk" || primary.indexOf("uk-") === 0 || primary === "ru" || primary.indexOf("ru-") === 0) {
             return "uk";
         }
+        if (primary === "de" || primary.indexOf("de-") === 0) {
+            return "de";
+        }
         return "en";
+    }
+
+    function localeOfferCopy(from, to) {
+        var texts = {
+            en: {
+                uk: { title: "Open the Ukrainian version?", go: "Switch to Ukrainian", stay: "Stay in English" },
+                de: { title: "Open the German version?", go: "Switch to German", stay: "Stay in English" }
+            },
+            uk: {
+                en: { title: "Відкрити англійську версію?", go: "Перейти англійською", stay: "Залишитись українською" },
+                de: { title: "Відкрити німецьку версію?", go: "Перейти німецькою", stay: "Залишитись українською" }
+            },
+            de: {
+                en: { title: "Englische Version öffnen?", go: "Auf Englisch wechseln", stay: "Auf Deutsch bleiben" },
+                uk: { title: "Ukrainische Version öffnen?", go: "Auf Ukrainisch wechseln", stay: "Auf Deutsch bleiben" }
+            }
+        };
+        return texts[from][to];
     }
 
     function showLocaleOffer(target) {
         if (document.querySelector(".locale-offer")) return;
 
-        var toUk = target === "uk";
+        var labels = localeOfferCopy(lang, target);
         var offer = document.createElement("div");
         offer.className = "locale-offer";
         offer.innerHTML =
             '<div class="locale-offer-backdrop" data-locale-stay></div>' +
             '<div class="locale-offer-card" role="dialog" aria-modal="true" aria-labelledby="locale-offer-title">' +
-            "<h2 id=\"locale-offer-title\">" + (toUk ? "Відкрити українську версію?" : "Open the English version?") + "</h2>" +
+            "<h2 id=\"locale-offer-title\">" + labels.title + "</h2>" +
             '<div class="locale-offer-actions">' +
-            '<a class="btn" href="' + localePath(target) + '" data-locale-go="' + target + '">' + (toUk ? "Перейти українською" : "Switch to English") + "</a>" +
-            '<button class="btn btn-ghost" type="button" data-locale-stay>' + (toUk ? "Залишитись англійською" : "Stay in Ukrainian") + "</button>" +
+            '<a class="btn" href="' + localePath(target) + '" data-locale-go="' + target + '">' + labels.go + "</a>" +
+            '<button class="btn btn-ghost" type="button" data-locale-stay>' + labels.stay + "</button>" +
             "</div></div>";
 
         document.body.appendChild(offer);
@@ -343,7 +397,7 @@
         if (isBot()) return;
 
         var saved = readLocale();
-        if (saved === "en" || saved === "uk") {
+        if (saved === "en" || saved === "uk" || saved === "de") {
             if (saved !== lang) showLocaleOffer(saved);
             return;
         }
@@ -372,7 +426,8 @@
         ".cta-box",
         ".doc h1",
         ".prose section",
-        ".metric"
+        ".metric",
+        ".stat-row li"
     ].join(",");
 
     var items = document.querySelectorAll(revealSelector);
@@ -388,6 +443,9 @@
                 entry.target.classList.add("is-in");
                 if (entry.target.classList.contains("metric")) {
                     animateMetric(entry.target.querySelector("b"));
+                }
+                if (entry.target.classList.contains("stat-row") || entry.target.closest(".stat-row")) {
+                    animateCount(entry.target.querySelector("b[data-count]"));
                 }
                 observer.unobserve(entry.target);
             });
@@ -426,6 +484,28 @@
         var rounded = sample.decimals ? value.toFixed(sample.decimals) : Math.round(value).toString();
         var withCommas = rounded.replace(/\B(?=(\d{3})+(?!\d))/g, ",");
         return sample.prefix + withCommas + sample.suffix;
+    }
+
+    function animateCount(node) {
+        if (!node || node.dataset.counted) return;
+        var original = node.textContent.trim();
+        var parts = parseCount(original);
+        if (!parts) return;
+
+        node.dataset.counted = "true";
+        var start = performance.now();
+        var duration = 1100;
+
+        function tick(now) {
+            var t = Math.min(1, (now - start) / duration);
+            var eased = 1 - Math.pow(1 - t, 3);
+            node.textContent = formatCount(parts.number * eased, parts);
+            if (t < 1) requestAnimationFrame(tick);
+            else node.textContent = original;
+        }
+
+        node.textContent = formatCount(0, parts);
+        requestAnimationFrame(tick);
     }
 
     function animateMetric(node) {
