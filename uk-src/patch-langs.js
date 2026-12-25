@@ -40,7 +40,7 @@ for (const file of walk(root)) {
       return pair(enHref, ukHref, "uk");
     }
   );
-  html = html.replaceAll("style.css?v=uk1", "style.css?v=uk2");
+  html = html.replaceAll("style.css?v=site12", "style.css?v=site12");
   if (html !== before) {
     fs.writeFileSync(file, html);
     n++;

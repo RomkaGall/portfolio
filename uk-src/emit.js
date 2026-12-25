@@ -28,7 +28,7 @@ function nav(current, ctaLabel, ctaHref, english, ukHref) {
     <nav class="site-nav" id="site-nav" aria-label="Головне">
       <ul>
         ${item("/uk/#services", "Послуги", "services")}
-        ${item("/uk/#work", "Роботи", "work")}
+        ${item("/uk/work/", "Роботи", "work")}
         ${item("/uk/studios/", "Студіям", "studios")}
         ${item("/uk/notes/", "Нотатки", "notes")}
         ${langs(english || "/", ukHref || "/uk/", "uk")}
@@ -86,7 +86,7 @@ ${canonicalTag}  <link rel="alternate" hreflang="uk" href="${canonical}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=geo2">
+  <link rel="stylesheet" href="/css/style.css?v=site12">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-R40ZEQTCLN"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -107,7 +107,7 @@ ${jsonld}</head>
   </div>
 </footer>
 <div class="dock"><a class="btn" href="${dockHref}">${dockLabel}</a></div>
-<script src="/js/site.js?v=geo2"></script>
+<script src="/js/site.js?v=site4"></script>
 </body>
 </html>
 `;

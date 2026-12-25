@@ -50,7 +50,7 @@ for (const file of walk(root)) {
       `<li class="lang-switch"><a href="${en}" hreflang="en" lang="en" aria-current="page">EN</a><span aria-hidden="true">/</span><a href="${uk}" hreflang="uk" lang="uk">UA</a></li>\n        <li><a href="$1" class="nav-cta">`
     );
   }
-  html = html.replaceAll("style.css?v=edit1", "style.css?v=uk1").replaceAll("style.css?v=seo1", "style.css?v=uk1").replaceAll("site.js?v=seo1", "site.js?v=uk1");
+  html = html.replaceAll("style.css?v=site12", "style.css?v=site12").replaceAll("style.css?v=site12", "style.css?v=site12").replaceAll("site.js?v=site4", "site.js?v=site4");
   fs.writeFileSync(file, html);
   if (en !== "/404.html") pages.push(en);
   console.log("patched", en);

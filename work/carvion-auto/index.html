@@ -32,7 +32,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=site1">
+  <link rel="stylesheet" href="/css/style.css?v=site12">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -48,7 +48,7 @@
         "@type": "ListItem",
         "position": 2,
         "name": "Work",
-        "item": "https://romangalaniuk.com/#work"
+        "item": "https://romangalaniuk.com/work/"
       },
       {
         "@type": "ListItem",
@@ -74,7 +74,7 @@
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <ul>
         <li><a href="/#services">Services</a></li>
-        <li><a href="/#work" aria-current="page">Work</a></li>
+        <li><a href="/work/" aria-current="page">Work</a></li>
         <li><a href="/studios/">Studios</a></li>
         <li><a href="/notes/">Notes</a></li>
         <li class="lang-switch"><a href="/work/carvion-auto/" hreflang="en" lang="en" aria-current="page">EN</a><span aria-hidden="true">/</span><a href="/uk/work/carvion-auto/" hreflang="uk" lang="uk">UA</a><span aria-hidden="true">/</span><a href="/de/work/carvion-auto/" hreflang="de" lang="de">DE</a></li>
@@ -83,10 +83,10 @@
     </nav>
   </div>
 </header><main class="doc"><div class="wrap">
-  <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/#work">Work</a> · Carvion Auto</p>
+  <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/work/">Work</a> · Carvion Auto</p>
   <h1>Carvion Auto: one Shopify store, six country domains</h1>
   <div class="prose">
-     <section><h2>The store needed a new theme and the same buying flow</h2><p>The client behind Evamats wanted a new Carvion Auto storefront built from Figma. The design was new, but the job a buyer needed to do stayed the same: find a mat for a car, configure it, and see the choice before adding it to the cart.</p><figure class="figure"><img src="/images/stores/carvion.webp" width="960" height="600" alt="Carvion Auto storefront homepage."></figure></section><section><h2>What I built</h2><p>I built the Shopify theme from Figma, added search by car model, and reused the in-theme configurator from <a class="inline-link" href="/work/evamats/">Evamats</a>. I used the Carvion Figma file for the new storefront. Reusing the configurator did not mean reusing the Evamats design.</p><p>The search starts with the car model and helps the shopper reach the mats for that car. The configurator comes next, so the shopper can choose the mat and see it before the cart.</p></section><section><h2>One Shopify Markets store, not six storefront builds</h2><p>Carvion Auto went live in six EU markets. One Shopify Markets store serves the six country domains: .de, .cz, .it, .es, .fr, and .lv. The buying path is the same across those domains: start with a car model, configure the mat, then see the choice before the cart.</p><p>The six domains describe how the store was rolled out. They do not show traffic or sales for any one country.</p></section><section><h2>What you can check</h2><p>Open a country domain, start from a car model, configure the mat, and see the choice before the cart.</p><p>If you have dates or markets in mind, <a class="inline-link" href="#contact">send your store URL</a> with the country domains and the buying steps that need to stay the same.</p><p>Related: <a class="inline-link" href="/services/figma-to-shopify/">Figma to Shopify theme development</a>, <a class="inline-link" href="/services/shopify-fitment-search/">fitment search</a>, <a class="inline-link" href="/notes/shopify-fitment-search/">the fitment search note</a>, and <a class="inline-link" href="/notes/shopify-markets-domains/">what to check on Shopify Markets domains</a>.</p><p class="live-link"><a class="btn btn-ghost" href="https://carvionauto.cz/">carvionauto.cz</a></p></section><section class="cta-box" id="contact">
+     <section><h2>The store needed a new theme and the same buying flow</h2><p>The client behind Evamats wanted a new Carvion Auto storefront built from Figma. The design was new, but the job a buyer needed to do stayed the same: find a mat for a car, configure it, and see the choice before adding it to the cart.</p><figure class="figure"><img src="/images/stores/carvion.webp" width="960" height="600" alt="Carvion Auto storefront homepage."></figure></section><section><h2>Car search by brand, model, and generation</h2><p>On the homepage the shopper chooses a brand, a model, and a generation, for example Hyundai Accent. The model list opens after the brand, and the generation list opens after the model.</p><figure class="figure"><img loading="lazy" decoding="async" src="/images/carvion_1.webp" width="1570" height="701" alt="Carvion Auto homepage search with Brand Hyundai, Model Accent, and a Generation list."><figcaption>Homepage search by brand, model, and generation.</figcaption></figure><p>After the search, the store opens the matching collection, and the shopper chooses the car.</p></section><section><h2>Configurator steps</h2><p>On the product page the shopper first chooses the year and the mat type, with edges or without. Then the mats are configured in this order:</p><p class="step-flow">Year and mat type → kit → shape and colors → heel pads, optional → extra options → add to cart</p><figure class="figure"><img loading="lazy" decoding="async" src="/images/carvion_2.webp" width="1352" height="806" alt="Carvion configurator step for cell shape and mat and trim colors, with a preview of the red mat."><figcaption>Shape and colors.</figcaption></figure><figure class="figure"><img loading="lazy" decoding="async" src="/images/carvion_3.webp" width="1319" height="804" alt="Carvion configurator step for optional heel pads, with an EVA heel pad selected."><figcaption>Heel pads, optional.</figcaption></figure></section><section><h2>The shared counter of completed sets</h2><p>The homepage shows a counter of completed sets. The number is shared with <a class="inline-link" href="/work/evamats/">Evamats</a>, because both stores belong to the same manufacturer. The value is stored in metafields, and I used Make.com to keep that number in sync.</p><figure class="figure"><img loading="lazy" decoding="async" src="/images/carvion_4.webp" width="1313" height="677" alt="Carvion Auto homepage counter of completed sets, with customer, model, and delivery figures."><figcaption>Homepage counter of completed sets, shared with Evamats.</figcaption></figure></section><section><h2>What I built</h2><p>I built the Shopify theme from Figma, added search by brand, model, and generation, and reused the in-theme configurator from <a class="inline-link" href="/work/evamats/">Evamats</a>. I used the Carvion Figma file for the new storefront. Reusing the configurator did not mean reusing the Evamats design.</p><p>After the search the shopper goes to the collection, chooses the car, then configures the mats and sees the choice before the cart. The homepage also shows the completed-set counter shared with Evamats.</p></section><section><h2>One Shopify Markets store, not six storefront builds</h2><p>Carvion Auto went live in six EU markets. One Shopify Markets store serves the six country domains: .de, .cz, .it, .es, .fr, and .lv. The buying path is the same across those domains: start with a car model, configure the mat, then see the choice before the cart.</p><p>The six domains describe how the store was rolled out. They do not show traffic or sales for any one country.</p></section><section><h2>What you can check</h2><p>Open <a class="inline-link" href="https://carvionauto.cz/" target="_blank" rel="noopener noreferrer">carvionauto.cz</a>, search by brand, model, and generation, choose the car in the collection, then go through the configurator steps and look at the mat before adding it to the cart. The homepage also shows the shared counter of completed sets.</p><p>If you have dates or markets in mind, <a class="inline-link" href="#contact">send your store URL</a> with the country domains and the buying steps that need to stay the same.</p><p>Related: <a class="inline-link" href="/services/figma-to-shopify/">Figma to Shopify theme development</a>, <a class="inline-link" href="/services/shopify-fitment-search/">fitment search</a>, <a class="inline-link" href="/notes/shopify-fitment-search/">the fitment search note</a>, and <a class="inline-link" href="/notes/shopify-markets-domains/">what to check on Shopify Markets domains</a>.</p><p class="live-link"><a class="btn btn-ghost" href="https://carvionauto.cz/" target="_blank" rel="noopener noreferrer">carvionauto.cz</a></p></section><section class="cta-box" id="contact">
   <h2>Send your store URL</h2>
   <p class="offer">I’ll reply within 24 hours with a free site analysis and an estimate.</p>
   <p class="contact-email">Email: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a> · <button class="email-copy" type="button">Copy email</button></p>
@@ -118,6 +118,6 @@
   </div>
 </footer>
 <div class="dock"><a class="btn" href="#contact">Send your store URL</a></div>
-<script src="/js/site.js?v=site1"></script>
+<script src="/js/site.js?v=site4"></script>
 </body>
 </html>

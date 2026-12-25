@@ -1,8 +1,9 @@
 # Roman Galaniuk
 
-> Roman Galaniuk ist ein freiberuflicher Shopify-Entwickler mit Sitz in der Ukraine. Er baut Themes aus Figma, eigene Produktkonfiguratoren und Passform-Suche und arbeitet an bestehenden Shopify-Shops. Er überträgt Shops von einem anderen CMS auf Shopify. WooCommerce ist ein Beispiel. Web seit 2018, Shopify seit 2020. 150+ Projekte, einschließlich kleinerer Korrekturen. 23 Projekte sind im Portfolio. Englisch, Ukrainisch und Russisch.
+> Roman Galaniuk ist ein freiberuflicher Shopify-Entwickler mit Sitz in der Ukraine. Er baut Themes aus Figma, eigene Produktkonfiguratoren und Passform-Suche und arbeitet an bestehenden Shopify-Shops. Er überträgt Shops von einem anderen CMS auf Shopify. WooCommerce ist ein Beispiel. Web seit 2018, Shopify seit 2020. 150+ Projekte, einschließlich kleinerer Korrekturen. 19 Projekte sind im Portfolio. Englisch, Ukrainisch und Russisch.
 
 Portfolio: https://romangalaniuk.com/de/
+Alle Arbeiten: https://romangalaniuk.com/de/work/
 Englisch: https://romangalaniuk.com/
 Ukrainisch: https://romangalaniuk.com/uk/
 Über mich: https://romangalaniuk.com/de/about/
@@ -27,6 +28,8 @@ Studios können einen Figma-Link oder eine Aufgabenliste senden, wenn der Shop n
 
 ## Fälle
 
+Vollständige Liste: https://romangalaniuk.com/de/work/
+
 - [Evamats](https://romangalaniuk.com/de/work/evamats/): eigenes Theme und Konfigurator für EVA-Automatten in der Theme, Polen. Käufer wählen Automodell, Mattentyp, Farbe und Kante und sehen die Matte vor dem Warenkorb.
 - [Carvion Auto](https://romangalaniuk.com/de/work/carvion-auto/): live in sechs EU-Märkten. Theme aus Figma, Suche nach Automodell und der Konfigurator aus Evamats. Ein Shopify-Markets-Shop bedient .de, .cz, .it, .es, .fr und .lv.
 - [Vector Ebike](https://romangalaniuk.com/de/work/vector-ebike/): Elektromotorräder, Deutschland, von Grund auf gebaut. Google Search Console für vectorebike.com, Suchtyp Web. Letzte 16 Monate, alle Abfragen, Markenname enthalten: 166K Klicks, 6,85 Mio. Impressionen, CTR 2,4 %, durchschnittliche Position 7,3. Monatlich, Nov. 2025–Okt. 2026: 50 bis 1.050 Klicks und 1.000 bis 35.000 Impressionen pro Monat. Separate 16-Monats-Ansicht ohne die Abfrage „Vector“: 69,7K Klicks und 3,37 Mio. Impressionen. Andere Markenabfragen können weiterhin enthalten sein. KI hat Produkt-, Kollektions- und Artikeltexte entworfen; Spezifikationen wurden mit offiziellen Dokumenten abgeglichen, der Kunde hat die Fakten vor der Veröffentlichung geprüft. Der Shop läuft außerdem auf Englisch, Deutsch und neun weiteren europäischen Sprachen. Separater Search-Console-Bericht, Performance → Generative AI features, Suchtyp Web (text): 11K Klicks, 387K Impressionen, CTR 2,8 % im 16-Monats-Selektor; das Diagramm beginnt Mitte Mai 2026. Tageswerte: 26. Mai, 28 Klicks und 1.023 Impressionen; 13. Dezember, 81 Klicks und 2.348 Impressionen. Diese Zahlen nicht zu den Web-Suchsummen addieren.
@@ -38,15 +41,11 @@ Studios können einen Figma-Link oder eine Aufgabenliste senden, wenn der Shop n
 - [Gala](https://romangalaniuk.com/de/work/gala/): mehrere Abschnitte ergänzt und bestehenden Custom-Code bearbeitet.
 - [Alaya Swim](https://romangalaniuk.com/de/work/alaya-swim/): Unterstützung für mehr als 100 Varianten, später Update auf Shopfys native Optionen.
 - [JD Greta](https://romangalaniuk.com/de/work/jd-greta/): von Grund auf auf einem bezahlten Theme. Produkte, Metafelder und Filter.
-- [F(A)RFIE](https://romangalaniuk.com/de/work/farfie/): viele Shop-Änderungen, Arbeit an der Ladegeschwindigkeit und Zahlungseinrichtung.
 - [Elena Honch](https://romangalaniuk.com/de/work/elena-honch/): Personalisierung auf der Produktseite und Upsells.
 - [Bright&Shiny](https://romangalaniuk.com/de/work/bright-and-shiny/): Konfigurator mit einer App und Auftragsausdrucke für die Produktion.
-- [Kudos](https://romangalaniuk.com/de/work/kudos/): viele Designänderungen aus Figma.
 - [Beaconix](https://romangalaniuk.com/de/work/beaconix/): von Grund auf aus einem Figma-Design. Produkte hinzugefügt.
-- [Nloqq](https://romangalaniuk.com/de/work/nloqq/): von Grund auf aus einem Figma-Design. Produkte hinzugefügt.
 - [Player mods](https://romangalaniuk.com/de/work/player-mods/): von Grund auf aus einem Figma-Design, mit Anpassung auf der Produktseite.
 - [SunsetFashionLA](https://romangalaniuk.com/de/work/sunset-fashion-la/): von Grund auf auf einem bezahlten Theme, viele SEO-Änderungen von einem SEO-Spezialisten.
-- [Crawoo](https://romangalaniuk.com/de/work/crawoo/): viele Abschnittsänderungen.
 
 ## Frühe Storefront-Layoutarbeit
 

@@ -1,8 +1,9 @@
 # Roman Galaniuk
 
-> Roman Galaniuk is a freelance Shopify developer based in Ukraine. He builds themes from Figma, custom product configurators, and fitment search, and works on live Shopify stores. He moves stores onto Shopify from another CMS. WooCommerce is one example. Web since 2018, Shopify since 2020. 150+ projects, including small fixes. 23 projects are in the portfolio. English, Ukrainian, and Russian.
+> Roman Galaniuk is a freelance Shopify developer based in Ukraine. He builds themes from Figma, custom product configurators, and fitment search, and works on live Shopify stores. He moves stores onto Shopify from another CMS. WooCommerce is one example. Web since 2018, Shopify since 2020. 150+ projects, including small fixes. 19 projects are in the portfolio. English, Ukrainian, and Russian.
 
 Portfolio: https://romangalaniuk.com/
+All work: https://romangalaniuk.com/work/
 Ukrainian: https://romangalaniuk.com/uk/
 German: https://romangalaniuk.com/de/
 About: https://romangalaniuk.com/about/
@@ -29,6 +30,8 @@ Studios can send a Figma link or a task list if the store is not live yet: https
 
 ## Cases
 
+Full list: https://romangalaniuk.com/work/
+
 - [Evamats](https://romangalaniuk.com/work/evamats/): custom theme and in-theme car-mat configurator for EVA car mats in Poland. Buyers choose car model, mat type, color, and edging, and see the mat before the cart.
 - [Carvion Auto](https://romangalaniuk.com/work/carvion-auto/): live in six EU markets. Theme from Figma, car-model search, and the in-theme configurator reused from Evamats. One Shopify Markets store serves .de, .cz, .it, .es, .fr, and .lv.
 - [Vector Ebike](https://romangalaniuk.com/work/vector-ebike/): electric motorcycles, Germany, built from scratch. Google Search Console for vectorebike.com, search type Web. Last 16 months, all queries, brand name included: 166K clicks, 6.85M impressions, 2.4% CTR, average position 7.3. Monthly, Nov 2025–Oct 2026: 50 to 1,050 clicks and 1,000 to 35,000 impressions per month. Separate 16-month view excluding the query “Vector”: 69.7K clicks and 3.37M impressions. Other branded queries may still be included. AI drafted product, collection, and article copy; specs were checked against official documents, and the client checked the facts before publication. The store also runs in English, German, and nine more European languages. Separate Search Console report, Performance → Generative AI features, search type Web (text): 11K clicks, 387K impressions, 2.8% CTR on the 16-month selector; the chart starts in mid-May 2026. Daily figures: 26 May, 28 clicks and 1,023 impressions; 13 December, 81 clicks and 2,348 impressions. Do not add these figures to the Web search totals.
@@ -40,15 +43,11 @@ Studios can send a Figma link or a task list if the store is not live yet: https
 - [Gala](https://romangalaniuk.com/work/gala/): added several sections and edited existing custom code.
 - [Alaya Swim](https://romangalaniuk.com/work/alaya-swim/): support for more than 100 variants, then an update for Shopify’s native options.
 - [JD Greta](https://romangalaniuk.com/work/jd-greta/): built from scratch on a paid theme. Products, metafields, and filters.
-- [F(A)RFIE](https://romangalaniuk.com/work/farfie/): many store edits, loading-speed work, and payment setup.
-- [Elena Honch](https://romangalaniuk.com/work/elena-honch/): product-page personalization and upsells.
+- [Elena Honch](https://romangalaniuk.com/work/elena-honch/): product-page configurator without an app, plus upsells with $50 off.
 - [Bright&Shiny](https://romangalaniuk.com/work/bright-and-shiny/): configurator set up with an app, and order printouts for production.
-- [Kudos](https://romangalaniuk.com/work/kudos/): many design changes from Figma.
-- [Beaconix](https://romangalaniuk.com/work/beaconix/): built from scratch from a Figma design. Added products.
-- [Nloqq](https://romangalaniuk.com/work/nloqq/): built from scratch from a Figma design. Added products.
-- [Player mods](https://romangalaniuk.com/work/player-mods/): built from scratch from a Figma design, with product-page customization.
-- [SunsetFashionLA](https://romangalaniuk.com/work/sunset-fashion-la/): built from scratch on a paid theme, with many SEO edits from an SEO specialist.
-- [Crawoo](https://romangalaniuk.com/work/crawoo/): many section edits.
+- [Beaconix](https://romangalaniuk.com/work/beaconix/): built from scratch from a Figma design. Added products. Product page with Solo, Duo, and Crew packs.
+- [Player mods](https://romangalaniuk.com/work/player-mods/): built from scratch from a Figma design. iPod customization on the product page. Additional upgrades are added as separate products.
+- [SunsetFashionLA](https://romangalaniuk.com/work/sunset-fashion-la/): built from scratch on a paid theme. Blog table of contents from h2 headings, Top posts, article ratings, and a separate author page.
 
 ## Early storefront layout work
 

@@ -40,7 +40,8 @@
             storeSubject: "Store analysis request",
             openMenu: "Open menu",
             closeMenu: "Close menu",
-            subjectTag: " (EN)"
+            subjectTag: " (EN)",
+            zoomImage: "Enlarge screenshot"
         },
         uk: {
             copied: "Скопійовано",
@@ -52,7 +53,8 @@
             storeSubject: "Запит на розбір магазину",
             openMenu: "Відкрити меню",
             closeMenu: "Закрити меню",
-            subjectTag: " (UK)"
+            subjectTag: " (UK)",
+            zoomImage: "Збільшити знімок"
         },
         de: {
             copied: "Kopiert",
@@ -64,7 +66,8 @@
             storeSubject: "Anfrage zur Shop-Analyse",
             openMenu: "Menü öffnen",
             closeMenu: "Menü schließen",
-            subjectTag: " (DE)"
+            subjectTag: " (DE)",
+            zoomImage: "Screenshot vergrößern"
         }
     };
     var copy = copyByLang[lang];
@@ -182,6 +185,77 @@
             });
         });
     });
+
+    var workMenuCopy = {
+        en: [
+            { slug: "evamats", name: "Evamats", text: "Theme and in-theme configurator. Buyers choose the car and see the mat before the cart.", image: "/images/stores/evamats.webp", alt: "Evamats Shopify storefront homepage" },
+            { slug: "vector-ebike", name: "Vector Ebike", text: "Store built from scratch for a German electric motorcycle seller.", image: "/images/stores/vector.webp", alt: "Vector Ebike Shopify storefront homepage" },
+            { slug: "udc-parts", name: "UDC Parts", text: "Store from Figma, with search by part brand and model.", image: "/images/stores/udc.webp", alt: "UDC Parts Shopify storefront homepage" },
+            { slug: "carvion-auto", name: "Carvion Auto", text: "Theme from Figma, configurator, and six EU country domains.", image: "/images/stores/carvion.webp", alt: "Carvion Auto Shopify storefront homepage" }
+        ],
+        uk: [
+            { slug: "evamats", name: "Evamats", text: "Тема і конфігуратор у ній. Покупець обирає авто і бачить килимок до кошика.", image: "/images/stores/evamats.webp", alt: "Головна вітрини Evamats на Shopify" },
+            { slug: "vector-ebike", name: "Vector Ebike", text: "Магазин з нуля для німецького продавця електромотоциклів.", image: "/images/stores/vector.webp", alt: "Головна вітрини Vector Ebike на Shopify" },
+            { slug: "udc-parts", name: "UDC Parts", text: "Магазин за Figma з пошуком за брендом і моделлю деталі.", image: "/images/stores/udc.webp", alt: "Головна вітрини UDC Parts на Shopify" },
+            { slug: "carvion-auto", name: "Carvion Auto", text: "Тема з Figma, конфігуратор і шість доменів країн ЄС.", image: "/images/stores/carvion.webp", alt: "Головна вітрини Carvion Auto на Shopify" }
+        ],
+        de: [
+            { slug: "evamats", name: "Evamats", text: "Theme und Konfigurator im Theme. Käufer wählen das Auto und sehen die Matte vor dem Warenkorb.", image: "/images/stores/evamats.webp", alt: "Evamats Shopify-Storefront-Startseite" },
+            { slug: "vector-ebike", name: "Vector Ebike", text: "Shop von Grund auf für einen deutschen Verkäufer von Elektromotorrädern.", image: "/images/stores/vector.webp", alt: "Vector Ebike Shopify-Storefront-Startseite" },
+            { slug: "udc-parts", name: "UDC Parts", text: "Shop aus Figma mit Suche nach Teilemarke und Modell.", image: "/images/stores/udc.webp", alt: "UDC Parts Shopify-Storefront-Startseite" },
+            { slug: "carvion-auto", name: "Carvion Auto", text: "Theme aus Figma, Konfigurator und sechs Länderdomains in der EU.", image: "/images/stores/carvion.webp", alt: "Carvion Auto Shopify-Storefront-Startseite" }
+        ]
+    };
+
+    (function initWorkMenu() {
+        var workLink = document.querySelector('.site-nav > ul > li > a[href$="/work/"]');
+        if (!workLink) return;
+        var item = workLink.parentElement;
+        var prefix = lang === "en" ? "" : "/" + lang;
+        var menu = document.createElement("div");
+        menu.className = "work-menu";
+        menu.id = "work-menu";
+        workMenuCopy[lang].forEach(function (card) {
+            var link = document.createElement("a");
+            link.href = prefix + "/work/" + card.slug + "/";
+            link.innerHTML = '<img src="' + card.image + '" width="960" height="600" alt="" decoding="async"><strong></strong><span></span>';
+            link.querySelector("strong").textContent = card.name;
+            link.querySelector("span").textContent = card.text;
+            link.setAttribute("aria-label", card.name + ". " + card.text);
+            menu.appendChild(link);
+        });
+        item.classList.add("nav-work");
+        item.appendChild(menu);
+        workLink.setAttribute("aria-haspopup", "true");
+        workLink.setAttribute("aria-controls", "work-menu");
+        workLink.setAttribute("aria-expanded", "false");
+
+        var closeTimer = 0;
+        function setOpen(open) {
+            item.classList.toggle("is-open", open);
+            workLink.setAttribute("aria-expanded", open ? "true" : "false");
+        }
+        function openMenu() {
+            window.clearTimeout(closeTimer);
+            setOpen(true);
+        }
+        function closeMenuSoon() {
+            window.clearTimeout(closeTimer);
+            closeTimer = window.setTimeout(function () {
+                if (!item.matches(":hover") && !item.contains(document.activeElement)) setOpen(false);
+            }, 140);
+        }
+        item.addEventListener("mouseenter", openMenu);
+        item.addEventListener("mouseleave", closeMenuSoon);
+        item.addEventListener("focusin", openMenu);
+        item.addEventListener("focusout", closeMenuSoon);
+        item.addEventListener("keydown", function (event) {
+            if (event.key === "Escape") {
+                setOpen(false);
+                workLink.focus();
+            }
+        });
+    })();
 
     var toggle = document.querySelector(".nav-toggle");
     var nav = document.getElementById("site-nav");
@@ -407,6 +481,7 @@
     }
 
     offerLocaleRedirect();
+    initCaseMedia();
 
     var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduce) return;
@@ -538,5 +613,156 @@
 
         node.textContent = formatCount(from.number, from) + " → " + formatCount(0, to);
         requestAnimationFrame(tick);
+    }
+
+    function loadStylesheet(href) {
+        return new Promise(function (resolve, reject) {
+            var link = document.createElement("link");
+            link.rel = "stylesheet";
+            link.href = href;
+            link.onload = resolve;
+            link.onerror = reject;
+            document.head.appendChild(link);
+        });
+    }
+
+    function loadScript(src) {
+        return new Promise(function (resolve, reject) {
+            var script = document.createElement("script");
+            script.src = src;
+            script.onload = resolve;
+            script.onerror = reject;
+            document.body.appendChild(script);
+        });
+    }
+
+    function splitCaseSections(prose) {
+        prose.querySelectorAll("section").forEach(function (section) {
+            if (section.classList.contains("cta-box") || section.classList.contains("has-media")) return;
+
+            var mediaNodes = [];
+            Array.prototype.forEach.call(section.children, function (child) {
+                if (child.matches("figure.figure, .shot-slider")) mediaNodes.push(child);
+            });
+            if (!mediaNodes.length) return;
+
+            var copy = document.createElement("div");
+            var media = document.createElement("div");
+            copy.className = "case-copy";
+            media.className = "case-media";
+
+            Array.prototype.slice.call(section.childNodes).forEach(function (node) {
+                if (node.nodeType === 1 && (node.matches("figure.figure") || node.matches(".shot-slider"))) {
+                    media.appendChild(node);
+                } else {
+                    copy.appendChild(node);
+                }
+            });
+
+            section.appendChild(copy);
+            section.appendChild(media);
+            section.classList.add("has-media");
+        });
+    }
+
+    function prepareSlider(slider) {
+        var stage = slider.querySelector(".shot-slider-stage");
+        if (!stage || slider.classList.contains("swiper")) return;
+
+        slider.classList.add("swiper", "case-swiper");
+        stage.classList.add("swiper-wrapper");
+        stage.querySelectorAll(".shot-slide").forEach(function (slide) {
+            slide.classList.add("swiper-slide");
+            slide.hidden = false;
+            slide.classList.remove("is-active");
+        });
+    }
+
+    function initSwipers(prose) {
+        if (typeof window.Swiper !== "function") return;
+
+        prose.querySelectorAll("[data-slider]").forEach(function (slider) {
+            var prev = slider.querySelector(".shot-slider-prev");
+            var next = slider.querySelector(".shot-slider-next");
+            var status = slider.querySelector(".shot-slider-status");
+            var slides = slider.querySelectorAll(".shot-slide");
+            if (!slides.length || !prev || !next || !status) return;
+
+            var swiper = new window.Swiper(slider, {
+                slidesPerView: 1,
+                spaceBetween: 0,
+                rewind: true,
+                keyboard: {
+                    enabled: true,
+                    onlyInViewport: true
+                },
+                navigation: {
+                    prevEl: prev,
+                    nextEl: next
+                },
+                on: {
+                    slideChange: function () {
+                        status.textContent = this.activeIndex + 1 + " / " + slides.length;
+                    }
+                }
+            });
+
+            slider.classList.add("is-ready");
+            status.textContent = swiper.activeIndex + 1 + " / " + slides.length;
+        });
+    }
+
+    function prepareZoom(img) {
+        if (!img || img.closest("a.case-zoom")) return;
+
+        var figure = img.closest("figure");
+        var caption = figure ? figure.querySelector("figcaption") : null;
+        var link = document.createElement("a");
+        link.className = "case-zoom glightbox";
+        link.href = img.getAttribute("src");
+        link.setAttribute("data-gallery", "case");
+        link.setAttribute("aria-label", copy.zoomImage);
+        if (caption && caption.textContent.trim()) {
+            link.setAttribute("data-description", caption.textContent.trim());
+        } else if (img.alt) {
+            link.setAttribute("data-description", img.alt);
+        }
+
+        img.parentNode.insertBefore(link, img);
+        link.appendChild(img);
+    }
+
+    function initCaseMedia() {
+        var prose = document.querySelector(".doc .prose");
+        if (!prose) return;
+        if (!prose.querySelector(".figure, .shot-slide, [data-slider]")) return;
+
+        document.body.classList.add("case-media-page");
+        splitCaseSections(prose);
+        prose.querySelectorAll("[data-slider]").forEach(prepareSlider);
+
+        var jobs = [
+            loadStylesheet("/css/vendor/glightbox.min.css?v=site3"),
+            loadScript("/js/vendor/glightbox.min.js?v=site3")
+        ];
+        if (prose.querySelector("[data-slider]")) {
+            jobs.push(loadStylesheet("/css/vendor/swiper-bundle.min.css?v=site3"));
+            jobs.push(loadScript("/js/vendor/swiper-bundle.min.js?v=site3"));
+        }
+
+        Promise.all(jobs).then(function () {
+            initSwipers(prose);
+            prose.querySelectorAll(".figure img, .shot-slide img").forEach(prepareZoom);
+            if (typeof window.GLightbox === "function") {
+                window.GLightbox({
+                    selector: ".glightbox",
+                    touchNavigation: true,
+                    loop: true,
+                    zoomable: true,
+                    openEffect: "fade",
+                    closeEffect: "fade"
+                });
+            }
+        }).catch(function () {});
     }
 })();

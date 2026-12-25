@@ -34,7 +34,7 @@ module.exports = [
          <li>Редизайн живого магазину. <a class="inline-link" href="/uk/work/gloves-in-a-bottle/">Gloves in a Bottle</a> уже продавав підписки через застосунок. Я зібрав вітрину наново з Figma і лишив цей застосунок. Шлях підписки перевіряли окремо від того, чи збігається верстка з файлом.</li>
          <li>Призначені секції. На <a class="inline-link" href="/uk/work/clixo/">Clixo</a> студія лишила собі клієнта і дизайн. Менеджер проєкту надсилав задачі. Я зібрав призначені секції. Інший розробник лишився на своїй частині теми. Команда звіряла ці секції з Figma на неопублікованій темі.</li>
        </ul>
-       <p><a class="inline-link" href="/uk/work/beaconix/">Beaconix</a>, <a class="inline-link" href="/uk/work/nloqq/">Nloqq</a> і <a class="inline-link" href="/uk/work/player-mods/">Player mods</a> теж зібрані з Figma. <a class="inline-link" href="/uk/work/kudos/">Kudos</a> — набір змін дизайну з Figma на вже живому магазині. Студії, де вже є менеджер і дизайнер, можуть передати файл або список секцій: <a class="inline-link" href="/uk/studios/">як я працюю зі студіями</a>.</p>
+       <p><a class="inline-link" href="/uk/work/beaconix/">Beaconix</a> і <a class="inline-link" href="/uk/work/player-mods/">Player mods</a> теж зібрані з Figma. Студії, де вже є менеджер і дизайнер, можуть передати файл або список секцій: <a class="inline-link" href="/uk/studios/">як я працюю зі студіями</a>.</p>
      </section>
      <section>
        <h2>Що дизайн має зберегти</h2>

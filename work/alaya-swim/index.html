@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Alaya Swim: Shopify Theme Support for 100+ Variants</title>
-  <meta name="description" content="I built support for more than 100 variants and later updated Alaya Swim’s theme to work with Shopify’s native options.">
+  <meta name="description" content="I built support for more than 100 variants and later updated Alaya Swim’s theme to work with Shopify’s native options. The product page asks the shopper to choose options first, and the homepage shows the Instagram app.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://romangalaniuk.com/work/alaya-swim/">
   <link rel="alternate" hreflang="en" href="https://romangalaniuk.com/work/alaya-swim/">
@@ -19,7 +19,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Roman Galaniuk">
   <meta property="og:title" content="Alaya Swim: Shopify Theme Support for 100+ Variants">
-  <meta property="og:description" content="I built support for more than 100 variants and later updated Alaya Swim’s theme to work with Shopify’s native options.">
+  <meta property="og:description" content="I built support for more than 100 variants and later updated Alaya Swim’s theme to work with Shopify’s native options. The product page asks the shopper to choose options first, and the homepage shows the Instagram app.">
   <meta property="og:url" content="https://romangalaniuk.com/work/alaya-swim/">
   <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
   <meta property="og:image:width" content="1200">
@@ -27,12 +27,12 @@
   <meta property="og:image:alt" content="Roman Galaniuk, Shopify developer">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Alaya Swim: Shopify Theme Support for 100+ Variants">
-  <meta name="twitter:description" content="I built support for more than 100 variants and later updated Alaya Swim’s theme to work with Shopify’s native options.">
+  <meta name="twitter:description" content="I built support for more than 100 variants and later updated Alaya Swim’s theme to work with Shopify’s native options. The product page asks the shopper to choose options first, and the homepage shows the Instagram app.">
   <meta name="twitter:image" content="https://romangalaniuk.com/images/og.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=site1">
+  <link rel="stylesheet" href="/css/style.css?v=site12">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -48,7 +48,7 @@
         "@type": "ListItem",
         "position": 2,
         "name": "Work",
-        "item": "https://romangalaniuk.com/#work"
+        "item": "https://romangalaniuk.com/work/"
       },
       {
         "@type": "ListItem",
@@ -74,7 +74,7 @@
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <ul>
         <li><a href="/#services">Services</a></li>
-        <li><a href="/#work" aria-current="page">Work</a></li>
+        <li><a href="/work/" aria-current="page">Work</a></li>
         <li><a href="/studios/">Studios</a></li>
         <li><a href="/notes/">Notes</a></li>
         <li class="lang-switch"><a href="/work/alaya-swim/" hreflang="en" lang="en" aria-current="page">EN</a><span aria-hidden="true">/</span><a href="/uk/work/alaya-swim/" hreflang="uk" lang="uk">UA</a><span aria-hidden="true">/</span><a href="/de/work/alaya-swim/" hreflang="de" lang="de">DE</a></li>
@@ -83,10 +83,10 @@
     </nav>
   </div>
 </header><main class="doc"><div class="wrap">
-  <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/#work">Work</a> · Alaya Swim</p>
+  <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/work/">Work</a> · Alaya Swim</p>
   <h1>Alaya Swim: theme support for more than 100 variants</h1>
   <div class="prose">
-     <section><h2>The store needed to show more than 100 variants</h2><p>Alaya Swim needed support for more than 100 variants. In Shopify, a product variant is a purchasable version of a product. For the shopper, the useful test is whether they can reach the version they want from the product page. For the theme, showing the available choices is part of that job.</p><p>The project had two phases. I first built support for the larger number of variants. Later, when Shopify added support for a higher variant count, I updated the theme to use Shopify’s native options. Those were two separate changes made under different platform conditions.</p><figure class="figure"><img src="/images/stores/alaya.webp" width="960" height="600" alt="Alaya Swim Shopify storefront homepage."></figure></section><section><h2>The first change: support that the theme needed</h2><p>When I did the initial work, Shopify did not yet support the higher variant count natively. I built support for the store’s larger variant set. The goal was to give Alaya Swim a storefront that could show those variants, even though the platform support available later was not there yet.</p><p>It is a theme issue as much as a count. A catalog can have a set of product choices that makes sense for the business. The page still has to make those choices usable for someone trying to decide what to buy. A buyer does not see the implementation behind the choice; they see whether the product page gives them the version they are looking for.</p></section><section><h2>The second change: make the theme work with native options</h2><p>When Shopify added support for more variants, I went back to the theme. I updated it so it could work with the native options and still show more than 100 variants. The platform update was the reason for revisiting the theme. It was not the same as the theme update itself.</p><p>I reviewed the theme work before publishing, with attention on how the variant choices appeared on the product page. On a change like this, I want the reviewer to try a real product, not just note that the catalog has the required count. A review of the product page is what connects the theme change to the buyer’s choice.</p><p>To brief that review, pick a product known to exceed the old count and name a variant the reviewer should be able to find. That gives you a concrete check for the case where the theme can display a short list but still miss choices in the larger set.</p></section><section><h2>Where to start on your own store</h2><p>If your Shopify product has a lot of variants or the theme stopped showing them as expected after a change, <a class="inline-link" href="#contact">send your store URL</a> with one affected product. Tell me whether you are moving to native options or fixing how the current options are displayed. Those are different starting points for an estimate.</p><p>Related: <a class="inline-link" href="/services/shopify-theme-customization/">Shopify theme customization</a> and <a class="inline-link" href="/services/shopify-product-configurator/">configurator scoping for choices beyond a variant list</a>.</p><p class="live-link"><a class="btn btn-ghost" href="https://alayaswim.com/">alayaswim.com</a></p></section><section class="cta-box" id="contact">
+     <section><h2>The store needed to show more than 100 variants</h2><p>Alaya Swim needed support for more than 100 variants. In Shopify, a product variant is a purchasable version of a product. For the shopper, the useful test is whether they can reach the version they want from the product page. For the theme, showing the available choices is part of that job.</p><p>The project had two phases. I first built support for the larger number of variants. Later, when Shopify added support for a higher variant count, I updated the theme to use Shopify’s native options. Those were two separate changes made under different platform conditions.</p><figure class="figure"><img src="/images/stores/alaya.webp" width="960" height="600" alt="Alaya Swim Shopify storefront homepage."></figure></section><section><h2>Choose an option first</h2><p>On the product page the shopper has to choose the options before the item can go to the cart. If the shopper clicks the button first, the page shows messages that an option still needs to be chosen. Size and height are marked Choose an option, and the button itself reads Choose an option.</p><figure class="figure"><img loading="lazy" decoding="async" src="/images/alaya_1.webp" width="1819" height="988" alt="Alaya Swim product page with Choose an option messages on size and height, and a Choose an option button."><figcaption>The button asks the shopper to choose an option first.</figcaption></figure></section><section><h2>Instagram on the homepage</h2><p>The homepage shows the Instagram app.</p><figure class="figure"><img loading="lazy" decoding="async" src="/images/alaya_2.webp" width="1830" height="959" alt="Alaya Swim homepage with the Instagram photo grid under Real Girls · Real Tan."><figcaption>Instagram on the homepage.</figcaption></figure></section><section><h2>The first change: support that the theme needed</h2><p>When I did the initial work, Shopify did not yet support the higher variant count natively. I built support for the store’s larger variant set. The goal was to give Alaya Swim a storefront that could show those variants, even though the platform support available later was not there yet.</p><p>It is a theme issue as much as a count. A catalog can have a set of product choices that makes sense for the business. The page still has to make those choices usable for someone trying to decide what to buy. A buyer does not see the implementation behind the choice; they see whether the product page gives them the version they are looking for.</p></section><section><h2>The second change: make the theme work with native options</h2><p>When Shopify added support for more variants, I went back to the theme. I updated it so it could work with the native options and still show more than 100 variants. The platform update was the reason for revisiting the theme. It was not the same as the theme update itself.</p><p>I reviewed the theme work before publishing, with attention on how the variant choices appeared on the product page. On a change like this, I want the reviewer to try a real product, not just note that the catalog has the required count. A review of the product page is what connects the theme change to the buyer’s choice.</p><p>To brief that review, pick a product known to exceed the old count and name a variant the reviewer should be able to find. That gives you a concrete check for the case where the theme can display a short list but still miss choices in the larger set.</p></section><section><h2>What you can check</h2><p>Open the <a class="inline-link" href="https://alayaswim.com/products/one-piece-with-sleeves-zipper" target="_blank" rel="noopener noreferrer">Tan-Through Long-Sleeve Zip One-Piece</a>, leave size and height unselected, and click Choose an option. Then open <a class="inline-link" href="https://alayaswim.com/" target="_blank" rel="noopener noreferrer">alayaswim.com</a> and look at the Instagram photos on the homepage.</p></section><section><h2>Where to start on your own store</h2><p>If your Shopify product has a lot of variants or the theme stopped showing them as expected after a change, <a class="inline-link" href="#contact">send your store URL</a> with one affected product. Tell me whether you are moving to native options or fixing how the current options are displayed. Those are different starting points for an estimate.</p><p>Related: <a class="inline-link" href="/services/shopify-theme-customization/">Shopify theme customization</a> and <a class="inline-link" href="/services/shopify-product-configurator/">configurator scoping for choices beyond a variant list</a>.</p><p class="live-link"><a class="btn btn-ghost" href="https://alayaswim.com/" target="_blank" rel="noopener noreferrer">alayaswim.com</a></p></section><section class="cta-box" id="contact">
   <h2>Send your store URL</h2>
   <p class="offer">I’ll reply within 24 hours with a free site analysis and an estimate.</p>
   <p class="contact-email">Email: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a> · <button class="email-copy" type="button">Copy email</button></p>
@@ -118,6 +118,6 @@
   </div>
 </footer>
 <div class="dock"><a class="btn" href="#contact">Send your store URL</a></div>
-<script src="/js/site.js?v=site1"></script>
+<script src="/js/site.js?v=site4"></script>
 </body>
 </html>

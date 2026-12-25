@@ -57,7 +57,7 @@ module.exports = {
         <li>8 років у вебі, з 2018</li>
         <li>6 років на Shopify, з 2020</li>
         <li>150+ проєктів, разом із дрібними правками</li>
-        <li>23 проєкти в цьому портфоліо</li>
+        <li>19 проєктів у цьому портфоліо</li>
       </ul>
       <p><a class="inline-link" href="https://freelancehunt.com/freelancer/RomanGalaniuk.html#reviews">Freelancehunt: 5.0 з 30 відгуків</a></p>
     </section>

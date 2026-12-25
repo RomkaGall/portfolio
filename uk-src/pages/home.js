@@ -52,7 +52,7 @@ module.exports = {
           <li><b>8</b><span>років у вебі</span></li>
           <li><b>6</b><span>років на Shopify</span></li>
           <li><b>150+</b><span>проєктів, разом із дрібними правками</span></li>
-          <li><b>23</b><span>проєкти в портфоліо</span></li>
+          <li><b>19</b><span>проєктів у портфоліо</span></li>
           <li><a href="https://freelancehunt.com/freelancer/RomanGalaniuk.html#reviews"><b>5.0</b><span>з 30 відгуків</span></a></li>
         </ul>
         <p class="offer">Надішліть посилання на магазин. Протягом 24 годин відповім безкоштовним розбором сайту й оцінкою.</p>
@@ -74,14 +74,14 @@ module.exports = {
     <div class="wrap">
       <h2>Яка робота на Shopify потрібна вашому магазину?</h2>
       <ul class="problem">
-        <li><h3><a href="/uk/services/figma-to-shopify/">Тема Shopify з макета Figma</a></h3><p>Перетворю дизайн на нову тему або оновлю ту, якою ви вже користуєтесь. <a href="/uk/work/carvion-auto/">Carvion Auto</a> · <a href="/uk/work/clixo/">Clixo</a></p></li>
-        <li><h3><a href="/uk/services/shopify-product-configurator/">Конфігуратор товару в Shopify</a></h3><p>Покупець збирає товар і бачить свій вибір ще до кошика. <a href="/uk/work/evamats/">Evamats</a></p></li>
-        <li><h3><a href="/uk/services/shopify-fitment-search/">Пошук за сумісністю</a></h3><p>Допомагаю знайти деталь, яка підходить: за моделлю авто або за брендом і моделлю запчастини. <a href="/uk/work/udc-parts/">UDC Parts</a></p></li>
-        <li><h3><a href="/uk/services/woocommerce-to-shopify/">Перенесення на Shopify</a></h3><p>Переношу магазини на Shopify з іншої CMS. WooCommerce — приклад: <a href="/uk/work/alia-lingerie/">Alia Lingerie</a>. Надішліть посилання, і я скажу, що переїде, а що доведеться зібрати наново.</p></li>
-        <li><h3><a href="/uk/services/shopify-speed-optimization/">Прискорення Shopify</a></h3><p>Покажіть сторінку, яка здається повільною. Домовимось, що міряти і як порівнювати результат. <a href="/uk/work/udc-parts/">UDC Parts</a></p></li>
-        <li><h3><a href="/uk/services/shopify-technical-seo/">Технічне SEO для Shopify</a></h3><p>Структура каталогу, метадані товарів, структуровані дані або редіректи. <a href="/uk/work/vector-ebike/">Vector Ebike</a></p></li>
-        <li><h3><a href="/uk/services/shopify-ai-integration/">Каталог Shopify з допомогою ШІ</a></h3><p>Упорядковую дані товарів і використовую ШІ для чернеток текстів каталогу. Людина перевіряє факти, перш ніж щось з’явиться на сайті.</p></li>
-        <li><h3><a href="/uk/services/shopify-theme-customization/">Доопрацювання теми Shopify</a></h3><p>Секція, функція на сторінці товару або вже наявний код теми. Магазин не обов’язково збирати з нуля. <a href="/uk/work/gala/">Gala</a></p></li>
+        <li><span class="problem-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 9h16M9 9v11"/></svg></span><div class="problem-copy"><h3><a href="/uk/services/figma-to-shopify/">Тема Shopify з макета Figma</a></h3><p>Перетворю дизайн на нову тему або оновлю ту, якою ви вже користуєтесь. <a href="/uk/work/carvion-auto/">Carvion Auto</a> · <a href="/uk/work/clixo/">Clixo</a></p></div></li>
+        <li><span class="problem-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 8h16M4 16h16"/><circle cx="9" cy="8" r="2"/><circle cx="15" cy="16" r="2"/></svg></span><div class="problem-copy"><h3><a href="/uk/services/shopify-product-configurator/">Конфігуратор товару в Shopify</a></h3><p>Покупець збирає товар і бачить свій вибір ще до кошика. <a href="/uk/work/evamats/">Evamats</a></p></div></li>
+        <li><span class="problem-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 15.2h16"/><path d="M5.2 15.2 6.8 10.6A2 2 0 0 1 8.7 9.3h6.6a2 2 0 0 1 1.9 1.3L18.8 15.2"/><circle cx="8.2" cy="15.8" r="1.45"/><circle cx="15.8" cy="15.8" r="1.45"/></svg></span><div class="problem-copy"><h3><a href="/uk/services/shopify-fitment-search/">Пошук за сумісністю</a></h3><p>Допомагаю знайти деталь, яка підходить: за моделлю авто або за брендом і моделлю запчастини. <a href="/uk/work/udc-parts/">UDC Parts</a></p></div></li>
+        <li><span class="problem-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M8 7H5.8A1.8 1.8 0 0 0 4 8.8v6.4A1.8 1.8 0 0 0 5.8 17H8"/><path d="M16 7h2.2A1.8 1.8 0 0 1 20 8.8v6.4A1.8 1.8 0 0 1 18.2 17H16"/><path d="M9 12h6"/><path d="M13.2 9.8 15.4 12l-2.2 2.2"/></svg></span><div class="problem-copy"><h3><a href="/uk/services/woocommerce-to-shopify/">Перенесення на Shopify</a></h3><p>Переношу магазини на Shopify з іншої CMS. WooCommerce — приклад: <a href="/uk/work/alia-lingerie/">Alia Lingerie</a>. Надішліть посилання, і я скажу, що переїде, а що доведеться зібрати наново.</p></div></li>
+        <li><span class="problem-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M13.2 3.6 7 13.4h4.4L10.6 20.4 17 10.6h-4.4z"/></svg></span><div class="problem-copy"><h3><a href="/uk/services/shopify-speed-optimization/">Прискорення Shopify</a></h3><p>Покажіть сторінку, яка здається повільною. Домовимось, що міряти і як порівнювати результат. <a href="/uk/work/udc-parts/">UDC Parts</a></p></div></li>
+        <li><span class="problem-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="11" cy="11" r="5.2"/><path d="M15 15.2 19.2 19.4"/></svg></span><div class="problem-copy"><h3><a href="/uk/services/shopify-technical-seo/">Технічне SEO для Shopify</a></h3><p>Структура каталогу, метадані товарів, структуровані дані або редіректи. <a href="/uk/work/vector-ebike/">Vector Ebike</a></p></div></li>
+        <li><span class="problem-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 4.2 13.15 8.1 17 9.25 13.15 10.4 12 14.3 10.85 10.4 7 9.25 10.85 8.1z"/><path d="M17.6 14.2 18.15 16 20 16.55 18.15 17.1 17.6 18.9 17.05 17.1 15.2 16.55 17.05 16z"/></svg></span><div class="problem-copy"><h3><a href="/uk/services/shopify-ai-integration/">Каталог Shopify з допомогою ШІ</a></h3><p>Упорядковую дані товарів і використовую ШІ для чернеток текстів каталогу. Людина перевіряє факти, перш ніж щось з’явиться на сайті.</p></div></li>
+        <li><span class="problem-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M5 16.8 15.4 6.4a1.7 1.7 0 0 1 2.4 2.4L7.4 19.2H5z"/><path d="M13.8 8 16.2 10.4"/></svg></span><div class="problem-copy"><h3><a href="/uk/services/shopify-theme-customization/">Доопрацювання теми Shopify</a></h3><p>Секція, функція на сторінці товару або вже наявний код теми. Магазин не обов’язково збирати з нуля. <a href="/uk/work/gala/">Gala</a></p></div></li>
       </ul>
     </div>
   </section>
@@ -164,12 +164,6 @@ module.exports = {
           <a href="/uk/work/jd-greta/" aria-label="Відкрити кейс JD Greta"><img loading="lazy" decoding="async" src="/images/stores/jdgreta.webp" width="960" height="600" alt="Вітрина JD Greta на Shopify"></a>
         </article>
         <article class="case">
-          <p class="case-tag">Швидкість</p>
-          <h3><a href="/uk/work/farfie/">F(A)RFIE</a></h3>
-          <p>Багато правок у магазині, швидше завантаження і налаштування оплати.</p>
-          <a href="/uk/work/farfie/" aria-label="Відкрити кейс F(A)RFIE"><img loading="lazy" decoding="async" src="/images/stores/farfie.webp" width="960" height="600" alt="Вітрина F(A)RFIE на Shopify"></a>
-        </article>
-        <article class="case">
           <p class="case-tag">Сторінка товару</p>
           <h3><a href="/uk/work/elena-honch/">Elena Honch</a></h3>
           <p>Персоналізація на сторінці товару і допродажі.</p>
@@ -182,22 +176,10 @@ module.exports = {
           <a href="/uk/work/bright-and-shiny/" aria-label="Відкрити кейс Bright and Shiny"><img loading="lazy" decoding="async" src="/images/stores/bright.webp" width="960" height="600" alt="Вітрина Bright and Shiny на Shopify"></a>
         </article>
         <article class="case">
-          <p class="case-tag">Дизайн</p>
-          <h3><a href="/uk/work/kudos/">Kudos</a></h3>
-          <p>Багато змін у дизайні за Figma.</p>
-          <a href="/uk/work/kudos/" aria-label="Відкрити кейс Kudos"><img loading="lazy" decoding="async" src="/images/stores/kudos.webp" width="960" height="600" alt="Вітрина Kudos на Shopify"></a>
-        </article>
-        <article class="case">
           <p class="case-tag">Новий магазин</p>
           <h3><a href="/uk/work/beaconix/">Beaconix</a></h3>
           <p>З нуля за макетом Figma. Додав товари.</p>
           <a href="/uk/work/beaconix/" aria-label="Відкрити кейс Beaconix"><img loading="lazy" decoding="async" src="/images/stores/beaconix.webp" width="960" height="600" alt="Вітрина Beaconix на Shopify"></a>
-        </article>
-        <article class="case">
-          <p class="case-tag">Новий магазин</p>
-          <h3><a href="/uk/work/nloqq/">Nloqq</a></h3>
-          <p>З нуля за макетом Figma. Додав товари.</p>
-          <a href="/uk/work/nloqq/" aria-label="Відкрити кейс Nloqq"><img loading="lazy" decoding="async" src="/images/stores/nloqq.webp" width="960" height="600" alt="Вітрина Nloqq на Shopify"></a>
         </article>
         <article class="case">
           <p class="case-tag">Кастомізація</p>
@@ -210,12 +192,6 @@ module.exports = {
           <h3><a href="/uk/work/sunset-fashion-la/">SunsetFashionLA</a></h3>
           <p>З нуля на платній темі, багато SEO-правок від SEO-спеціаліста.</p>
           <a href="/uk/work/sunset-fashion-la/" aria-label="Відкрити кейс SunsetFashionLA"><img loading="lazy" decoding="async" src="/images/stores/sunset.webp" width="960" height="600" alt="Вітрина SunsetFashionLA на Shopify"></a>
-        </article>
-        <article class="case">
-          <p class="case-tag">Секції</p>
-          <h3><a href="/uk/work/crawoo/">Crawoo</a></h3>
-          <p>Багато правок у секціях.</p>
-          <a href="/uk/work/crawoo/" aria-label="Відкрити кейс Crawoo"><img loading="lazy" decoding="async" src="/images/stores/crawoo.webp" width="960" height="600" alt="Вітрина Crawoo на Shopify"></a>
         </article>
       </div>
       <div class="work-early">
@@ -246,6 +222,7 @@ module.exports = {
         <button class="btn" type="button" id="work-more" aria-expanded="false" aria-controls="work-board">Показати ще роботи</button>
       </div>
       </div>
+      <p class="cta-row"><a class="btn btn-ghost" href="/uk/work/">Усі роботи</a></p>
     </div>
   </section>
 

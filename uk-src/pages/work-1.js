@@ -12,16 +12,16 @@ function work({ slug, name, title, description, h1, body }) {
       "@type": "BreadcrumbList",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Роман Галанюк", "item": "https://romangalaniuk.com/uk/" },
-        { "@type": "ListItem", "position": 2, "name": "Роботи", "item": "https://romangalaniuk.com/uk/#work" },
+        { "@type": "ListItem", "position": 2, "name": "Роботи", "item": "https://romangalaniuk.com/uk/work/" },
         { "@type": "ListItem", "position": 3, "name": "${name}", "item": "https://romangalaniuk.com/uk/work/${slug}/" }
       ]
     }`,
-    main: doc(`<a href="/uk/#work">Роботи</a> · ${name}`, h1, body + cta)
+    main: doc(`<a href="/uk/work/">Роботи</a> · ${name}`, h1, body + cta)
   };
 }
 
 const fig = (src, alt, w = 960, h = 600) => `<figure class="figure"><img src="${src}" width="${w}" height="${h}" alt="${alt}"></figure>`;
-const live = (href, label) => `<p class="live-link"><a class="btn btn-ghost" href="${href}">${label}</a></p>`;
+const live = (href, label) => `<p class="live-link"><a class="btn btn-ghost" href="${href}" target="_blank" rel="noopener noreferrer">${label}</a></p>`;
 
 module.exports = [
   work({
