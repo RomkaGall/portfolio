@@ -3,36 +3,62 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Beaconix: магазин Shopify з Figma</title>
-  <meta name="description" content="Зібрав магазин Beaconix з нуля за макетом Figma і додав товари.">
+  <title>Beaconix: Shopify Store Built from Figma</title>
+  <meta name="description" content="I built the Beaconix Shopify store from scratch from a Figma design and added the store’s products. The product page shows Solo, Duo, and Crew packs.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://romangalaniuk.com/uk/work/beaconix/">
-  <link rel="alternate" hreflang="uk" href="https://romangalaniuk.com/uk/work/beaconix/">
   <link rel="alternate" hreflang="en" href="https://romangalaniuk.com/work/beaconix/">
+  <link rel="alternate" hreflang="uk" href="https://romangalaniuk.com/uk/work/beaconix/">
   <link rel="alternate" hreflang="de" href="https://romangalaniuk.com/de/work/beaconix/">
   <link rel="alternate" hreflang="x-default" href="https://romangalaniuk.com/work/beaconix/">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="de_DE">
   <link rel="icon" href="/images/favicon.ico?v=r3" sizes="any">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png?v=r3">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="uk_UA">
-  <meta property="og:locale:alternate" content="en_US">
-  <meta property="og:locale:alternate" content="de_DE">
-  <meta property="og:site_name" content="Роман Галанюк">
-  <meta property="og:title" content="Beaconix: магазин Shopify з Figma">
-  <meta property="og:description" content="Зібрав магазин Beaconix з нуля за макетом Figma і додав товари.">
+  <meta property="og:site_name" content="Roman Galaniuk">
+  <meta property="og:title" content="Beaconix: Shopify Store Built from Figma">
+  <meta property="og:description" content="I built the Beaconix Shopify store from scratch from a Figma design and added the store’s products. The product page shows Solo, Duo, and Crew packs.">
   <meta property="og:url" content="https://romangalaniuk.com/uk/work/beaconix/">
   <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Роман Галанюк, Shopify-розробник">
+  <meta property="og:image:alt" content="Roman Galaniuk, Shopify developer">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Beaconix: магазин Shopify з Figma">
-  <meta name="twitter:description" content="Зібрав магазин Beaconix з нуля за макетом Figma і додав товари.">
+  <meta name="twitter:title" content="Beaconix: Shopify Store Built from Figma">
+  <meta name="twitter:description" content="I built the Beaconix Shopify store from scratch from a Figma design and added the store’s products. The product page shows Solo, Duo, and Crew packs.">
   <meta name="twitter:image" content="https://romangalaniuk.com/images/og.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css?v=site12">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Roman Galaniuk",
+        "item": "https://romangalaniuk.com/uk/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Work",
+        "item": "https://romangalaniuk.com/uk/work/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Beaconix",
+        "item": "https://romangalaniuk.com/uk/work/beaconix/"
+      }
+    ]
+  }
+  </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-R40ZEQTCLN"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -40,71 +66,63 @@
     gtag('js', new Date());
     gtag('config', 'G-R40ZEQTCLN');
   </script>
-  <script type="application/ld+json">
-  {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Роман Галанюк", "item": "https://romangalaniuk.com/uk/" },
-        { "@type": "ListItem", "position": 2, "name": "Роботи", "item": "https://romangalaniuk.com/uk/work/" },
-        { "@type": "ListItem", "position": 3, "name": "Beaconix", "item": "https://romangalaniuk.com/uk/work/beaconix/" }
-      ]
-    }
-  </script>
 </head>
 <body><header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="/uk/">Роман Галанюк</a>
-    <button class="nav-toggle" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
-    <nav class="site-nav" id="site-nav" aria-label="Головне">
+    <a class="brand" href="/uk/">Roman Galaniuk</a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
       <ul>
-        <li><a href="/uk/#services">Послуги</a></li>
-        <li><a href="/uk/work/" aria-current="page">Роботи</a></li>
-        <li><a href="/uk/studios/">Студіям</a></li>
-        <li><a href="/uk/notes/">Нотатки</a></li>
+        <li><a href="/uk/#services">Services</a></li>
+        <li><a href="/uk/work/" aria-current="page">Work</a></li>
+        <li><a href="/uk/studios/">Studios</a></li>
+        <li><a href="/uk/notes/">Notes</a></li>
         <li class="lang-switch"><a href="/work/beaconix/" hreflang="en" lang="en">EN</a><span aria-hidden="true">/</span><a href="/uk/work/beaconix/" hreflang="uk" lang="uk" aria-current="page">UA</a><span aria-hidden="true">/</span><a href="/de/work/beaconix/" hreflang="de" lang="de">DE</a></li>
-        <li><a href="#contact" class="nav-cta">Надіслати магазин</a></li>
+        <li><a href="#contact" class="nav-cta">Send your store URL</a></li>
       </ul>
     </nav>
   </div>
 </header><main class="doc"><div class="wrap">
-  <p class="crumb"><a href="/uk/">Роман Галанюк</a> · <a href="/uk/work/">Роботи</a> · Beaconix</p>
-  <h1>Beaconix: магазин Shopify з нуля за Figma</h1>
+  <p class="crumb"><a href="/uk/">Roman Galaniuk</a> · <a href="/uk/work/">Work</a> · Beaconix</p>
+  <h1>Beaconix: a Shopify store built from a Figma design</h1>
   <div class="prose">
-     <section><h2>Що магазину було потрібно</h2><p>Beaconix потребував новий магазин Shopify з макета Figma і додані товари, щоб вітрину можна було перевірити зі своїм каталогом. Збірка тривала близько трьох тижнів. Цей строк належить цьому проєкту.</p><figure class="figure"><img src="/images/stores/beaconix.webp" width="960" height="600" alt="Вітрина Beaconix на Shopify."></figure></section>
-     <section><h2>Що я зробив</h2><p>Зібрав вітрину з Figma і додав товари. На неопублікованій темі сторінки звіряли з дизайном і відкривали магазин уже з цими товарами.</p></section>
-     <section><h2>Що можна перевірити</h2><p>Відкрийте живу сторінку товару. Дотично: <a class="inline-link" href="/uk/services/figma-to-shopify/">тема з Figma</a>.</p><p class="live-link"><a class="btn btn-ghost" href="https://beaconix.co/" target="_blank" rel="noopener noreferrer">beaconix.co</a></p></section><section class="cta-box" id="contact">
-  <h2>Надішліть посилання на магазин</h2>
-  <p class="offer">Відповім протягом 24 годин: безкоштовний розбір сайту й оцінка.</p>
-  <p class="contact-email">Пошта: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a> · <button class="email-copy" type="button">Скопіювати пошту</button></p>
+     <section><h2>What the store needed</h2><p>Beaconix needed a new Shopify store from a Figma design, with products added so the storefront could be reviewed with its own catalog. The build took about three weeks. That timing belongs to this project.</p><figure class="figure"><img src="/images/stores/beaconix.webp" width="960" height="600" alt="Beaconix Shopify storefront screenshot."></figure></section>
+     <section><h2>What I did</h2><p>I built the storefront from Figma and added the products. The product page is where the shopper chooses a pack and adds the light to the cart.</p></section>
+     <section><h2>Packs on the product page</h2><p>On this product page the product is Beaconix B3 MINI, a festival light. The shopper chooses one of three packs: SOLO: Chain Pack (for your fit), DUO: Chain Pair (most popular), or CREW: 4-Chain Pack (best deal). The page shows the sale price, with a crossed-out price above it. Add to cart sits under the pack choices. Below that are the notes for the 1-year warranty, same-day free shipping, and free and easy 30-day returns.</p><p>The next block on the page is a 700 lumens banner: Save your phone battery. Your phone is your ticket. Save its battery for the closing set.</p><figure class="figure"><img loading="lazy" decoding="async" src="/images/beaconix_1.webp" width="1818" height="989" alt="Beaconix B3 MINI product page with Solo, Duo, and Crew pack choices, the sale price, Add to cart, and the 700 lumens banner."><figcaption>Beaconix B3 MINI product page, with Solo, Duo, and Crew packs.</figcaption></figure></section>
+     <section><h2>Operation modes and Instagram</h2><p>Further down the product page are the packaging photos and an Operation modes block. It shows what the buttons do: switch on, strobe, turbo, extra colors, change mode, Lava Lamp, and switch off. Below that is Instagram @BEACONIX, with 1K followers and a photo grid.</p><figure class="figure"><img loading="lazy" decoding="async" src="/images/beaconix_2.webp" width="1821" height="988" alt="Beaconix product page with the packaging, the Operation modes block, and the Instagram photo grid for @BEACONIX."><figcaption>Operation modes and the Instagram photo grid.</figcaption></figure></section>
+     <section><h2>Reviews from the crew</h2><p>Lower on the product page is Reviews from the crew. The block shows five stars, a short quote, and a row of customer photos. Under the photos is Customer Reviews.</p><figure class="figure"><img loading="lazy" decoding="async" src="/images/beaconix_3.webp" width="1841" height="767" alt="Beaconix product page reviews block with five stars, a customer quote, and a row of photos."><figcaption>Reviews from the crew, with a quote and customer photos.</figcaption></figure></section>
+     <section><h2>What you can check</h2><p>Open the live product page. Related: <a class="inline-link" href="/uk/services/figma-to-shopify/">Figma to Shopify</a>.</p><p class="live-link"><a class="btn btn-ghost" href="https://beaconix.co/products/beaconix-pro" target="_blank" rel="noopener noreferrer">beaconix.co</a></p></section><section class="cta-box" id="contact">
+  <h2>Send your store URL</h2>
+  <p class="offer">I’ll reply within 24 hours with a free site analysis and an estimate.</p>
+  <p class="contact-email">Email: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a> · <button class="email-copy" type="button">Copy email</button></p>
   <form class="contact-form" action="https://formspree.io/f/mdezwnko" method="POST">
     <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <label>Посилання на магазин
+    <label>Store URL
       <input name="store" type="text" inputmode="url" autocomplete="url" required placeholder="https://yourstore.com">
     </label>
-    <label>Ваша пошта
+    <label>Your email
       <input name="email" type="email" autocomplete="email" required placeholder="you@store.com">
     </label>
-    <label>Що треба змінити
-      <textarea name="change" rows="4" required placeholder="Повільні сторінки, бракує функції або треба змінити тему"></textarea>
+    <label>What needs to change
+      <textarea name="change" rows="4" required placeholder="Slow pages, a missing feature, or a theme change"></textarea>
     </label>
-    <button class="btn" type="submit">Надіслати</button>
+    <button class="btn" type="submit">Send</button>
     <p class="form-status" role="status" hidden></p>
   </form>
-</section>
-  </div>
-</div></main>
-<footer class="site-footer">
+</section></div>
+</div></main><footer class="site-footer">
   <div class="wrap footer-inner">
-    <span>Роман Галанюк</span>
-    <span>Shopify-розробник в Україні</span>
-    <a href="/uk/about/">Про мене</a>
-    <a href="/uk/notes/">Нотатки</a>
+    <span>Roman Galaniuk</span>
+    <span>Shopify developer in Ukraine</span>
+    <a href="/uk/about/">About</a>
+    <a href="/uk/notes/">Notes</a>
+    <a href="https://t.me/RomkaGall">Telegram</a>
+    <a href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/">LinkedIn</a>
     <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
-    <button class="email-copy" type="button">Скопіювати пошту</button>
+    <button class="email-copy" type="button">Copy email</button>
   </div>
 </footer>
-<div class="dock"><a class="btn" href="#contact">Надіслати магазин</a></div>
+<div class="dock"><a class="btn" href="#contact">Send your store URL</a></div>
 <script src="/js/site.js?v=site4"></script>
 </body>
 </html>

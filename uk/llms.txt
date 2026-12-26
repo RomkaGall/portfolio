@@ -1,28 +1,30 @@
 # Роман Галанюк
 
-> Роман Галанюк — фриланс Shopify-розробник з України. Збирає теми з Figma, власні конфігуратори товарів і пошук за сумісністю, працює з живими магазинами Shopify. Переносить магазини на Shopify з іншої CMS. WooCommerce — один із прикладів. У вебі з 2018, на Shopify з 2020. 150+ проєктів, разом із дрібними правками. У портфоліо 19 проєктів. Українська, англійська і російська.
+> Роман Галанюк — фриланс Shopify-розробник з України. Він збирає теми з Figma, кастомні конфігуратори товарів і пошук за сумісністю та працює з живими магазинами Shopify. Переносить магазини на Shopify з іншої CMS. WooCommerce — приклад. Веб з 2018, Shopify з 2020. 150+ проєктів, включно з дрібними правками. У портфоліо 19 проєктів. Англійська, українська і російська.
 
 Портфоліо: https://romangalaniuk.com/uk/
 Усі роботи: https://romangalaniuk.com/uk/work/
-English: https://romangalaniuk.com/
-Deutsch: https://romangalaniuk.com/de/
+Українська: https://romangalaniuk.com/uk/
+Німецька: https://romangalaniuk.com/de/
 Про мене: https://romangalaniuk.com/uk/about/
 Пошта: romangalanuk@gmail.com
+LinkedIn: https://www.linkedin.com/in/roman-galaniuk-0bba70113/
+Telegram: https://t.me/RomkaGall
 Відгуки: https://freelancehunt.com/freelancer/RomanGalaniuk.html (5.0 з 30 відгуків)
 
-Надішліть посилання на магазин, пошту і що треба змінити. Протягом 24 годин відповість безкоштовним розбором сайту й оцінкою.
+Надішліть посилання на магазин, свою пошту і що треба змінити. Він відповідає протягом 24 годин безкоштовним розбором сайту й оцінкою.
 
 Студії можуть надіслати посилання на Figma або список задач, якщо магазин ще не в ефірі: https://romangalaniuk.com/uk/studios/
 
 ## Послуги
 
-- [З Figma в Shopify](https://romangalaniuk.com/uk/services/figma-to-shopify/)
-- [Конфігуратор товару](https://romangalaniuk.com/uk/services/shopify-product-configurator/)
+- [Figma на Shopify](https://romangalaniuk.com/uk/services/figma-to-shopify/)
+- [Конфігуратор товарів](https://romangalaniuk.com/uk/services/shopify-product-configurator/)
 - [Пошук за сумісністю](https://romangalaniuk.com/uk/services/shopify-fitment-search/)
-- [Перенесення на Shopify](https://romangalaniuk.com/uk/services/woocommerce-to-shopify/)
+- [Перенесення магазину на Shopify](https://romangalaniuk.com/uk/services/woocommerce-to-shopify/)
 - [Швидкість](https://romangalaniuk.com/uk/services/shopify-speed-optimization/)
 - [Технічне SEO](https://romangalaniuk.com/uk/services/shopify-technical-seo/)
-- [Каталог Shopify з допомогою ШІ](https://romangalaniuk.com/uk/services/shopify-ai-integration/)
+- [Робота з каталогом Shopify за допомогою ШІ](https://romangalaniuk.com/uk/services/shopify-ai-integration/)
 - [Доопрацювання теми Shopify](https://romangalaniuk.com/uk/services/shopify-theme-customization/)
 - [Студіям](https://romangalaniuk.com/uk/studios/)
 
@@ -30,26 +32,26 @@ Deutsch: https://romangalaniuk.com/de/
 
 Повний список: https://romangalaniuk.com/uk/work/
 
-- [Evamats](https://romangalaniuk.com/uk/work/evamats/): своя тема і конфігуратор автокилимків у темі для EVA-килимків у Польщі. Покупець обирає модель авто, тип килимка, колір і окантовку і бачить килимок до кошика.
-- [Carvion Auto](https://romangalaniuk.com/uk/work/carvion-auto/): працює на шести ринках ЄС. Тема з Figma, пошук за моделлю авто і конфігуратор у темі, перевикористаний з Evamats. Один магазин Shopify Markets обслуговує .de, .cz, .it, .es, .fr і .lv.
-- [Vector Ebike](https://romangalaniuk.com/uk/work/vector-ebike/): електромотоцикли, Німеччина, зібрано з нуля. Google Search Console для vectorebike.com, тип пошуку Web. Останні 16 місяців, усі запити, з назвою бренду: 166K кліків, 6,85 млн показів, CTR 2,4%, середня позиція 7,3. Помісячно, листопад 2025 — жовтень 2026: з 50 до 1 050 кліків і з 1 000 до 35 000 показів на місяць. Окремий вигляд за 16 місяців без запиту «Vector»: 69,7 тис. кліків і 3,37 млн показів. Інші брендові запити там ще можуть бути. ШІ підготував чернетки текстів товарів, колекцій і статей; характеристики звіряли з офіційними документами, клієнт перевірив факти до публікації. Магазин також працює англійською, німецькою і ще дев’ятьма європейськими мовами. Окремий звіт Search Console, Performance → Generative AI features, тип пошуку Web (text): 11K кліків, 387K показів, CTR 2,8% на селекторі 16 місяців; графік починається в середині травня 2026. Денні цифри: 26 травня — 28 кліків і 1 023 покази; 13 грудня — 81 клік і 2 348 показів. Ці цифри не додавайте до сум звіту Web.
-- [UDC Parts](https://romangalaniuk.com/uk/work/udc-parts/): з нуля за Figma. Запчастини для саду і малої техніки, пошук за брендом і моделлю деталі. SEO: JSON-LD, редіректи і шаблони метаданих. B2B переїхало із застосунку BSS на Shopify B2B. Лабораторні оцінки PageSpeed Insights для перевіреної сторінки: телефон 40–90, комп’ютер 65–99. Це не польові Core Web Vitals.
-- [Alia Lingerie](https://romangalaniuk.com/uk/work/alia-lingerie/): з WooCommerce на Shopify на безкоштовній темі. Переїхали товари, клієнти й замовлення; конструктор товару зібраний наново в темі.
-- [Clixo](https://romangalaniuk.com/uk/work/clixo/): секції вітрини з Figma у складі команди.
-- [Gloves in a Bottle](https://romangalaniuk.com/uk/work/gloves-in-a-bottle/): редизайн живого магазину з Figma, наявний застосунок підписок лишився.
+- [Evamats](https://romangalaniuk.com/uk/work/evamats/): кастомна тема і конфігуратор автокилимків у темі для EVA-килимків у Польщі. Покупець обирає модель авто, тип килимка, колір і кант і бачить килимок до кошика.
+- [Carvion Auto](https://romangalaniuk.com/uk/work/carvion-auto/): в ефірі на шести ринках ЄС. Тема з Figma, пошук за моделлю авто і конфігуратор у темі, повторно використаний з Evamats. Один магазин Shopify Markets обслуговує .de, .cz, .it, .es, .fr і .lv.
+- [Vector Ebike](https://romangalaniuk.com/uk/work/vector-ebike/): електромотоцикли, Німеччина, зібрано з нуля. Google Search Console для vectorebike.com, тип пошуку Web. Останні 16 місяців, усі запити, включно з назвою бренду: 166K кліків, 6.85M показів, 2.4% CTR, середня позиція 7.3. Щомісяця, лист. 2025–жовт. 2026: з 50 до 1,050 кліків і з 1,000 до 35,000 показів на місяць. Окремий 16-місячний перегляд без запиту “Vector”: 69.7K кліків і 3.37M показів. Інші брендові запити можуть і далі входити. ШІ чернетив тексти товарів, колекцій і статей; характеристики звіряли з офіційними документами, клієнт перевіряв факти до публікації. Магазин також працює англійською, німецькою і ще дев’ятьма європейськими мовами. Окремий звіт Search Console, Performance → Generative AI features, тип пошуку Web (text): 11K кліків, 387K показів, 2.8% CTR на 16-місячному селекторі; графік починається в середині травня 2026. Денні цифри: 26 травня, 28 кліків і 1,023 покази; 13 грудня, 81 клік і 2,348 показів. Не додавайте ці цифри до підсумків пошуку Web.
+- [UDC Parts](https://romangalaniuk.com/uk/work/udc-parts/): зібрано з нуля з Figma. Запчастини для саду і малих двигунів, пошук за брендом і моделлю деталі. SEO включало JSON-LD, редіректи і шаблони метаданих. B2B перейшов із застосунку BSS на Shopify B2B. Лабораторні оцінки PageSpeed Insights для тестованої сторінки: мобільна з 40 до 90, комп’ютер з 65 до 99. Це не польові Core Web Vitals.
+- [Alia Lingerie](https://romangalaniuk.com/uk/work/alia-lingerie/): з WooCommerce на Shopify на безкоштовній темі. Переїхали товари, клієнти і замовлення; кастомізатор товару зібрано наново в темі.
+- [Clixo](https://romangalaniuk.com/uk/work/clixo/): секції вітрини з Figma в команді.
+- [Gloves in a Bottle](https://romangalaniuk.com/uk/work/gloves-in-a-bottle/): редизайн живого магазину з Figma, наявний застосунок підписок збережено.
 - [The Lila Code](https://romangalaniuk.com/uk/work/the-lila-code/): безкоштовна тема, референси клієнта, підписки.
-- [Gala](https://romangalaniuk.com/uk/work/gala/): додано кілька секцій і поправлено наявний кастомний код.
-- [Alaya Swim](https://romangalaniuk.com/uk/work/alaya-swim/): підтримка понад 100 варіантів, потім оновлення під рідні опції Shopify.
-- [JD Greta](https://romangalaniuk.com/uk/work/jd-greta/): з нуля на платній темі. Товари, метаполя і фільтри.
-- [Elena Honch](https://romangalaniuk.com/uk/work/elena-honch/): персоналізація на сторінці товару і допродажі.
-- [Bright&Shiny](https://romangalaniuk.com/uk/work/bright-and-shiny/): конфігуратор через застосунок і друк замовлення для виробництва.
-- [Beaconix](https://romangalaniuk.com/uk/work/beaconix/): з нуля за макетом Figma. Додано товари.
-- [Player mods](https://romangalaniuk.com/uk/work/player-mods/): з нуля за Figma, з кастомізацією на сторінці товару.
-- [SunsetFashionLA](https://romangalaniuk.com/uk/work/sunset-fashion-la/): з нуля на платній темі, багато SEO-правок від SEO-спеціаліста.
+- [Gala](https://romangalaniuk.com/uk/work/gala/): додано кілька секцій і правлено наявний кастомний код.
+- [Alaya Swim](https://romangalaniuk.com/uk/work/alaya-swim/): підтримка понад 100 варіантів, потім оновлення під нативні опції Shopify.
+- [JD Greta](https://romangalaniuk.com/uk/work/jd-greta/): зібрано з нуля на платній темі. Товари, метаполя і фільтри.
+- [Elena Honch](https://romangalaniuk.com/uk/work/elena-honch/): конфігуратор на сторінці товару без застосунку, плюс допродажі зі знижкою $50.
+- [Bright&Shiny](https://romangalaniuk.com/uk/work/bright-and-shiny/): конфігуратор на застосунку і роздруківки замовлень для виробництва.
+- [Beaconix](https://romangalaniuk.com/uk/work/beaconix/): зібрано з нуля за дизайном Figma. Додано товари. Сторінка товару з наборами Solo, Duo і Crew.
+- [Player mods](https://romangalaniuk.com/uk/work/player-mods/): зібрано з нуля за дизайном Figma. Кастомізація iPod на сторінці товару. Додаткові апгрейди додаються як окремі товари.
+- [SunsetFashionLA](https://romangalaniuk.com/uk/work/sunset-fashion-la/): зібрано з нуля на платній темі. Зміст блогу з заголовків h2, Топ записів, оцінки статей і окрема сторінка автора.
 
 ## Рання верстка вітрин
 
-Ці три проєкти зібрані не на Shopify.
+Ці три проєкти не зібрані на Shopify.
 
 - [BCAA](https://romangalaniuk.com/uk/work/bcaa/): верстка вітрини з Figma. Один із перших великих самостійних проєктів.
 - [Tvorcha](https://romangalaniuk.com/uk/work/tvorcha/): верстка вітрини з Figma. Один із перших великих самостійних проєктів.
@@ -57,11 +59,11 @@ Deutsch: https://romangalaniuk.com/de/
 
 ## Нотатки
 
-- [Чеклист SEO для сторінки товару в Shopify](https://romangalaniuk.com/uk/notes/shopify-technical-seo/)
+- [Чеклист SEO сторінки товару в Shopify](https://romangalaniuk.com/uk/notes/shopify-technical-seo/)
 - [Що переїжджає з WooCommerce на Shopify](https://romangalaniuk.com/uk/notes/woocommerce-to-shopify/)
 - [Чи потрібен застосунок для конфігуратора товару в Shopify?](https://romangalaniuk.com/uk/notes/shopify-product-configurator-app/)
 - [Shopify B2B чи застосунок BSS: що змінилось на UDC Parts](https://romangalaniuk.com/uk/notes/shopify-b2b-bss/)
 - [Shopify Markets з кількома доменами: Carvion Auto в шести країнах ЄС](https://romangalaniuk.com/uk/notes/shopify-markets-domains/)
 - [Пошук за сумісністю в Shopify: почати з авто чи з деталі](https://romangalaniuk.com/uk/notes/shopify-fitment-search/)
 - [Лабораторні оцінки PageSpeed і Core Web Vitals — різні перевірки](https://romangalaniuk.com/uk/notes/shopify-speed-lab-and-cwv/)
-- [Коли правити живу тему Shopify, а коли збирати її наново](https://romangalaniuk.com/uk/notes/shopify-live-theme-or-rebuild/)
+- [Коли правити живу тему Shopify, а коли зібрати її наново](https://romangalaniuk.com/uk/notes/shopify-live-theme-or-rebuild/)

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Alia Lingerie: WooCommerce zur Shopify-Migration</title>
-  <meta name="description" content="Ich habe die Produkte, Kunden und Bestellungen von Alia Lingerie zu Shopify verschoben und dessen Produktanpassung im Theme neu erstellt.">
+  <title>Alia Lingerie: WooCommerce to Shopify Migration</title>
+  <meta name="description" content="I moved Alia Lingerie to Shopify and rebuilt the product options: a set or part of a set, sizes, made to measure, lingerie personalization, and a size calculator.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://romangalaniuk.com/de/work/alia-lingerie/">
   <link rel="alternate" hreflang="en" href="https://romangalaniuk.com/work/alia-lingerie/">
@@ -18,16 +18,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
   <meta property="og:site_name" content="Roman Galaniuk">
-  <meta property="og:title" content="Alia Lingerie: WooCommerce zur Shopify-Migration">
-  <meta property="og:description" content="Ich habe die Produkte, Kunden und Bestellungen von Alia Lingerie zu Shopify verschoben und dessen Produktanpassung im Theme neu erstellt.">
+  <meta property="og:title" content="Alia Lingerie: WooCommerce to Shopify Migration">
+  <meta property="og:description" content="I moved Alia Lingerie to Shopify and rebuilt the product options: a set or part of a set, sizes, made to measure, lingerie personalization, and a size calculator.">
   <meta property="og:url" content="https://romangalaniuk.com/de/work/alia-lingerie/">
   <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Roman Galaniuk, Shopify-Entwickler">
+  <meta property="og:image:alt" content="Roman Galaniuk, Shopify developer">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Alia Lingerie: WooCommerce zur Shopify-Migration">
-  <meta name="twitter:description" content="Ich habe die Produkte, Kunden und Bestellungen von Alia Lingerie zu Shopify verschoben und dessen Produktanpassung im Theme neu erstellt.">
+  <meta name="twitter:title" content="Alia Lingerie: WooCommerce to Shopify Migration">
+  <meta name="twitter:description" content="I moved Alia Lingerie to Shopify and rebuilt the product options: a set or part of a set, sizes, made to measure, lingerie personalization, and a size calculator.">
   <meta name="twitter:image" content="https://romangalaniuk.com/images/og.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -70,52 +70,54 @@
 <body><header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="/de/">Roman Galaniuk</a>
-    <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
-    <nav class="site-nav" id="site-nav" aria-label="Primär">
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
       <ul>
-        <li><a href="/de/#services">Dienstleistungen</a></li>
-        <li><a href="/de/work/" aria-current="page">Arbeiten</a></li>
+        <li><a href="/de/#services">Services</a></li>
+        <li><a href="/de/work/" aria-current="page">Work</a></li>
         <li><a href="/de/studios/">Studios</a></li>
-        <li><a href="/de/notes/">Notizen</a></li>
+        <li><a href="/de/notes/">Notes</a></li>
         <li class="lang-switch"><a href="/work/alia-lingerie/" hreflang="en" lang="en">EN</a><span aria-hidden="true">/</span><a href="/uk/work/alia-lingerie/" hreflang="uk" lang="uk">UA</a><span aria-hidden="true">/</span><a href="/de/work/alia-lingerie/" hreflang="de" lang="de" aria-current="page">DE</a></li>
-        <li><a href="#contact" class="nav-cta">Senden Sie Ihre Shop-URL</a></li>
+        <li><a href="#contact" class="nav-cta">Send your store URL</a></li>
       </ul>
     </nav>
   </div>
 </header><main class="doc"><div class="wrap">
-  <p class="crumb"><a href="/de/">Roman Galaniuk</a> · <a href="/de/work/">Arbeiten</a> · Alia Lingerie</p>
-  <h1>Alia Lingerie: eine WooCommerce-Migration mit einem neu erstellten Customizer</h1>
+  <p class="crumb"><a href="/de/">Roman Galaniuk</a> · <a href="/de/work/">Work</a> · Alia Lingerie</p>
+  <h1>Alia Lingerie: a WooCommerce migration with a rebuilt customizer</h1>
   <div class="prose">
-     <section><h2>Das Geschäft musste WooCommerce verlassen, ohne den Kaufschritt zu verlieren</h2><p>Alia Lingerie verkauft Dessous in Polen. Ich habe den Shop mit einem kostenlosen Shopify-Theme von WooCommerce zu Shopify verschoben. Die Übertragung umfasste drei Datensätze: Produkte, Kunden und Bestellungen. Diese Aufzeichnungen waren für verschiedene Menschen wichtig. Die Produkte boten den Käufern etwas zum Stöbern und Kaufen. Kunden und Bestellungen stellten den Mitarbeitern die Aufzeichnungen zur Verfügung, die sie benötigten, um zu überprüfen, wer bestellt und was sie gekauft hatten.</p><p>Das Verschieben dieser Aufzeichnungen war ein Teil der Arbeit. Die alte Storefront ermöglichte es den Käufern auch, Produkte zu konfigurieren. Ein erfolgreicher Import würde ihnen nicht sagen, wie das in der neuen Storefront zu tun ist. Das war ein separater Teil des Briefings.</p><figure class="figure"><img src="/images/stores/alia.webp" width="960" height="600" alt="Alia Lingerie Storefront-Homepage auf Shopify."></figure></section><section><h2>Was ich gebaut habe</h2><p>Ich habe Produkte, Kunden und Bestellungen auf ein kostenloses Shopify-Theme verschoben. Der WooCommerce-Produkt-Customizer wurde nicht mit den Datensätzen übertragen, also habe ich ihn im Theme neu erstellt. Eine kleine App aktualisiert die Preise in großen Mengen und ein Telegram-Bot verfolgt neue Bestellungen und Rückrufanfragen.</p></section><section><h2>Ich habe den Kaufschritt im Theme nachgebaut</h2><p>Der Produkt-Customizer WooCommerce hat die Produktdaten nicht übertragen. Ich habe es im Shopify-Theme umgebaut, damit Käufer weiterhin ein Produkt auf der Seite konfigurieren können. Durch einen Produktimport erhält das neue Geschäft den Produktdatensatz. Das alte Seitenverhalten, mit dem ein Käufer eine Auswahl getroffen hat, wird dadurch nicht wiederhergestellt.</p><p>Ich habe das als zwei verschiedene Bewertungen behandelt. Schauen Sie sich für die Aufzeichnungen an, was in Shopify angekommen ist. Öffnen Sie für den Customizer die Produktseite und versuchen Sie, das Produkt zu konfigurieren. Die Mitarbeiterbewertung und die Kundenbewertung stellen unterschiedliche Fragen, obwohl sie mit demselben Produkt beginnen.</p><p>Wählen Sie für einen ähnlichen Schritt eine Musterbestellung aus dem alten Shop und ein Produkt aus, das angepasst werden muss. Dadurch haben Sie einen Datensatz zum Nachschlagen nach dem Import und eine Aktion zum Ausprobieren im neuen Design.</p></section><section><h2>Preise und Bestellungen nach dem Ladenumzug</h2><p>Eine kleine App aktualisiert die Preise in großen Mengen. Das gibt den Mitarbeitern die Möglichkeit, Preisänderungen als Gruppe vorzunehmen, anstatt Produkte einzeln zu öffnen. Ein Telegram-Bot verfolgt neue Bestellungen und Rückrufanfragen und ändert den internen Bestellstatus. Das sind Stabsaufgaben. Sie sind vom Customizer, den ein Käufer verwendet, und vom Verschieben der alten Bestelldatensätze getrennt.</p><p>Für eine Migrationsaufgabe möchte ich wissen, was die Mitarbeiter tun, nachdem jemand eine Bestellung aufgegeben hat, und was der Kunde davor tut. Ein Theme kann von der Storefront aus fertig aussehen und dennoch einen Mitarbeiter-Workflow unberücksichtigt lassen.</p></section><section><h2>Was Sie überprüfen können</h2><p>Suchen Sie nach einer Beispielbestellung für die übertragenen Datensätze und öffnen Sie eine Produktseite, um den Customizer auszuprobieren. Das sind verschiedene Schecks. Der bestehender Store ist <a class="inline-link" href="https://alialingerie.pl/" target="_blank" rel="noopener noreferrer">alialingerie.pl</a>.</p></section><section><h2>Überprüfung des neuen Stores vor dem Wechsel</h2><p>Ich habe die Shopify-Theme-Vorschau für die neu erstellte Storefront verwendet und vor der Genehmigung das QA-Feedback durchgearbeitet. Wenn Sie die Datenübermittlung und die Überprüfung der Produktseite getrennt halten, können Sie die Ursache eines Problems leichter finden. Ein fehlender Datensatz gehört in die Importliste. Ein Kaufschritt, der nicht mehr funktioniert, gehört auf die Themenliste.</p><p>Wenn Sie einen Umzug planen, <a class="inline-link" href="#contact">Senden Sie Ihre Shop-URL</a> Mit den Unterlagen, die Sie nicht verlieren können, und einem Einkaufsschritt oder einer Personalaufgabe, die den Wechsel überstehen muss.</p><p>Verwandt: <a class="inline-link" href="/de/services/woocommerce-to-shopify/">Umzug eines Shops zu Shopify</a>, <a class="inline-link" href="/de/notes/woocommerce-to-shopify/">welche Übertragungen und was zu testen ist</a>, und <a class="inline-link" href="/de/services/shopify-product-configurator/">Shopify-Produktkonfiguratoren</a>.</p><p class="live-link"><a class="btn btn-ghost" href="https://alialingerie.pl/" target="_blank" rel="noopener noreferrer">alialingerie.pl</a></p></section><section class="cta-box" id="contact">
-  <h2>Senden Sie Ihre Shop-URL</h2>
-  <p class="offer">Ich werde innerhalb von 24 Stunden mit einer kostenlosen Standortanalyse und einer Einschätzung antworten.</p>
-  <p class="contact-email">E-Mail: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a> · <button class="email-copy" type="button">E-Mail kopieren</button></p>
+     <section><h2>The store needed to leave WooCommerce without losing the buying step</h2><p>Alia Lingerie sells lingerie in Poland. The store had to move from WooCommerce to Shopify. Products, customers, and orders had to come across. Shoppers also configured products on the old storefront, and that buying step would not arrive with the import.</p><figure class="figure"><img src="/images/stores/alia.webp" width="960" height="600" alt="Alia Lingerie storefront homepage on Shopify."></figure></section><section><h2>Custom options on the product page</h2><p>On a lingerie product page the shopper chooses what to order: the set, the bra and panties, the bra, the panties, the belt, or extras for the legs. The shopper can buy the set, or a part of the set.</p><p>The size fields follow that choice. For the full set the shopper chooses the bra size, the belt size, and the panty size. If the shopper chooses only the panties, the page asks for the panty size.</p><figure class="figure"><img loading="lazy" decoding="async" src="/images/alia_1.webp" width="1444" height="878" alt="Alia Lingerie product page with the full set selected, and size choices for the bra, belt, and panties."><figcaption>Full set selected. The shopper chooses sizes for each piece.</figcaption></figure><figure class="figure"><img loading="lazy" decoding="async" src="/images/alia_2.webp" width="1266" height="632" alt="Alia Lingerie product page with only panties selected and a panty size choice."><figcaption>Only panties selected. The page asks for the panty size.</figcaption></figure></section><section><h2>Made to measure</h2><p>The shopper can also switch to made to measure and enter measurements in centimetres. For the set those measurements cover the bra, the belt, and the panties.</p><figure class="figure"><img loading="lazy" decoding="async" src="/images/alia_3.webp" width="1441" height="874" alt="Alia Lingerie product page with made to measure selected and measurement fields for the bra, belt, and panties."><figcaption>Made to measure. The shopper enters measurements for the set.</figcaption></figure></section><section><h2>Personalization on lingerie</h2><p>On the lingerie product page the shopper can open personalization and change the lace, the elastic, or other details. I built this personalization for lingerie.</p><figure class="figure"><img loading="lazy" decoding="async" src="/images/alia_4.webp" width="1313" height="909" alt="Alia Lingerie personalization panel with lace patterns and elastic colors."><figcaption>Personalization: lace and elastic.</figcaption></figure></section><section><h2>Size calculator</h2><p>I also built a bra size calculator. The shopper enters the underbust and bust measurements in centimetres, says how the measurement was taken, and finds a size.</p><figure class="figure"><img loading="lazy" decoding="async" src="/images/alia_5.webp" width="1367" height="655" alt="Alia Lingerie bra size calculator with underbust and bust fields, measurement method choices, and a Find your size button."><figcaption>Bra size calculator on the product page.</figcaption></figure></section><section><h2>What I built</h2><p>I moved products, customers, and orders onto a free Shopify theme. The WooCommerce product customizer did not transfer with the records, so I rebuilt the product options in the theme. The shopper can buy the set or a part of it, choose sizes for the selected pieces, enter made-to-measure sizes, personalize lingerie, and use the size calculator. A small app updates prices in bulk, and a Telegram bot tracks new orders and callback requests and changes internal order statuses.</p></section><section><h2>What you can check</h2><p>Look up a sample order for the transferred records. Then open a lingerie set on the live store, choose the set, and look at the sizes for each piece. Choose only the panties and check that the page asks for the panty size. You can also switch to made to measure, open the size calculator, and open personalization. Those are different checks. The live store is <a class="inline-link" href="https://alialingerie.pl/" target="_blank" rel="noopener noreferrer">alialingerie.pl</a>.</p><p>If you are planning a move, <a class="inline-link" href="#contact">send your store URL</a> with the records you cannot lose and one buying step or staff task that has to survive the switch.</p><p>Related: <a class="inline-link" href="/de/services/woocommerce-to-shopify/">Moving a store to Shopify</a>, <a class="inline-link" href="/de/notes/woocommerce-to-shopify/">what transfers and what to test</a>, and <a class="inline-link" href="/de/services/shopify-product-configurator/">Shopify product configurators</a>.</p><p class="live-link"><a class="btn btn-ghost" href="https://alialingerie.pl/" target="_blank" rel="noopener noreferrer">alialingerie.pl</a></p></section><section class="cta-box" id="contact">
+  <h2>Send your store URL</h2>
+  <p class="offer">I’ll reply within 24 hours with a free site analysis and an estimate.</p>
+  <p class="contact-email">Email: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a> · <button class="email-copy" type="button">Copy email</button></p>
   <form class="contact-form" action="https://formspree.io/f/mdezwnko" method="POST">
     <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <label>Shop-URL
+    <label>Store URL
       <input name="store" type="text" inputmode="url" autocomplete="url" required placeholder="https://yourstore.com">
     </label>
-    <label>Ihre E-Mail
+    <label>Your email
       <input name="email" type="email" autocomplete="email" required placeholder="you@store.com">
     </label>
-    <label>Was sich ändern muss
-      <textarea name="change" rows="4" required placeholder="Langsame Seiten, eine fehlende Funktion oder eine Themesänderung"></textarea>
+    <label>What needs to change
+      <textarea name="change" rows="4" required placeholder="Slow pages, a missing feature, or a theme change"></textarea>
     </label>
-    <button class="btn" type="submit">Schicken</button>
+    <button class="btn" type="submit">Send</button>
     <p class="form-status" role="status" hidden></p>
   </form>
 </section></div>
 </div></main><footer class="site-footer">
   <div class="wrap footer-inner">
     <span>Roman Galaniuk</span>
-    <span>Shopify-Entwickler in der Ukraine</span>
-    <a href="/de/about/">Über mich</a>
-    <a href="/de/notes/">Notizen</a>
+    <span>Shopify developer in Ukraine</span>
+    <a href="/de/about/">About</a>
+    <a href="/de/notes/">Notes</a>
+    <a href="https://t.me/RomkaGall">Telegram</a>
+    <a href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/">LinkedIn</a>
     <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
-    <button class="email-copy" type="button">E-Mail kopieren</button>
+    <button class="email-copy" type="button">Copy email</button>
   </div>
 </footer>
-<div class="dock"><a class="btn" href="#contact">Senden Sie Ihre Shop-URL</a></div>
+<div class="dock"><a class="btn" href="#contact">Send your store URL</a></div>
 <script src="/js/site.js?v=site4"></script>
 </body>
 </html>

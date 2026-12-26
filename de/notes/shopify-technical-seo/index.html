@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SEO-Checkliste für Shopify-Produktseiten | Roman Galaniuk</title>
-  <meta name="description" content="Überprüfen Sie eine Shopify-Produktseite auf doppelte Sammlungs-URLs, kanonische Tags für Filter und Varianten, Produkt und Angebot JSON-LD, hreflang, Alternativtext und 404-Fehler.">
+  <title>Shopify Product Page SEO Checklist | Roman Galaniuk</title>
+  <meta name="description" content="Check a Shopify product page for duplicate collection URLs, canonical tags on filters and variants, Product and Offer JSON-LD, hreflang, alt text, and 404s.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://romangalaniuk.com/de/notes/shopify-technical-seo/">
   <link rel="alternate" hreflang="en" href="https://romangalaniuk.com/notes/shopify-technical-seo/">
@@ -18,19 +18,19 @@
   <meta property="og:type" content="article">
   <meta property="og:locale" content="de_DE">
   <meta property="og:site_name" content="Roman Galaniuk">
-  <meta property="og:title" content="SEO-Checkliste für Shopify-Produktseiten | Roman Galaniuk">
-  <meta property="og:description" content="Überprüfen Sie eine Shopify-Produktseite auf doppelte Sammlungs-URLs, kanonische Tags für Filter und Varianten, Produkt und Angebot JSON-LD, hreflang, Alternativtext und 404-Fehler.">
+  <meta property="og:title" content="Shopify Product Page SEO Checklist | Roman Galaniuk">
+  <meta property="og:description" content="Check a Shopify product page for duplicate collection URLs, canonical tags on filters and variants, Product and Offer JSON-LD, hreflang, alt text, and 404s.">
   <meta property="og:url" content="https://romangalaniuk.com/de/notes/shopify-technical-seo/">
   <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Roman Galaniuk, Shopify-Entwickler">
+  <meta property="og:image:alt" content="Roman Galaniuk, Shopify developer">
   <meta property="article:published_time" content="2026-12-19">
   <meta property="article:modified_time" content="2026-12-21">
   <meta property="article:author" content="Roman Galaniuk">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="SEO-Checkliste für Shopify-Produktseiten | Roman Galaniuk">
-  <meta name="twitter:description" content="Überprüfen Sie eine Shopify-Produktseite auf doppelte Sammlungs-URLs, kanonische Tags für Filter und Varianten, Produkt und Angebot JSON-LD, hreflang, Alternativtext und 404-Fehler.">
+  <meta name="twitter:title" content="Shopify Product Page SEO Checklist | Roman Galaniuk">
+  <meta name="twitter:description" content="Check a Shopify product page for duplicate collection URLs, canonical tags on filters and variants, Product and Offer JSON-LD, hreflang, alt text, and 404s.">
   <meta name="twitter:image" content="https://romangalaniuk.com/images/og.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,13 +46,11 @@
     "dateModified": "2026-12-21",
     "author": {
       "@type": "Person",
-      "@id": "https://romangalaniuk.com/de/#roman",
+      "@id": "https://romangalaniuk.com/#roman",
       "name": "Roman Galaniuk",
       "url": "https://romangalaniuk.com/de/about/"
     },
-    "publisher": {
-      "@id": "https://romangalaniuk.com/de/#roman"
-    },
+    "publisher": { "@id": "https://romangalaniuk.com/#roman" },
     "mainEntityOfPage": "https://romangalaniuk.com/de/notes/shopify-technical-seo/",
     "image": "https://romangalaniuk.com/images/og.jpg",
     "inLanguage": "de"
@@ -95,97 +93,99 @@
 <body><header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="/de/">Roman Galaniuk</a>
-    <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
-    <nav class="site-nav" id="site-nav" aria-label="Primär">
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
       <ul>
-        <li><a href="/de/#services">Dienstleistungen</a></li>
-        <li><a href="/de/work/">Arbeiten</a></li>
+        <li><a href="/de/#services">Services</a></li>
+        <li><a href="/de/work/">Work</a></li>
         <li><a href="/de/studios/">Studios</a></li>
-        <li><a href="/de/notes/" aria-current="page">Notizen</a></li>
+        <li><a href="/de/notes/" aria-current="page">Notes</a></li>
         <li class="lang-switch"><a href="/notes/shopify-technical-seo/" hreflang="en" lang="en">EN</a><span aria-hidden="true">/</span><a href="/uk/notes/shopify-technical-seo/" hreflang="uk" lang="uk">UA</a><span aria-hidden="true">/</span><a href="/de/notes/shopify-technical-seo/" hreflang="de" lang="de" aria-current="page">DE</a></li>
-        <li><a href="#contact" class="nav-cta">Senden Sie Ihre Shop-URL</a></li>
+        <li><a href="#contact" class="nav-cta">Send your store URL</a></li>
       </ul>
     </nav>
   </div>
 </header><main class="doc"><div class="wrap">
-  <p class="crumb"><a href="/de/">Roman Galaniuk</a> · <a href="/de/notes/">Notizen</a> · Technisches SEO</p>
-  <h1>SEO-Checkliste für Shopify-Produktseiten</h1>
-  <p class="article-meta">Von <a href="/de/about/">Roman Galaniuk</a> · Veröffentlicht <time datetime="2026-12-19">19. Dezember 2026</time> · Aktualisiert <time datetime="2026-12-21">21. Dezember 2026</time></p>
+  <p class="crumb"><a href="/de/">Roman Galaniuk</a> · <a href="/de/notes/">Notes</a> · Technical SEO</p>
+  <h1>Shopify product page SEO checklist</h1>
+  <p class="article-meta">By <a href="/de/about/">Roman Galaniuk</a> · Published <time datetime="2026-12-19">19 December 2026</time> · Updated <time datetime="2026-12-21">21 December 2026</time></p>
   <div class="prose">
      <section>
-       <p>Öffnen Sie eine Produkt-URL und überprüfen Sie die folgenden Elemente, bevor Sie Titel im gesamten Katalog neu schreiben. Die veröffentlichten Beispiele sind <a class="inline-link" href="/de/work/vector-ebike/">Vector Ebike</a> Und <a class="inline-link" href="/de/work/udc-parts/">UDC Parts</a>. Auf Vector Ebike habe ich die Katalogstruktur festgelegt, JSON-LD hinzugefügt und für jedes Produkt einen Metatitel und eine Beschreibung geschrieben. Auf UDC Parts umfasste die SEO-Arbeit JSON-LD, Weiterleitungen und Meta-Vorlagen.</p>
-       <p>Bei dieser Checkliste handelt es sich um eine Überprüfung auf Seitenebene. Es ersetzt keinen Search Console-Bericht und eine Änderung der Klicks zeigt nicht, welches Element in dieser Liste den Unterschied gemacht hat.</p>
+       <p>Open one product URL and check the items below before rewriting titles across the catalog. The published examples are <a class="inline-link" href="/de/work/vector-ebike/">Vector Ebike</a> and <a class="inline-link" href="/de/work/udc-parts/">UDC Parts</a>. On Vector Ebike I set the catalog structure, added JSON-LD, and wrote a meta title and description for every product. On UDC Parts the SEO work included JSON-LD, redirects, and meta templates.</p>
+       <p>This checklist is the page-level check. It does not replace a Search Console report, and a change in clicks does not show which item on this list made the difference.</p>
      </section>
      <section>
-       <h2>Beginnen Sie mit dem Katalog und dann mit der Produkt-URL</h2>
-       <p>Sehen Sie sich an, wie Produkte gruppiert sind und wo ihre Seiten im Geschäft platziert sind. Öffnen Sie dann eine Produktseite. Überprüfen Sie die sichtbaren Produktfakten, den Meta-Titel, die Meta-Beschreibung und die strukturierten Daten separat. Ein eindeutiger Produkttitel auf der Seite beweist nicht, dass der Suchtitel, die kanonische URL oder das JSON-LD damit übereinstimmen.</p>
-       <p>Am Vector Ebike wurden Produkt-, Kollektions- und Artikeltexte mit KI entworfen. Die Spezifikationen wurden anhand offizieller Dokumente überprüft und der Kunde überprüfte die Fakten vor der Veröffentlichung. Metadaten ersetzen diese Produktinformationen nicht.</p>
+       <h2>Start with the catalog, then the product URL</h2>
+       <p>Look at how products are grouped and where their pages sit in the store. Then open one product page. Check the visible product facts, the meta title, the meta description, and the structured data separately. A clear product title on the page does not prove that the search title, the canonical URL, or the JSON-LD match it.</p>
+       <p>On Vector Ebike, product, collection, and article texts were drafted with AI. Specs were checked against official documents, and the client checked the facts before publication. Metadata does not replace that product information.</p>
      </section>
      <section>
-       <h2>Doppelte URLs: /collections/x/products/y</h2>
-       <p>Shopify kann das gleiche Produkt unter anbieten <code>/products/product-name</code> und bei <code>/collections/collection-name/products/product-name</code>. Öffnen Sie beide Pfade für dasselbe Produkt. Wenn das sauber ist <code>/products/</code> Wenn die Adresse die Version ist, die Sie indizieren möchten, überprüfen Sie, ob der Sammlungspfad mit einem kanonischen Tag darauf verweist. Überprüfen Sie auf der sauberen Produkt-URL, ob der Canonical auf sich selbst verweist.</p>
-       <p>Beginnen Sie mit einem Produkt, das zu mehr als einer Kollektion gehört. Wenn sich zwei Pfade jeweils als kanonisch bezeichnen, überprüfen Sie das Theme und überprüfen Sie die URLs in Google Search Console. Ein Canonical teilt Google mit, welche URL Sie bevorzugen; Es ist kein Beweis dafür, welches Google ausgewählt hat.</p>
+       <h2>Duplicate URLs: /collections/x/products/y</h2>
+       <p>Shopify can serve the same product at <code>/products/product-name</code> and at <code>/collections/collection-name/products/product-name</code>. Open both paths for the same product. If the clean <code>/products/</code> address is the version you want indexed, check that the collection path points to it with a canonical tag. On the clean product URL, check that the canonical points back to itself.</p>
+       <p>Start with a product that belongs to more than one collection. If two paths each name themselves as canonical, check the theme and inspect the URLs in Google Search Console. A canonical tells Google which URL you prefer; it is not proof of which one Google selected.</p>
      </section>
      <section>
-       <h2>Kanonische Tags für Filter und Varianten</h2>
-       <p>Öffnen Sie beispielsweise eine gefilterte Sammlung <code>?filter.v.option.color=Schwarz</code>und eine Produktvarianten-URL mit <code>?variant=</code> gefolgt von seiner ID. Diese Parameter halten die Auswahl eines Käufers in der URL fest. Wenn Sie nicht beabsichtigen, die Auswahl separat zu indizieren, überprüfen Sie, ob die gefilterte Sammlung auf die Hauptkollektion und die Variante auf die Hauptproduktseite verweist.</p>
-       <p>Verwenden Sie den Seitentitel und die Beschreibung, um URLs zu erkennen, die möglicherweise denselben Inhalt bereitstellen. Übereinstimmende Titel allein beweisen nicht, dass beide URLs indexiert sind. Wenn Sie absichtlich möchten, dass eine bestimmte Seite einzeln indiziert wird, überprüfen Sie deren Kanonizität und überprüfen Sie die URL in Search Console, anstatt davon auszugehen, dass ein Abfrageparameter sie indexierbar macht oder nicht.</p>
+       <h2>Canonical tags on filters and variants</h2>
+       <p>Open a filtered collection, for example <code>?filter.v.option.color=Black</code>, and a product variant URL with <code>?variant=</code> followed by its ID. These parameters keep a shopper’s selection in the URL. If you don’t intend to index the selection separately, check that the filtered collection points to the main collection and the variant points to the main product page.</p>
+       <p>Use the page title and description to spot URLs that may be serving the same content. Matching titles alone do not prove that both URLs are indexed. If you intentionally want a particular page indexed on its own, check its canonical and inspect the URL in Search Console rather than assuming a query parameter does or doesn’t make it indexable.</p>
      </section>
      <section>
-       <h2>JSON-LD für Produkt und Angebot</h2>
-       <p>Strukturierte Daten auf einer Produktseite sollten das Produkt beschreiben, das ein Käufer sehen kann. Überprüfen Sie, ob JSON-LD Folgendes enthält: <code>Product</code> und ein <code>Offer</code>und dass Name, Bild, Preis, Währung und Verfügbarkeit mit der Seite übereinstimmen.</p>
-       <p>Bei einer Nichtübereinstimmung handelt es sich um ein Seitenproblem, nicht um eine Ranking-Theorie. Wenn der sichtbare Preis einem Betrag und der Angebotspreis einem anderen entspricht, korrigieren Sie die Quelle dieser Daten, bevor Sie weiteren Aufschlag hinzufügen. Bei Vector Ebike und UDC Parts war JSON-LD Teil der SEO-Arbeit. Der nützliche Check ist immer noch derselbe: Vergleichen Sie das Markup mit der Produktseite vor Ihnen.</p>
+       <h2>JSON-LD for Product and Offer</h2>
+       <p>Structured data on a product page should describe the product a shopper can see. Check that the JSON-LD includes a <code>Product</code> and an <code>Offer</code>, and that the name, image, price, currency, and availability match the page.</p>
+       <p>A mismatch is a page problem, not a ranking theory. If the visible price is one amount and the Offer price is another, fix the source of that data before adding more markup. On Vector Ebike and UDC Parts, JSON-LD was part of the SEO work. The useful check is still the same: compare the markup with the product page in front of you.</p>
      </section>
      <section>
-       <h2>Hreflang, wenn der Shop Märkte oder mehr als eine Sprache verwendet</h2>
-       <p>Wenn der Shop mehr als eine Sprache oder ein Land bedient, aktivieren Sie hreflang auf der Produktseite. Jede Sprach- oder Markt-URL sollte die anderen Versionen auflisten, und diese anderen Versionen sollten darauf verweisen.</p>
-       <p><a class="inline-link" href="/de/work/carvion-auto/">Carvion Auto</a> verwendet einen Shopify Markets-Shop mit einer Domain für jedes Land: .de, .cz, .it, .es, .fr und .lv. Vector Ebike läuft auf Englisch, Deutsch und neun weiteren europäischen Sprachen. Diese Setups erstellen mehr als eine Produkt-URL. Anhand von Hreflang kann eine Suchmaschine erkennen, dass es sich bei den Seiten um Versionen desselben Produkts und nicht um unabhängige Duplikate handelt. Bestätigen Sie die Tags auf einer Live-Produkt-URL. Eine Markets-Domain oder eine übersetzte Seite beweist nicht, dass die Tags vorhanden sind.</p>
+       <h2>Hreflang when the store uses Markets or more than one language</h2>
+       <p>If the store serves more than one language or country, check hreflang on the product page. Each language or market URL should list the other versions, and those other versions should point back.</p>
+       <p><a class="inline-link" href="/de/work/carvion-auto/">Carvion Auto</a> uses one Shopify Markets store with a domain for each country: .de, .cz, .it, .es, .fr, and .lv. Vector Ebike runs in English, German, and nine more European languages. Those setups create more than one product URL. Hreflang is how a search engine can tell that the pages are versions of the same product, not unrelated duplicates. Confirm the tags on a live product URL. A Markets domain or a translated page does not prove the tags are present.</p>
      </section>
      <section>
-       <h2>Alt-Text auf Produktbildern</h2>
-       <p>Öffnen Sie die Produktbilder und lesen Sie den Alternativtext. Es sollte das Produkt oder die Ansicht im Bild beschreiben, z. B. den Produktnamen und die Farbe, kein Dateiname und keine wiederholte Schlüsselwortliste.</p>
-       <p>Überprüfen Sie das erste Bild und mindestens ein Variantenbild. Ein abweichendes Foto mit leerem oder kopiertem Alternativtext ist leicht zu übersehen, wenn in der Rezension nur der Produkttitel betrachtet wird.</p>
+       <h2>Alt text on product images</h2>
+       <p>Open the product images and read the alt text. It should describe the product or the view in the image, such as the product name and the color, not a file name and not a repeated keyword list.</p>
+       <p>Check the first image and at least one variant image. A variant photo with empty or copied alt text is easy to miss if the review only looks at the product title.</p>
      </section>
      <section>
-       <h2>404s und alte Produkt-URLs</h2>
-       <p>Überprüfen Sie alte URLs, die in Search Console als nicht gefunden gemeldet wurden, und beginnen Sie mit Adressen, auf die Kunden oder andere Websites noch verlinken. Öffnen Sie ein Beispiel. Wenn ein Produkt umgezogen ist oder einen direkten Ersatz hat, verwenden Sie eine 301-Weiterleitung zur entsprechenden Seite. Wenn es keinen relevanten Ersatz gibt und das Produkt endgültig verschwunden ist, geben Sie eine echte 404 zurück. Leiten Sie nicht verwandte Produkte nicht auf die Startseite weiter und stellen Sie keine Seite mit der Meldung "Nicht gefunden" und einem Erfolgsstatus bereit.</p>
-       <p>Bei UDC Parts waren Weiterleitungen Teil der SEO-Arbeit. Öffnen Sie nach einer Produkt-URL-Änderung mehrere alte Adressen und bestätigen Sie sowohl die Weiterleitung als auch das Ziel, anstatt davon auszugehen, dass die vorherige Zuordnung noch passt.</p>
+       <h2>404s and old product URLs</h2>
+       <p>Check old URLs reported as not found in Search Console, and start with addresses that customers or other sites still link to. Open a sample. If a product moved or has a direct replacement, use a 301 redirect to the relevant page. If there is no relevant replacement and the product is gone for good, return a real 404. Don’t redirect unrelated products to the homepage or serve a page that says “not found” with a success status.</p>
+       <p>On UDC Parts, redirects were part of the SEO work. After a product URL change, open several old addresses and confirm both the redirect and the destination instead of assuming the previous mapping still fits.</p>
      </section>
      <section>
-       <h2>Halten Sie die Arbeit und die Messung getrennt</h2>
-       <p>Notieren Sie, was Sie auf der Produktseite geändert haben: die URL, das Canonical-Tag, das JSON-LD-Feld, den Alt-Text oder die Weiterleitung. Behalten Sie das Berichtsfenster bei den Search Console-Nummern bei.</p>
-       <p>Der <a class="inline-link" href="/de/work/vector-ebike/">Vector Ebike Fall</a> erfasst die Arbeiten und die datierten Monatszahlen. Diese Figuren gehören zu diesem Geschäft und diesen Daten. Sie sind kein Versprechen, dass sich ein anderer Katalog um den gleichen Betrag verschieben wird. Wenn Sie Hilfe bei der Umsetzung von Änderungen benötigen, lesen Sie <a class="inline-link" href="/de/services/shopify-technical-seo/">Technische SEO-Dienste von Shopify</a>.</p>
+       <h2>Keep the work and the measurement separate</h2>
+       <p>Record what you changed on the product page: the URL, the canonical tag, the JSON-LD field, the alt text, or the redirect. Keep the reporting window attached to the Search Console numbers.</p>
+       <p>The <a class="inline-link" href="/de/work/vector-ebike/">Vector Ebike case</a> records the work and the dated monthly figures. Those figures belong to that store and those dates. They are not a promise that another catalog will move by the same amount. If you need help implementing changes, see <a class="inline-link" href="/de/services/shopify-technical-seo/">Shopify technical SEO services</a>.</p>
      </section>
      <section class="cta-box" id="contact">
-  <h2>Senden Sie Ihre Shop-URL</h2>
-  <p class="offer">Ich werde innerhalb von 24 Stunden mit einer kostenlosen Standortanalyse und einer Einschätzung antworten.</p>
-  <p class="contact-email">E-Mail: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a> · <button class="email-copy" type="button">E-Mail kopieren</button></p>
+  <h2>Send your store URL</h2>
+  <p class="offer">I’ll reply within 24 hours with a free site analysis and an estimate.</p>
+  <p class="contact-email">Email: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a> · <button class="email-copy" type="button">Copy email</button></p>
   <form class="contact-form" action="https://formspree.io/f/mdezwnko" method="POST">
     <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <label>Shop-URL
+    <label>Store URL
       <input name="store" type="text" inputmode="url" autocomplete="url" required placeholder="https://yourstore.com">
     </label>
-    <label>Ihre E-Mail
+    <label>Your email
       <input name="email" type="email" autocomplete="email" required placeholder="you@store.com">
     </label>
-    <label>Was sich ändern muss
-      <textarea name="change" rows="4" required placeholder="Langsame Seiten, eine fehlende Funktion oder eine Themesänderung"></textarea>
+    <label>What needs to change
+      <textarea name="change" rows="4" required placeholder="Slow pages, a missing feature, or a theme change"></textarea>
     </label>
-    <button class="btn" type="submit">Schicken</button>
+    <button class="btn" type="submit">Send</button>
     <p class="form-status" role="status" hidden></p>
   </form>
 </section></div>
 </div></main><footer class="site-footer">
   <div class="wrap footer-inner">
     <span>Roman Galaniuk</span>
-    <span>Shopify-Entwickler in der Ukraine</span>
-    <a href="/de/about/">Über mich</a>
-    <a href="/de/notes/">Notizen</a>
+    <span>Shopify developer in Ukraine</span>
+    <a href="/de/about/">About</a>
+    <a href="/de/notes/">Notes</a>
+    <a href="https://t.me/RomkaGall">Telegram</a>
+    <a href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/">LinkedIn</a>
     <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
-    <button class="email-copy" type="button">E-Mail kopieren</button>
+    <button class="email-copy" type="button">Copy email</button>
   </div>
 </footer>
-<div class="dock"><a class="btn" href="#contact">Senden Sie Ihre Shop-URL</a></div>
+<div class="dock"><a class="btn" href="#contact">Send your store URL</a></div>
 <script src="/js/site.js?v=site4"></script>
 </body>
 </html>
