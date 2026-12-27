@@ -8,7 +8,7 @@
       "ogImage": "https://romangalaniuk.com/images/og/udc.jpg",
       "ogAlt": "UDC Parts Shopify-Shop",
       "lastmod": "2026-12-24",
-      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Projekte\",\n        \"item\": \"https://romangalaniuk.com/de/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"UDC Parts\",\n        \"item\": \"https://romangalaniuk.com/de/work/udc-parts/\"\n      }\n    ]\n  }"
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Arbeiten\",\n        \"item\": \"https://romangalaniuk.com/de/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"UDC Parts\",\n        \"item\": \"https://romangalaniuk.com/de/work/udc-parts/\"\n      }\n    ]\n  }"
     },
     "uk": {
       "title": "UDC Parts: пошук за сумісністю, швидкість і SEO на Shopify",

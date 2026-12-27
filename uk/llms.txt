@@ -59,7 +59,7 @@ Telegram: https://t.me/RomkaGall
 
 ## Нотатки
 
-- [Чеклист SEO сторінки товару в Shopify](https://romangalaniuk.com/uk/notes/shopify-technical-seo/)
+- [Чекліст SEO сторінки товару в Shopify](https://romangalaniuk.com/uk/notes/shopify-technical-seo/)
 - [Що переїжджає з WooCommerce на Shopify](https://romangalaniuk.com/uk/notes/woocommerce-to-shopify/)
 - [Чи потрібен застосунок для конфігуратора товару в Shopify?](https://romangalaniuk.com/uk/notes/shopify-product-configurator-app/)
 - [Shopify B2B чи застосунок BSS: що змінилось на UDC Parts](https://romangalaniuk.com/uk/notes/shopify-b2b-bss/)
