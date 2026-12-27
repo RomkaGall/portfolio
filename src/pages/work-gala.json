@@ -1,0 +1,39 @@
+{
+  "id": "work-gala",
+  "langs": {
+    "de": {
+      "title": "Gala: Shopify Look-Konfigurator und Theme-Anpassungen",
+      "description": "Ich habe dem Shopify-Shop von Gala einen Look-Konfigurator hinzugefügt. Käufer können mit einem fertigen Look starten und jedes Teil per Klick ändern. Der Konfigurator hat drei Schritte.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Arbeiten\",\n        \"item\": \"https://romangalaniuk.com/de/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Gala\",\n        \"item\": \"https://romangalaniuk.com/de/work/gala/\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "Gala: конфігуратор образу Shopify і правки теми",
+      "description": "Я додав конфігуратор образу в магазин Gala на Shopify. Покупець може почати з готового образу, потім натиснути кожну річ, щоб її змінити. У конфігураторі три кроки.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Роман Галанюк, Shopify-розробник",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Роботи\",\n        \"item\": \"https://romangalaniuk.com/uk/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Gala\",\n        \"item\": \"https://romangalaniuk.com/uk/work/gala/\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "Gala: Shopify Look Configurator and Theme Edits",
+      "description": "I added a look configurator to Gala’s Shopify store. A shopper can start from a ready look, then click each item to change it. The configurator has three steps.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify developer",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Work\",\n        \"item\": \"https://romangalaniuk.com/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Gala\",\n        \"item\": \"https://romangalaniuk.com/work/gala/\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/work/gala/",
+  "nav": "work",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

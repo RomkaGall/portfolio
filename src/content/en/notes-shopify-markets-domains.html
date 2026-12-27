@@ -1,0 +1,36 @@
+<main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/notes/">Notes</a> · Markets</p>
+  <h1>Shopify Markets with several domains: Carvion Auto in six EU countries</h1>
+  <p class="article-meta">By <a href="/about/">Roman Galaniuk</a> · Published <time datetime="2026-12-21">21 December 2026</time> · Updated <time datetime="2026-12-21">21 December 2026</time></p>
+  <div class="prose">
+     <section>
+       <p><a class="inline-link" href="/work/carvion-auto/">Carvion Auto</a> is live in six EU markets. It uses one Shopify Markets store with a domain for each country: .de, .cz, .it, .es, .fr, and .lv. Shoppers still search by car model and configure the mat before the cart.</p>
+     </section>
+     <section>
+       <h2>One store, six country domains</h2>
+       <p>The Evamats client wanted a new Carvion Auto theme from Figma. Shoppers still needed to find mats by car model and configure the mat before adding it to the cart. I built the theme from Figma, added car-model search, and reused the in-theme configurator from <a class="inline-link" href="/work/evamats/">Evamats</a>.</p>
+       <p>The live result is one store and six country domains, not six separate Shopify stores. The domains are .de, .cz, .it, .es, .fr, and .lv. A shopper on one of those domains is still in the same Markets store, with the same buying flow.</p>
+     </section>
+     <section>
+       <h2>What had to stay the same on every domain</h2>
+       <p>The case is specific about the buying flow. Across the country domains, shoppers still:</p>
+       <ul>
+         <li>Search by car model</li>
+         <li>Configure the mat</li>
+         <li>See that configured choice before the cart</li>
+       </ul>
+       <p>Use a sample product link from each of the six domains. On each one, start with the car-model search, choose a mat, and open the preview before adding it to the cart. Write down the domain and the step if something fails. Opening six homepages wouldn’t tell you whether the buying flow works on all six domains.</p>
+     </section>
+     <section>
+       <h2>What to check on a product URL</h2>
+       <p>Several country domains create several product URLs for the same mat. On a live product page, check that each country URL is the page you meant to publish, and that hreflang lists the other country versions. A Markets domain does not prove those tags are present. The <a class="inline-link" href="/notes/shopify-technical-seo/">Shopify product page SEO checklist</a> covers that URL check.</p>
+       <p>Also keep the domains in the brief. “Six EU markets” is not enough for a developer or a search check. The country endings, the shared buying flow, and one sample product URL per domain are the concrete list.</p>
+     </section>
+     <section>
+       <h2>What this rollout is not</h2>
+       <p>Carvion Auto is not a claim that every multi-country store should use a separate domain. It is the published setup for this store. Vector Ebike, for comparison, runs one store in English, German, and nine more European languages. Language coverage and country domains are different decisions.</p>
+       <p>If you want a similar Markets setup, send the store URL, the country domains you need, and the buying steps that must work on every domain.</p>
+       <p><a class="inline-link" href="/work/carvion-auto/">Carvion Auto case</a> · <a class="inline-link" href="/services/figma-to-shopify/">Figma to Shopify theme development</a> · <a class="inline-link" href="/services/shopify-fitment-search/">Shopify fitment search</a></p>
+     </section>
+     {{form}}</div>
+</div></main>

@@ -1,0 +1,66 @@
+{
+  "htmlLang": "uk",
+  "locale": "uk_UA",
+  "hreflang": "uk",
+  "langLabel": "UA",
+  "prefix": "/uk",
+  "name": "Роман Галанюк",
+  "job": "Shopify-розробник в Україні",
+  "ogAlt": "Роман Галанюк, Shopify-розробник",
+  "navAria": "Головне",
+  "openMenu": "Відкрити меню",
+  "closeMenu": "Закрити меню",
+  "nav": {
+    "services": "Послуги",
+    "work": "Роботи",
+    "studios": "Студіям",
+    "notes": "Нотатки"
+  },
+  "cta": "Надішліть посилання на магазин",
+  "ctaStudio": "Надішліть бриф",
+  "footerAbout": "Про мене",
+  "footerNotes": "Нотатки",
+  "form": {
+    "heading": "Надішліть посилання на магазин",
+    "offer": "Відповім протягом 24 годин безкоштовним розбором сайту й оцінкою.",
+    "homeOffer": "Надішліть посилання на магазин, свою пошту і що хочете змінити. Відповім протягом 24 годин безкоштовним розбором сайту й оцінкою.",
+    "emailLabel": "Пошта:",
+    "store": "Посилання на магазин",
+    "email": "Ваша пошта",
+    "change": "Що треба змінити",
+    "changePlaceholder": "Повільні сторінки, бракує функції або треба змінити тему",
+    "submit": "Надіслати",
+    "emailPlaceholder": "you@store.com"
+  },
+  "studioForm": {
+    "heading": "Надішліть бриф",
+    "offer": "Відповім протягом 24 годин безкоштовним розбором брифа й оцінкою.",
+    "store": "Посилання на магазин, якщо він уже в ефірі",
+    "emailPlaceholder": "you@studio.com",
+    "change": "Що зібрати",
+    "changePlaceholder": "Посилання на Figma, секції для збірки або зміни теми"
+  },
+  "js": {
+    "sending": "Надсилаю…",
+    "sent": "Надіслано. Відповім протягом 24 годин.",
+    "failed": "Форма не надіслалась. Напишіть на ",
+    "notLive": "Ще не запущено",
+    "studioSubject": "Бриф від студії",
+    "storeSubject": "Запит на розбір магазину",
+    "subjectTag": " (UK)",
+    "zoomImage": "Збільшити знімок"
+  },
+  "sliderPrev": "Назад",
+  "sliderNext": "Далі",
+  "sliderPrevAria": "Попередній знімок",
+  "sliderNextAria": "Наступний знімок",
+  "redirectTitle": "Перенаправлення до робіт | Роман Галанюк",
+  "redirectText": "Цей кейс прибрано з сайту.",
+  "redirectLink": "Дивитися роботи",
+  "workMenu": [
+    { "slug": "evamats", "name": "Evamats", "text": "Тема і конфігуратор у ній. Покупець обирає авто і бачить килимок до кошика.", "image": "/images/stores/evamats.webp", "alt": "Головна вітрини Evamats на Shopify" },
+    { "slug": "vector-ebike", "name": "Vector Ebike", "text": "Магазин з нуля для німецького продавця електромотоциклів.", "image": "/images/stores/vector.webp", "alt": "Головна вітрини Vector Ebike на Shopify" },
+    { "slug": "udc-parts", "name": "UDC Parts", "text": "Магазин за Figma з пошуком за брендом і моделлю деталі.", "image": "/images/stores/udc.webp", "alt": "Головна вітрини UDC Parts на Shopify" },
+    { "slug": "carvion-auto", "name": "Carvion Auto", "text": "Тема з Figma, конфігуратор і шість доменів країн ЄС.", "image": "/images/stores/carvion.webp", "alt": "Головна вітрини Carvion Auto на Shopify" }
+  ]
+}

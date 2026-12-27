@@ -1,0 +1,24 @@
+---
+description: Edit portfolio sources in src, then rebuild HTML
+alwaysApply: true
+---
+
+# Portfolio SSG
+
+Generated HTML, `sitemap.xml`, `llms.txt`, and the i18n blocks in `js/site.js` are build output. Edit sources, then run `node src/build.js`.
+
+## Where to edit
+
+- Header, footer, forms, layout: `src/templates/`
+- UI strings for all languages: `src/i18n/en.json`, `src/i18n/uk.json`, `src/i18n/de.json`
+- Page text: `src/content/{lang}/{id}.html`
+- Page SEO, JSON-LD, lastmod: `src/pages/{id}.json`
+- Shared URLs and cache versions: `src/site.json`
+- Site JS behavior: `js/site.js` (copy and work-menu text come from i18n on build)
+- Styles: `css/style.css`
+
+## Do not
+
+- Do not search or patch `**/index.html` for header, footer, nav, CTA, or form copy
+- Do not edit generated pages under `/`, `/uk/`, `/de/`
+- After source edits, run `node src/build.js`

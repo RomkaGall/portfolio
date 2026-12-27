@@ -1,0 +1,39 @@
+{
+  "id": "work-udc-parts",
+  "langs": {
+    "de": {
+      "title": "UDC Parts: Shopify-Teilesuche, Speed und SEO",
+      "description": "Aufbau von UDC Parts aus Figma mit Marken- und Modellsuche. Details zu SEO, dem Wechsel von BSS zu Shopify B2B und den PageSpeed-Laborergebnissen.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/udc.jpg",
+      "ogAlt": "UDC Parts Shopify-Shop",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Projekte\",\n        \"item\": \"https://romangalaniuk.com/de/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"UDC Parts\",\n        \"item\": \"https://romangalaniuk.com/de/work/udc-parts/\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "UDC Parts: пошук за сумісністю, швидкість і SEO на Shopify",
+      "description": "Я зібрав UDC Parts з Figma з пошуком за брендом і моделлю. SEO, перехід із BSS на Shopify B2B і лабораторні результати PageSpeed.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/udc.jpg",
+      "ogAlt": "Магазин UDC Parts на Shopify",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Роботи\",\n        \"item\": \"https://romangalaniuk.com/uk/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"UDC Parts\",\n        \"item\": \"https://romangalaniuk.com/uk/work/udc-parts/\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "UDC Parts: Shopify Fitment Search, Speed and SEO",
+      "description": "I built UDC Parts from Figma with brand-and-model search. See the SEO work, BSS-to-Shopify B2B move, and PageSpeed lab results.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/udc.jpg",
+      "ogAlt": "UDC Parts Shopify store",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Work\",\n        \"item\": \"https://romangalaniuk.com/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"UDC Parts\",\n        \"item\": \"https://romangalaniuk.com/work/udc-parts/\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/work/udc-parts/",
+  "nav": "work",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

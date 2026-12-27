@@ -1,0 +1,45 @@
+<main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/de/">Roman Galaniuk</a> · Technisches SEO</p>
+  <h1>Technische SEO-Umsetzung für Shopify-Shops</h1>
+  <div class="prose">
+     <section>
+       <p>Diese Arbeit ist für einen Shopify-Shop, bei dem Katalogstruktur, Canonicals, Produktmetadaten, Product- und Offer-JSON-LD, hreflang oder Weiterleitungen umgesetzt werden müssen. Senden Sie eine SEO-Aufgabenliste oder eine fehlerhafte Produkt-URL. Ich antworte innerhalb von 24 Stunden mit einer Einschätzung. Search Console bleibt eine eigene Prüfung, bei der die Datumsangaben immer neben den Zahlen stehen.</p>
+     </section>
+     <section>
+       <h2>Für wen das ist und was der Shop erhält</h2>
+       <p>Der Shop erhält die vereinbarte Änderung an Seite, Vorlage oder Weiterleitung sowie eine Möglichkeit, diese Änderung zu prüfen. Rankings sind nicht die vereinbarte Leistung. Sehen Sie sich <a class="inline-link" href="/de/work/vector-ebike/">Vector Ebike</a> für Katalogstruktur und Produktmetadaten an und nutzen Sie die <a class="inline-link" href="/de/notes/shopify-technical-seo/">SEO-Checkliste für die Produktseite</a> für die Prüfung URL für URL.</p>
+     </section>
+     <section>
+       <h2>Was ich an einem Shopify-Katalog prüfe</h2>
+       <ul>
+         <li>Doppelte Produkt-URLs. Shopify kann dasselbe Produkt unter <code>/products/product-name</code> und unter <code>/collections/collection-name/products/product-name</code> ausliefern. Wenn die saubere Produkt-URL indexiert werden soll, sollte der Kollektionspfad per Canonical auf sie verweisen, und die saubere URL sollte per Canonical auf sich selbst zeigen.</li>
+         <li>Filter und Varianten. Eine gefilterte Kollektion wie <code>?filter.v.option.color=Black</code> und eine Produkt-URL mit <code>?variant=</code> behalten die Auswahl des Käufers in der Adresse. Wenn diese Auswahl nicht eigenständig indexiert werden soll, sollte die gefilterte Kollektion auf die Hauptkollektion und die Varianten-URL auf die Hauptproduktseite verweisen.</li>
+         <li>Strukturierte Daten. JSON-LD auf einer Produktseite sollte <code>Product</code> und <code>Offer</code> enthalten, und Name, Bild, Preis, Währung sowie Verfügbarkeit sollten zu der Seite passen, die der Käufer sieht.</li>
+         <li>Suchtitel. Eine sichtbare Produktüberschrift, ein Meta-Titel und eine Meta-Beschreibung sind getrennte Felder. Ein großer Katalog kann je nach Briefing eine Meta-Vorlage oder einzeln für jedes Produkt geschriebene Titel und Beschreibungen nutzen.</li>
+         <li>Alte Adressen. Ein verschobenes Produkt erhält eine 301-Weiterleitung auf die passende Seite. Ein Produkt, das dauerhaft ohne Ersatz entfernt wurde, sollte einen echten 404-Status zurückgeben. Ich leite keine unzusammenhängenden alten URLs auf die Startseite weiter.</li>
+         <li>Mehr als eine Sprache oder ein Markt. Jede Sprach- oder Länder-URL sollte die anderen Versionen per hreflang auflisten, und diese Versionen sollten zurückverweisen.</li>
+       </ul>
+       <p>Die URL-für-URL-Version dieser Liste ist die <a class="inline-link" href="/de/notes/shopify-technical-seo/">SEO-Checkliste für die Shopify-Produktseite</a>. Ein Canonical nennt die von Ihnen bevorzugte URL. In Search Console sehen Sie, welche URL Google tatsächlich ausgewählt hat.</p>
+     </section>
+     <section>
+       <h2>Was zum Umfang gehört</h2>
+       <p>Wir legen fest, welche Vorlagen, Produkte oder Weiterleitungen Teil der Aufgabe sind. Wenn ein SEO-Spezialist die Liste bereits erstellt hat, setze ich diese Liste um. Bei <a class="inline-link" href="/de/work/sunset-fashion-la/">SunsetFashionLA</a> verantwortete der Spezialist die SEO-Anforderungen, und ich übernahm den Entwicklerteil: die Seite oder Vorlage, die Änderung und woran die prüfende Person erkennt, dass sie erledigt ist.</p>
+       <p>Die Abnahmeprüfung ist die Änderung selbst. Öffnen Sie die überarbeitete Produktseite, lesen Sie die Metadaten oder das JSON-LD oder folgen Sie der alten URL bis zu ihrem Ziel. Rankings sind nicht die vereinbarte Leistung.</p>
+     </section>
+     <section>
+       <h2>Wo diese Arbeit bereits live ist</h2>
+       <p>Bei <a class="inline-link" href="/de/work/vector-ebike/">Vector Ebike</a> habe ich die Katalogstruktur eingerichtet, JSON-LD ergänzt und für jedes Produkt einen Meta-Titel sowie eine Meta-Beschreibung verfasst. Der Shop läuft auf Englisch, Deutsch und in neun weiteren europäischen Sprachen, sodass ein Produkt mehrere URLs hat. Die Search-Console-Zahlen in diesem Fall gehören zu diesem Shop und diesen Zeiträumen.</p>
+       <p>Bei <a class="inline-link" href="/de/work/udc-parts/">UDC Parts</a> umfasste die SEO-Arbeit JSON-LD, Weiterleitungen und Meta-Vorlagen. <a class="inline-link" href="/de/work/carvion-auto/">Carvion Auto</a> nutzt einen Shopify-Markets-Shop mit jeweils einer Domain für Deutschland, Tschechien, Italien, Spanien, Frankreich und Lettland. Diese Domains erzeugen mehrere URLs für dieselbe Matte. Die Markets-Notiz behandelt dieses Setup, und die Checkliste behandelt die hreflang-Prüfung auf einer Live-Produkt-URL.</p>
+       <p><a class="inline-link" href="/de/work/vector-ebike/">Fall Vector Ebike</a> · <a class="inline-link" href="/de/work/udc-parts/">Fall UDC Parts</a> · <a class="inline-link" href="/de/notes/shopify-technical-seo/">SEO-Checkliste Produktseite</a> · <a class="inline-link" href="/de/notes/shopify-markets-domains/">Länderdomains von Carvion Auto</a> · <a class="inline-link" href="/de/services/woocommerce-to-shopify/">Weiterleitungen bei einer WooCommerce-Migration</a> · <a class="inline-link" href="/de/services/shopify-ai-integration/">KI-gestützte Katalogarbeit</a></p>
+     </section>
+     <section>
+       <h2>Fragen zum technischen SEO für Shopify</h2>
+       <h3>Können Sie Metadaten in einem großen Katalog korrigieren?</h3>
+       <p>Ja, in der Form, die der Katalog benötigt. Bei UDC Parts habe ich Meta-Vorlagen verwendet. Bei Vector Ebike habe ich für jedes Produkt einen Meta-Titel und eine Meta-Beschreibung erstellt. Senden Sie ein Beispielprodukt und sagen Sie, ob Sie eine Vorlage oder einen individuellen Titel pro Produkt möchten. Wenn Texte mit KI entworfen werden, prüft vor der Veröffentlichung trotzdem eine Person die Fakten. Dieser Katalogschritt ist <a class="inline-link" href="/de/services/shopify-ai-integration/">KI-gestützte Katalogarbeit</a>.</p>
+       <h3>Wie erhalten Sie den Suchtraffic, wenn sich URLs ändern?</h3>
+       <p>WooCommerce-Produkt-URLs sehen oft wie <code>/product/product-name/</code> aus. Shopify-Produkt-URLs sehen wie <code>/products/product-name</code> aus. Ich setze die alten Adressen, die Sie weiterhin benötigen, auf eine Weiterleitungsliste und teste vor der Umstellung eine Stichprobe der 301-Weiterleitungen. Die <a class="inline-link" href="/de/notes/woocommerce-to-shopify/">Migrationsnotiz</a> listet die Datensätze und die Prüfung in Search Console nach dem Launch auf. Eine Veränderung der Klicks in den ersten Tagen nach einer URL-Änderung ist kein fertiges Ergebnis.</p>
+       <h3>Woran erkennen wir, dass die Arbeit abgeschlossen ist?</h3>
+       <p>An der vereinbarten Seite oder Weiterleitung. Wir legen außerdem fest, was in Search Console beobachtet wird, und führen die Berichtszeiträume immer zusammen mit den Zahlen.</p>
+     </section>
+     {{form}}</div>
+</div></main>

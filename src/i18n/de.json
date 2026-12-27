@@ -1,0 +1,66 @@
+{
+  "htmlLang": "de",
+  "locale": "de_DE",
+  "hreflang": "de",
+  "langLabel": "DE",
+  "prefix": "/de",
+  "name": "Roman Galaniuk",
+  "job": "Shopify-Entwickler in der Ukraine",
+  "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
+  "navAria": "Hauptnavigation",
+  "openMenu": "Menü öffnen",
+  "closeMenu": "Menü schließen",
+  "nav": {
+    "services": "Dienstleistungen",
+    "work": "Arbeiten",
+    "studios": "Studios",
+    "notes": "Notizen"
+  },
+  "cta": "Senden Sie Ihre Shop-URL",
+  "ctaStudio": "Senden Sie ein Briefing",
+  "footerAbout": "Über mich",
+  "footerNotes": "Notizen",
+  "form": {
+    "heading": "Senden Sie Ihre Shop-URL",
+    "offer": "Ich antworte innerhalb von 24 Stunden mit einer kostenlosen Website-Analyse und einem Angebot.",
+    "homeOffer": "Senden Sie Ihre Shop-URL, Ihre E-Mail und was Sie ändern möchten. Ich antworte innerhalb von 24 Stunden mit einer kostenlosen Website-Analyse und einem Angebot.",
+    "emailLabel": "E-Mail:",
+    "store": "Shop-URL",
+    "email": "Ihre E-Mail",
+    "change": "Was sich ändern soll",
+    "changePlaceholder": "Langsame Seiten, eine fehlende Funktion oder eine Theme-Änderung",
+    "submit": "Senden",
+    "emailPlaceholder": "you@store.com"
+  },
+  "studioForm": {
+    "heading": "Senden Sie ein Briefing",
+    "offer": "Ich antworte innerhalb von 24 Stunden mit einer kostenlosen Prüfung des Briefings und einem Angebot.",
+    "store": "Shop-URL, falls der Shop live ist",
+    "emailPlaceholder": "you@studio.com",
+    "change": "Was gebaut werden soll",
+    "changePlaceholder": "Figma-Link, zu bauende Abschnitte oder Theme-Änderungen"
+  },
+  "js": {
+    "sending": "Sende…",
+    "sent": "Gesendet. Ich antworte innerhalb von 24 Stunden.",
+    "failed": "Das Formular wurde nicht gesendet. Schreiben Sie an ",
+    "notLive": "Noch nicht live",
+    "studioSubject": "Studio-Briefing",
+    "storeSubject": "Anfrage zur Shop-Analyse",
+    "subjectTag": " (DE)",
+    "zoomImage": "Screenshot vergrößern"
+  },
+  "sliderPrev": "Zurück",
+  "sliderNext": "Weiter",
+  "sliderPrevAria": "Vorheriger Screenshot",
+  "sliderNextAria": "Nächster Screenshot",
+  "redirectTitle": "Weiterleitung zu den Arbeiten | Roman Galaniuk",
+  "redirectText": "Dieser Fall wurde entfernt.",
+  "redirectLink": "Zu den Arbeiten",
+  "workMenu": [
+    { "slug": "evamats", "name": "Evamats", "text": "Theme und Konfigurator im Theme. Käufer wählen das Auto und sehen die Matte vor dem Warenkorb.", "image": "/images/stores/evamats.webp", "alt": "Evamats Shopify-Storefront-Startseite" },
+    { "slug": "vector-ebike", "name": "Vector Ebike", "text": "Shop von Grund auf für einen deutschen Verkäufer von Elektromotorrädern.", "image": "/images/stores/vector.webp", "alt": "Vector Ebike Shopify-Storefront-Startseite" },
+    { "slug": "udc-parts", "name": "UDC Parts", "text": "Shop aus Figma mit Suche nach Teilemarke und Modell.", "image": "/images/stores/udc.webp", "alt": "UDC Parts Shopify-Storefront-Startseite" },
+    { "slug": "carvion-auto", "name": "Carvion Auto", "text": "Theme aus Figma, Konfigurator und sechs Länderdomains in der EU.", "image": "/images/stores/carvion.webp", "alt": "Carvion Auto Shopify-Storefront-Startseite" }
+  ]
+}

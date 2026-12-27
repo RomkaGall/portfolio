@@ -1,0 +1,66 @@
+{
+  "htmlLang": "en",
+  "locale": "en_US",
+  "hreflang": "en",
+  "langLabel": "EN",
+  "prefix": "",
+  "name": "Roman Galaniuk",
+  "job": "Shopify developer in Ukraine",
+  "ogAlt": "Roman Galaniuk, Shopify developer",
+  "navAria": "Primary",
+  "openMenu": "Open menu",
+  "closeMenu": "Close menu",
+  "nav": {
+    "services": "Services",
+    "work": "Work",
+    "studios": "Studios",
+    "notes": "Notes"
+  },
+  "cta": "Send your store URL",
+  "ctaStudio": "Send a brief",
+  "footerAbout": "About",
+  "footerNotes": "Notes",
+  "form": {
+    "heading": "Send your store URL",
+    "offer": "I’ll reply within 24 hours with a free site analysis and an estimate.",
+    "homeOffer": "Send your store URL, your email, and what you want to change. I’ll reply within 24 hours with a free site analysis and an estimate.",
+    "emailLabel": "Email:",
+    "store": "Store URL",
+    "email": "Your email",
+    "change": "What needs to change",
+    "changePlaceholder": "Slow pages, a missing feature, or a theme change",
+    "submit": "Send",
+    "emailPlaceholder": "you@store.com"
+  },
+  "studioForm": {
+    "heading": "Send a brief",
+    "offer": "I’ll reply within 24 hours with a free review of the brief and an estimate.",
+    "store": "Store URL, if it’s live",
+    "emailPlaceholder": "you@studio.com",
+    "change": "What to build",
+    "changePlaceholder": "Figma link, sections to build, or theme changes"
+  },
+  "js": {
+    "sending": "Sending…",
+    "sent": "Sent. I’ll reply within 24 hours.",
+    "failed": "The form did not send. Write to ",
+    "notLive": "Not live yet",
+    "studioSubject": "Studio brief",
+    "storeSubject": "Store analysis request",
+    "subjectTag": " (EN)",
+    "zoomImage": "Enlarge screenshot"
+  },
+  "sliderPrev": "Previous",
+  "sliderNext": "Next",
+  "sliderPrevAria": "Previous screenshot",
+  "sliderNextAria": "Next screenshot",
+  "redirectTitle": "Redirecting to work | Roman Galaniuk",
+  "redirectText": "This case has been removed.",
+  "redirectLink": "See the work",
+  "workMenu": [
+    { "slug": "evamats", "name": "Evamats", "text": "Theme and in-theme configurator. Buyers choose the car and see the mat before the cart.", "image": "/images/stores/evamats.webp", "alt": "Evamats Shopify storefront homepage" },
+    { "slug": "vector-ebike", "name": "Vector Ebike", "text": "Store built from scratch for a German electric motorcycle seller.", "image": "/images/stores/vector.webp", "alt": "Vector Ebike Shopify storefront homepage" },
+    { "slug": "udc-parts", "name": "UDC Parts", "text": "Store from Figma, with search by part brand and model.", "image": "/images/stores/udc.webp", "alt": "UDC Parts Shopify storefront homepage" },
+    { "slug": "carvion-auto", "name": "Carvion Auto", "text": "Theme from Figma, configurator, and six EU country domains.", "image": "/images/stores/carvion.webp", "alt": "Carvion Auto Shopify storefront homepage" }
+  ]
+}

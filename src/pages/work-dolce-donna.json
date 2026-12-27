@@ -1,0 +1,39 @@
+{
+  "id": "work-dolce-donna",
+  "langs": {
+    "de": {
+      "title": "DolceDonna-Storefront-Layout aus Figma",
+      "description": "Ich habe das Storefront-Layout von DolceDonna aus Figma umgesetzt. Es war eines meiner ersten großen eigenständigen Projekte.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Arbeiten\",\n        \"item\": \"https://romangalaniuk.com/de/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"DolceDonna\",\n        \"item\": \"https://romangalaniuk.com/de/work/dolce-donna/\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "Верстка вітрини DolceDonna з Figma",
+      "description": "Зверстав вітрину DolceDonna за Figma. Це був один із перших великих самостійних проєктів.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Роман Галанюк, Shopify-розробник",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Роботи\",\n        \"item\": \"https://romangalaniuk.com/uk/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"DolceDonna\",\n        \"item\": \"https://romangalaniuk.com/uk/work/dolce-donna/\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "DolceDonna Storefront Layout from Figma",
+      "description": "I implemented the DolceDonna storefront layout from Figma. It was one of my first large independent projects.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify developer",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Work\",\n        \"item\": \"https://romangalaniuk.com/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"DolceDonna\",\n        \"item\": \"https://romangalaniuk.com/work/dolce-donna/\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/work/dolce-donna/",
+  "nav": "work",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

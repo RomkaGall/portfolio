@@ -1,0 +1,39 @@
+{
+  "id": "work-carvion-auto",
+  "langs": {
+    "de": {
+      "title": "Carvion Auto: Shopify Markets auf sechs Länderdomains",
+      "description": "Ich habe das Shopify-Theme von Carvion Auto aus Figma gebaut, eine Automodell-Suche integriert und einen Matten-Konfigurator im Theme über sechs Länderdomains hinweg wiederverwendet.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/carvion.jpg",
+      "ogAlt": "Carvion Auto Shopify-Shop",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Arbeiten\",\n        \"item\": \"https://romangalaniuk.com/de/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Carvion Auto\",\n        \"item\": \"https://romangalaniuk.com/de/work/carvion-auto/\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "Carvion Auto: Shopify Markets на шести доменах країн",
+      "description": "Я зібрав тему Carvion Auto з Figma, додав пошук за моделлю авто і перевикористав конфігуратор килимка в темі на шести доменах країн.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/carvion.jpg",
+      "ogAlt": "Магазин Carvion Auto на Shopify",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Роботи\",\n        \"item\": \"https://romangalaniuk.com/uk/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Carvion Auto\",\n        \"item\": \"https://romangalaniuk.com/uk/work/carvion-auto/\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "Carvion Auto: Shopify Markets on Six Country Domains",
+      "description": "I built Carvion Auto’s Shopify theme from Figma, added car-model search, and reused an in-theme mat configurator across six country domains.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/carvion.jpg",
+      "ogAlt": "Carvion Auto Shopify store",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Work\",\n        \"item\": \"https://romangalaniuk.com/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Carvion Auto\",\n        \"item\": \"https://romangalaniuk.com/work/carvion-auto/\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/work/carvion-auto/",
+  "nav": "work",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

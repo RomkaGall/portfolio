@@ -1,0 +1,39 @@
+{
+  "id": "services-shopify-technical-seo",
+  "langs": {
+    "de": {
+      "title": "Shopify-Entwickler für technisches SEO beauftragen | Roman Galaniuk",
+      "description": "Beauftragen Sie einen Shopify-Entwickler für die Umsetzung von technischem SEO: Katalogstruktur, Metadaten, strukturierte Daten und Weiterleitungen. Rankings sind nicht die Leistung.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/seo.jpg",
+      "ogAlt": "Technisches SEO für Shopify",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"BreadcrumbList\",\n        \"@id\": \"https://romangalaniuk.com/de/services/shopify-technical-seo/#breadcrumb\",\n        \"itemListElement\": [\n          { \"@type\": \"ListItem\", \"position\": 1, \"name\": \"Roman Galaniuk\", \"item\": \"https://romangalaniuk.com/de/\" },\n          { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"Technisches SEO\", \"item\": \"https://romangalaniuk.com/de/services/shopify-technical-seo/\" }\n        ]\n      },\n      {\n        \"@type\": \"Service\",\n        \"@id\": \"https://romangalaniuk.com/de/services/shopify-technical-seo/#service\",\n        \"name\": \"Technisches SEO für Shopify\",\n        \"serviceType\": \"Technisches SEO für Shopify\",\n        \"description\": \"Beauftragen Sie einen Shopify-Entwickler für die Umsetzung von technischem SEO: Katalogstruktur, Metadaten, strukturierte Daten und Weiterleitungen. Rankings sind nicht die Leistung.\",\n        \"url\": \"https://romangalaniuk.com/de/services/shopify-technical-seo/\",\n        \"provider\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n        \"areaServed\": \"EU und USA\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "Hire a Shopify Developer for Technical SEO | Roman Galaniuk",
+      "description": "Hire a Shopify developer to implement technical SEO: catalog structure, metadata, structured data, and redirects. Rankings are not the deliverable.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/seo.jpg",
+      "ogAlt": "Shopify technical SEO",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"BreadcrumbList\",\n        \"@id\": \"https://romangalaniuk.com/services/shopify-technical-seo/#breadcrumb\",\n        \"itemListElement\": [\n          { \"@type\": \"ListItem\", \"position\": 1, \"name\": \"Roman Galaniuk\", \"item\": \"https://romangalaniuk.com/\" },\n          { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"Technical SEO\", \"item\": \"https://romangalaniuk.com/services/shopify-technical-seo/\" }\n        ]\n      },\n      {\n        \"@type\": \"Service\",\n        \"@id\": \"https://romangalaniuk.com/services/shopify-technical-seo/#service\",\n        \"name\": \"Shopify technical SEO\",\n        \"serviceType\": \"Shopify technical SEO\",\n        \"description\": \"Hire a Shopify developer to implement technical SEO: catalog structure, metadata, structured data, and redirects. Rankings are not the deliverable.\",\n        \"url\": \"https://romangalaniuk.com/services/shopify-technical-seo/\",\n        \"provider\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n        \"areaServed\": \"EU and US\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "Shopify-розробник для технічного SEO | Роман Галанюк",
+      "description": "Shopify-розробник для впровадження технічного SEO: структура каталогу, метадані, структуровані дані і редиректи. Позиції не є результатом роботи.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/seo.jpg",
+      "ogAlt": "Технічне SEO в Shopify",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"BreadcrumbList\",\n        \"@id\": \"https://romangalaniuk.com/uk/services/shopify-technical-seo/#breadcrumb\",\n        \"itemListElement\": [\n          { \"@type\": \"ListItem\", \"position\": 1, \"name\": \"Роман Галанюк\", \"item\": \"https://romangalaniuk.com/uk/\" },\n          { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"Технічне SEO\", \"item\": \"https://romangalaniuk.com/uk/services/shopify-technical-seo/\" }\n        ]\n      },\n      {\n        \"@type\": \"Service\",\n        \"@id\": \"https://romangalaniuk.com/uk/services/shopify-technical-seo/#service\",\n        \"name\": \"Технічне SEO в Shopify\",\n        \"serviceType\": \"Технічне SEO в Shopify\",\n        \"description\": \"Shopify-розробник для впровадження технічного SEO: структура каталогу, метадані, структуровані дані і редиректи. Позиції не є результатом роботи.\",\n        \"url\": \"https://romangalaniuk.com/uk/services/shopify-technical-seo/\",\n        \"provider\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n        \"areaServed\": \"EU and US\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/services/shopify-technical-seo/",
+  "nav": "services",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

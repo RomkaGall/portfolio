@@ -1,0 +1,51 @@
+<main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/de/">Roman Galaniuk</a> · <a href="/de/notes/">Notizen</a> · Technisches SEO</p>
+  <h1>SEO-Checkliste für die Shopify-Produktseite</h1>
+  <p class="article-meta">Von <a href="/de/about/">Roman Galaniuk</a> · Veröffentlicht am <time datetime="2026-12-19">19. Dezember 2026</time> · Aktualisiert am <time datetime="2026-12-21">21. Dezember 2026</time></p>
+  <div class="prose">
+     <section>
+       <p>Öffnen Sie eine Produkt-URL und prüfen Sie die folgenden Punkte, bevor Sie Titel im gesamten Katalog umschreiben. Die veröffentlichten Beispiele sind <a class="inline-link" href="/de/work/vector-ebike/">Vector Ebike</a> und <a class="inline-link" href="/de/work/udc-parts/">UDC Parts</a>. Bei Vector Ebike habe ich die Katalogstruktur festgelegt, JSON-LD hinzugefügt und für jedes Produkt einen Meta-Titel sowie eine Meta-Beschreibung geschrieben. Bei UDC Parts umfasste die SEO-Arbeit JSON-LD, Weiterleitungen und Meta-Vorlagen.</p>
+       <p>Diese Checkliste ist die Prüfung auf Seitenebene. Sie ersetzt keinen Bericht in Search Console, und eine Veränderung bei den Klicks zeigt nicht, welcher Punkt auf dieser Liste den Unterschied gemacht hat.</p>
+     </section>
+     <section>
+       <h2>Mit dem Katalog beginnen, dann die Produkt-URL prüfen</h2>
+       <p>Sehen Sie sich an, wie Produkte gruppiert sind und wo ihre Seiten im Shop liegen. Öffnen Sie dann eine Produktseite. Prüfen Sie die sichtbaren Produktfakten, den Meta-Titel, die Meta-Beschreibung und die strukturierten Daten getrennt voneinander. Ein klarer Produkttitel auf der Seite beweist noch nicht, dass der Suchtitel, die kanonische URL oder das JSON-LD dazu passen.</p>
+       <p>Bei Vector Ebike wurden Produkt-, Kollektions- und Artikeltexte mit KI entworfen. Technische Daten wurden gegen offizielle Unterlagen geprüft, und der Kunde prüfte die Fakten vor der Veröffentlichung. Metadaten ersetzen diese Produktinformationen nicht.</p>
+     </section>
+     <section>
+       <h2>Doppelte URLs: /collections/x/products/y</h2>
+       <p>Shopify kann dasselbe Produkt unter <code>/products/product-name</code> und unter <code>/collections/collection-name/products/product-name</code> ausliefern. Öffnen Sie beide Pfade für dasselbe Produkt. Wenn die saubere <code>/products/</code>-Adresse die Version ist, die indexiert werden soll, prüfen Sie, ob der Kollektionspfad per Canonical-Tag auf sie verweist. Prüfen Sie auf der sauberen Produkt-URL, ob das Canonical auf sich selbst zurückverweist.</p>
+       <p>Beginnen Sie mit einem Produkt, das zu mehr als einer Kollektion gehört. Wenn zwei Pfade jeweils sich selbst als Canonical angeben, prüfen Sie das Theme und untersuchen Sie die URLs in Google Search Console. Ein Canonical teilt Google mit, welche URL Sie bevorzugen; es ist kein Beweis dafür, welche URL Google ausgewählt hat.</p>
+     </section>
+     <section>
+       <h2>Canonical-Tags bei Filtern und Varianten</h2>
+       <p>Öffnen Sie eine gefilterte Kollektion, zum Beispiel <code>?filter.v.option.color=Black</code>, sowie eine Produktvarianten-URL mit <code>?variant=</code> gefolgt von ihrer ID. Diese Parameter behalten die Auswahl eines Käufers in der URL. Wenn Sie die Auswahl nicht separat indexieren möchten, prüfen Sie, ob die gefilterte Kollektion auf die Hauptkollektion und die Variante auf die Hauptproduktseite verweist.</p>
+       <p>Nutzen Sie Seitentitel und Beschreibung, um URLs zu erkennen, die möglicherweise denselben Inhalt ausliefern. Übereinstimmende Titel allein beweisen nicht, dass beide URLs indexiert sind. Wenn Sie eine bestimmte Seite bewusst eigenständig indexieren lassen möchten, prüfen Sie ihr Canonical und untersuchen Sie die URL in Search Console, statt anzunehmen, dass ein Query-Parameter sie indexierbar macht oder nicht.</p>
+     </section>
+     <section>
+       <h2>JSON-LD für Product und Offer</h2>
+       <p>Strukturierte Daten auf einer Produktseite sollten das Produkt beschreiben, das ein Käufer sehen kann. Prüfen Sie, ob das JSON-LD ein <code>Product</code> und ein <code>Offer</code> enthält und ob Name, Bild, Preis, Währung und Verfügbarkeit zur Seite passen.</p>
+       <p>Eine Abweichung ist ein Seitenproblem, keine Ranking-Theorie. Wenn der sichtbare Preis ein Betrag ist und der Offer-Preis ein anderer, korrigieren Sie die Quelle dieser Daten, bevor Sie weiteres Markup hinzufügen. Bei Vector Ebike und UDC Parts war JSON-LD Teil der SEO-Arbeit. Die sinnvolle Prüfung bleibt dieselbe: Vergleichen Sie das Markup mit der Produktseite vor Ihnen.</p>
+     </section>
+     <section>
+       <h2>Hreflang, wenn der Shop Markets oder mehr als eine Sprache nutzt</h2>
+       <p>Wenn der Shop mehr als eine Sprache oder ein Land bedient, prüfen Sie hreflang auf der Produktseite. Jede Sprach- oder Markt-URL sollte die anderen Versionen auflisten, und diese anderen Versionen sollten zurückverweisen.</p>
+       <p><a class="inline-link" href="/de/work/carvion-auto/">Carvion Auto</a> nutzt einen Shopify-Markets-Shop mit einer eigenen Domain für jedes Land: .de, .cz, .it, .es, .fr und .lv. Vector Ebike läuft auf Englisch, Deutsch und in neun weiteren europäischen Sprachen. Solche Setups erzeugen mehr als eine Produkt-URL. Über hreflang erkennt eine Suchmaschine, dass die Seiten Versionen desselben Produkts sind und keine unzusammenhängenden Duplikate. Bestätigen Sie die Tags auf einer Live-Produkt-URL. Eine Markets-Domain oder eine übersetzte Seite beweist noch nicht, dass die Tags vorhanden sind.</p>
+     </section>
+     <section>
+       <h2>Alt-Texte bei Produktbildern</h2>
+       <p>Öffnen Sie die Produktbilder und lesen Sie den Alt-Text. Er sollte das Produkt oder die Ansicht im Bild beschreiben, etwa den Produktnamen und die Farbe, keinen Dateinamen und keine wiederholte Keyword-Liste.</p>
+       <p>Prüfen Sie das erste Bild und mindestens ein Variantenbild. Ein Variantenfoto mit leerem oder kopiertem Alt-Text wird leicht übersehen, wenn die Prüfung nur auf den Produkttitel schaut.</p>
+     </section>
+     <section>
+       <h2>404-Fehler und alte Produkt-URLs</h2>
+       <p>Prüfen Sie alte URLs, die in Search Console als nicht gefunden gemeldet werden, und beginnen Sie mit Adressen, auf die Kunden oder andere Websites noch verlinken. Öffnen Sie eine Stichprobe. Wenn ein Produkt umgezogen ist oder einen direkten Ersatz hat, nutzen Sie eine 301-Weiterleitung auf die passende Seite. Wenn es keinen passenden Ersatz gibt und das Produkt dauerhaft weg ist, liefern Sie einen echten 404-Status zurück. Leiten Sie keine unzusammenhängenden Produkte auf die Startseite weiter und liefern Sie keine Seite mit „nicht gefunden“ und einem Erfolgsstatus aus.</p>
+       <p>Bei UDC Parts waren Weiterleitungen Teil der SEO-Arbeit. Öffnen Sie nach einer Änderung von Produkt-URLs mehrere alte Adressen und bestätigen Sie sowohl die Weiterleitung als auch das Ziel, statt anzunehmen, dass die bisherige Zuordnung noch passt.</p>
+     </section>
+     <section>
+       <h2>Arbeit und Messung getrennt halten</h2>
+       <p>Halten Sie fest, was Sie auf der Produktseite geändert haben: die URL, das Canonical-Tag, das JSON-LD-Feld, den Alt-Text oder die Weiterleitung. Lassen Sie den Berichtszeitraum immer bei den Search-Console-Zahlen stehen.</p>
+       <p>Der <a class="inline-link" href="/de/work/vector-ebike/">Fall Vector Ebike</a> dokumentiert die Arbeit und die datierten Monatszahlen. Diese Zahlen gehören zu diesem Shop und jenen Zeiträumen. Sie sind kein Versprechen, dass sich ein anderer Katalog im selben Umfang bewegt. Wenn Sie Hilfe bei der Umsetzung von Änderungen brauchen, siehe <a class="inline-link" href="/de/services/shopify-technical-seo/">technisches SEO für Shopify</a>.</p>
+     </section>
+     {{form}}</div>
+</div></main>

@@ -1,0 +1,16 @@
+{
+  "id": "work-kudos",
+  "langs": {
+    "de": {
+      "file": "de/work/kudos/index.html"
+    },
+    "uk": {
+      "file": "uk/work/kudos/index.html"
+    },
+    "en": {
+      "file": "work/kudos/index.html"
+    }
+  },
+  "kind": "redirect",
+  "slug": "work/kudos/"
+}

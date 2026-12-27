@@ -1,0 +1,59 @@
+<main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/de/">Roman Galaniuk</a> · <a href="/de/notes/">Notizen</a> · Migrationen</p>
+  <h1>Was wird von WooCommerce nach Shopify übernommen?</h1>
+  <p class="article-meta">Von <a href="/de/about/">Roman Galaniuk</a> · Veröffentlicht am <time datetime="2026-12-19">19. Dezember 2026</time> · Aktualisiert am <time datetime="2026-12-21">21. Dezember 2026</time></p>
+  <div class="prose">
+     <section>
+       <p>Diese Notiz ist eine Übertragungs-Checkliste für eine Migration von WooCommerce nach Shopify. Das veröffentlichte Beispiel ist <a class="inline-link" href="/de/work/alia-lingerie/">Alia Lingerie</a>, ein Dessous-Shop in Polen. Bei diesem Umzug gingen Bestellungen, Kunden und Produkte auf ein kostenloses Shopify-Theme. Der Produktkonfigurator wurde nicht mit den Daten übernommen. Ich habe ihn im Shopify-Theme neu gebaut.</p>
+       <p>Nutzen Sie die folgenden Listen für Ihren eigenen Shop. Ein erfolgreicher Produktimport beweist noch nicht, dass Varianten, Kunden, Bestellungen, alte URLs oder Suchtitel mitangekommen sind.</p>
+     </section>
+     <section>
+       <h2>Produkte, Varianten und Bilder</h2>
+       <p>Beginnen Sie beim Produktdatensatz. Setzen Sie diese Felder auf die Übertragungsliste, wenn der Shop sie nutzt:</p>
+       <ul>
+         <li>Titel, Beschreibung, SKU, Preis und Bestand</li>
+         <li>Varianten, wenn ein Käufer eine Größe, Farbe oder eine andere Option kauft und nicht nur ein einzelnes Hauptprodukt</li>
+         <li>Produktbilder, einschließlich des Bildes, das ein Käufer zuerst sieht</li>
+       </ul>
+       <p>Bei Alia Lingerie sind die Produkte umgezogen. Wenn der alte Shop Varianten oder Produktbilder nutzt, gehören diese in dieselbe Prüfung. Öffnen Sie nach dem Import dieselben Beispielprodukte auf Shopify und vergleichen Sie Titel, Varianten, Preis, Lagerbestand und Bilder mit WooCommerce.</p>
+       <p>Kollektionen sind eine separate Prüfung. Shopify verwendet Kollektionen. Eine WooCommerce-Kategorie wird nicht automatisch zur gewünschten Kollektionsstruktur für Käufer. Halten Sie fest, welche Gruppen Käufer nutzen, und prüfen Sie diese Gruppen nach dem Import.</p>
+     </section>
+     <section>
+       <h2>Kunden und Bestellungen</h2>
+       <p>Kunden und Bestellungen sind Shop-Datensätze, kein Theme-Design. Bei Alia Lingerie sind beide zusammen mit den Produkten umgezogen. Ein Kundendatensatz kann Name, E-Mail und Adressen enthalten. Die Bestellhistorie hilft Mitarbeitenden, Fragen zu einem früheren Kauf zu beantworten.</p>
+       <p>Prüfen Sie nach dem Import einen Beispielkunden und eine Beispielbestellung: wer der Kunde ist, was er gekauft hat und ob der Bestellstatus für Mitarbeitende nutzbar ist. Betrachten Sie einen abgeschlossenen Produktimport nicht als Beweis dafür, dass Kunden und Bestellungen vollständig angekommen sind.</p>
+     </section>
+     <section>
+       <h2>Kundenpasswörter werden nicht übernommen. Testen Sie, wie sich Kunden anmelden.</h2>
+       <p>Der Import eines WooCommerce-Kundendatensatzes überträgt das alte Passwort des Kunden nicht nach Shopify. Entscheiden Sie vor der Umstellung des Shops, wie sich wiederkehrende Kunden anmelden. Bei <a class="inline-link" href="https://help.shopify.com/en/manual/customers/customer-accounts">Shopify-Kundenkonten</a> sendet die Standardanmeldung per E-Mail einen Einmalcode, statt nach einem Passwort zu fragen. Wenn Ihr Shop weiterhin ein passwortbasiertes Kontosystem verwendet, planen Sie die dafür nötigen Aktivierungs- oder Zurücksetzungsschritte ein.</p>
+       <p>Testen Sie ein migriertes Kundenprofil mit dem Anmeldeablauf, den Sie live schalten möchten. Prüfen Sie, dass der Kunde zum richtigen Konto gelangt und die erwartete Bestellhistorie findet. Informieren Sie anschließend Ihre Mitarbeitenden, was sie wiederkehrenden Kunden bei Fragen zur Anmeldung sagen sollen.</p>
+     </section>
+     <section>
+       <h2>Theme-Funktionen, Plugins und Werkzeuge für Mitarbeitende</h2>
+       <p>Ein Produktdatensatz beschreibt nicht den Kaufschritt. Gehen Sie im alten Shop einen Kauf komplett durch und notieren Sie jeden Schritt, den das neue Theme nachbilden muss. Bei Alia Lingerie war der Produktkonfigurator dieser Schritt. Er zog nicht mit den Produkten um, also habe ich ihn im Shopify-Theme neu gebaut.</p>
+       <p>WooCommerce-Plugins werden durch einen Import nicht zu Shopify-Apps. Listen Sie die Plugins auf, die Mitarbeitende für Preise, Versand, E-Mails oder Bestellstatus nutzen. Bei Alia aktualisiert nach dem Umzug eine kleine App Preise gesammelt. Ein Telegram-Bot verfolgt neue Bestellungen sowie Rückrufanfragen und ändert interne Bestellstatus. Diese Aufgaben gehören zum Shop-Betrieb und brauchen eine eigene Liste.</p>
+       <p>Fragen Sie, was nach der Bestellung passiert: wie Mitarbeitende Preise aktualisieren, neue Bestellungen finden, Rückrufe bearbeiten und Status ändern. Eine Prüfung der Storefront zeigt diese Abläufe nicht.</p>
+     </section>
+     <section>
+       <h2>301-Weiterleitungen von alten Produkt-URLs</h2>
+       <p>Alte Links treffen nach einer Migration weiterhin ein: Lesezeichen, E-Mails, Anzeigen und Suchergebnisse. WooCommerce-Produkt-URLs sehen oft wie <code>/product/product-name/</code> aus. Shopify-Produkt-URLs sehen wie <code>/products/product-name</code> aus.</p>
+       <p>Erstellen Sie vor der Umstellung eine Weiterleitungsliste. Ordnen Sie jede alte Produkt-URL, die Sie noch brauchen, der neuen Shopify-Produkt-URL zu und richten Sie eine 301-Weiterleitung ein, damit die alte Adresse auf die neue verweist. Tun Sie dasselbe für Kategorie-URLs und andere Seiten, die noch Besuche erhalten.</p>
+       <p>Testen Sie anschließend eine Stichprobe. Öffnen Sie eine alte <code>/product/</code>-URL und bestätigen Sie, dass sie auf der passenden <code>/products/</code>-URL landet. Eine Weiterleitung, die jedes alte Produkt auf die Startseite schickt oder die alte URL als 404 stehen lässt, ist nicht fertig. Nehmen Sie Weiterleitungen in den Migrationsumfang auf. Sie geraten aus dem Blick, wenn bei der Prüfung nur die neue Storefront geöffnet wird.</p>
+     </section>
+     <section>
+       <h2>Meta-Titel und Meta-Beschreibungen</h2>
+       <p>Ein Produktname ist nicht dasselbe wie ein Suchtitel. Viele WooCommerce-Shops speichern einen SEO-Titel und eine Meta-Beschreibung am Produkt. Diese Felder helfen nicht, wenn sie im alten Shop bleiben.</p>
+       <p>Setzen Sie Meta-Titel und Meta-Beschreibungen auf die Übertragungsliste. Öffnen Sie nach dem Import eine Produktseite und prüfen Sie das Title-Tag und die Meta-Beschreibung. Auf Shopify ist diese Prüfung getrennt vom sichtbaren Produkttitel, den ein Käufer auf der Seite sieht.</p>
+     </section>
+     <section>
+       <h2>Search Console nach dem Launch prüfen</h2>
+       <p>Öffnen Sie Google Search Console, nachdem der neue Shop live ist. Achten Sie auf 404-Fehler durch alte URLs und prüfen Sie, dass die URLs, die indexiert werden sollen, die neuen Shopify-URLs sind. Eine vergessene Weiterleitung zeigt sich hier als fehlende Seite, nicht als Designproblem.</p>
+       <p>Bewahren Sie das Launch-Datum bei jedem späteren Suchbericht auf. Eine Veränderung bei Klicks oder Impressionen in den ersten Tagen nach einer URL-Änderung ist kein fertiges Ergebnis und zeigt nicht, welche Weiterleitung oder welcher Titel sie ausgelöst hat.</p>
+     </section>
+     <section>
+       <h2>Was Sie senden können</h2>
+       <p>Senden Sie die Shop-URL und die Datensätze, die Sie nicht verlieren dürfen. Ich ziehe Shops von einem anderen CMS auf Shopify um. Diese Checkliste ist das WooCommerce-Beispiel.</p>
+       <p><a class="inline-link" href="/de/work/alia-lingerie/">Sehen Sie, was bei Alia Lingerie umgezogen ist und was ich neu gebaut habe</a> · <a class="inline-link" href="/de/services/woocommerce-to-shopify/">Einen Shop auf Shopify umziehen</a></p>
+     </section>
+     {{form}}</div>
+</div></main>

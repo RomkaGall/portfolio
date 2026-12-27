@@ -1,0 +1,39 @@
+{
+  "id": "work-player-mods",
+  "langs": {
+    "de": {
+      "title": "Player mods: Shopify-Build und Produktindividualisierung",
+      "description": "Ich habe Player mods aus Figma gebaut und eine iPod-Individualisierung auf der Shopify-Produktseite ergänzt. Zusätzliche Upgrades werden als eigene Produkte in den Warenkorb gelegt.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Arbeiten\",\n        \"item\": \"https://romangalaniuk.com/de/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Player mods\",\n        \"item\": \"https://romangalaniuk.com/de/work/player-mods/\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "Player mods: збірка Shopify і кастомізація товару",
+      "description": "Зібрав Player mods за Figma і додав кастомізацію iPod на сторінці товару Shopify. Додаткові апгрейди потрапляють у кошик як окремі товари.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Роман Галанюк, Shopify-розробник",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Роботи\",\n        \"item\": \"https://romangalaniuk.com/uk/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Player mods\",\n        \"item\": \"https://romangalaniuk.com/uk/work/player-mods/\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "Player mods: Shopify Build and Product Customization",
+      "description": "I built Player mods from Figma and added iPod customization on the Shopify product page. Additional upgrades are added to the cart as separate products.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify developer",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Work\",\n        \"item\": \"https://romangalaniuk.com/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Player mods\",\n        \"item\": \"https://romangalaniuk.com/work/player-mods/\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/work/player-mods/",
+  "nav": "work",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

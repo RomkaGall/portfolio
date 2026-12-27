@@ -1,0 +1,42 @@
+<main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/de/">Roman Galaniuk</a> · Produktkonfigurator</p>
+  <h1>Entwicklung von Shopify-Produktkonfiguratoren</h1>
+  <div class="prose">
+     <section>
+       <p>Diese Arbeit ist für einen Shop, in dem der Käufer voneinander abhängige Optionen wählen und das Ergebnis vor dem Warenkorb sehen muss. Ich baue den Konfigurator direkt im Theme oder richte ihn mit einer App ein. Senden Sie eine gültige Kombination und eine, die der Shop verhindern soll, und ich antworte innerhalb von 24 Stunden mit einer Einschätzung.</p>
+     </section>
+     <section>
+       <h2>Für wen das ist und was der Shop erhält</h2>
+       <p>Der Shop erhält die Auswahlmöglichkeiten für den Käufer, die Kombinationen, die verhindert werden sollen, die Vorschau vor dem Warenkorb sowie die Angaben, die Mitarbeitende in der Bestellung benötigen. Sehen Sie sich <a class="inline-link" href="/de/work/evamats/">Evamats</a> für einen Konfigurator im Theme und <a class="inline-link" href="/de/work/bright-and-shiny/">Bright&amp;Shiny</a> für einen Konfigurator mit einer App an.</p>
+     </section>
+     <section>
+       <h2>App oder Theme: Ich prüfe zuerst die Regeln</h2>
+       <p>Eine App reicht aus, wenn sie die Auswahlmöglichkeiten darstellen, unerwünschte Kombinationen ausblenden und die Auswahl in den Warenkorb legen kann. Ich prüfe die vorhandene App anhand dieser Liste, bevor ich eine Umsetzung im Theme empfehle.</p>
+       <p>Bei <a class="inline-link" href="/de/work/bright-and-shiny/">Bright&amp;Shiny</a> deckte die App die Auswahlmöglichkeiten des Shops ab. Ich habe den Konfigurator mit dieser App eingerichtet und einen Bestellausdruck für die Produktion erstellt. Bei <a class="inline-link" href="/de/work/evamats/">Evamats</a> deckte keine App die Optionsregeln ab, also habe ich ein individuelles Theme gebaut und den Konfigurator dort integriert. Die Optionslogik lag im Theme, weil die verfügbaren Apps sie nicht abbildeten.</p>
+       <p>Der ausführlichere Vergleich steht unter <a class="inline-link" href="/de/notes/shopify-product-configurator-app/">Brauchen Sie eine App für einen Shopify-Produktkonfigurator?</a></p>
+     </section>
+     <section>
+       <h2>Was ein Konfigurator im Theme leisten muss</h2>
+       <ul>
+         <li>Optionen, die von vorherigen Entscheidungen abhängen. Käufer bei Evamats wählen Automodell, Mattentyp, Farbe und Einfassung. Einige dieser Angaben beschreiben das Auto, andere beschreiben die Matte.</li>
+         <li>Eine Vorschau, die sich vor dem Hinzufügen zum Warenkorb aktualisiert. Bei Evamats sieht der Käufer die Matte in der gewählten Farbe und Einfassung. Die Vorschau ist Teil des Kaufprozesses und keine separate Galerie mit Beispielmatten.</li>
+         <li>Der Bestelldatensatz. Wir halten schriftlich fest, welche Auswahlmöglichkeiten Mitarbeitende im Warenkorb und in der Bestellung sehen müssen, und prüfen diese Kombinationen vor der Veröffentlichung am unveröffentlichten Theme.</li>
+       </ul>
+       <p>Ein Customizer kann auch bedeuten, einen Kaufschritt zu erhalten, den ein Datenimport nicht mitbringt. Bei <a class="inline-link" href="/de/work/alia-lingerie/">Alia Lingerie</a> wurde der WooCommerce-Produktkonfigurator nicht zusammen mit den Produkten übertragen, also habe ich ihn im Shopify-Theme neu gebaut. Käufer konnten das Produkt weiterhin auf der Seite konfigurieren. Evamats ist der Fall, bei dem sie die konfigurierte Matte zusätzlich vor dem Warenkorb sehen.</p>
+     </section>
+     <section>
+       <h2>Derselbe Konfigurator in einem zweiten Shop</h2>
+       <p><a class="inline-link" href="/de/work/carvion-auto/">Carvion Auto</a> hat den Konfigurator von Evamats nach einem neuen Theme aus Figma wiederverwendet. Der Käufer sucht nach dem Automodell, konfiguriert die Matte und legt sie in den Warenkorb. Das Finden eines passenden Produkts ist <a class="inline-link" href="/de/services/shopify-fitment-search/">Kompatibilitätssuche</a>. Die Auswahl der Matte gehört auf diese Seite.</p>
+       <p><a class="inline-link" href="/de/work/evamats/">Fall Evamats</a> · <a class="inline-link" href="/de/work/bright-and-shiny/">Fall Bright&amp;Shiny</a> · <a class="inline-link" href="/de/work/alia-lingerie/">Alia Lingerie Konfigurator</a> · <a class="inline-link" href="/de/work/carvion-auto/">Carvion Auto</a> · <a class="inline-link" href="/de/notes/shopify-product-configurator-app/">Notiz: App oder Theme</a></p>
+     </section>
+     <section>
+       <h2>Fragen zu Shopify-Produktkonfiguratoren</h2>
+       <h3>Was sollte ich vor einer Einschätzung senden?</h3>
+       <p>Listen Sie auf, was der Käufer wählen kann und welche Optionen von vorherigen abhängen. Nennen Sie eine gültige Kombination und eine, die der Shop verhindern soll. Geben Sie an, was die Vorschau zeigen muss, wann sie sich aktualisieren soll und welche Angaben im Warenkorb sowie in der Bestellung erscheinen müssen.</p>
+       <h3>Ersetzen Sie eine Konfigurator-App, die bereits funktioniert?</h3>
+       <p>Nur, wenn der App eine Auswahlmöglichkeit, eine Vorschau oder ein Bestelldetail fehlt, das Sie weiterhin brauchen. Das Ersetzen einer funktionierenden App ist eine andere Entscheidung als das Hinzufügen einer Vorschau, die die App nicht anzeigt. Wenn Sie bereits eine nutzen, beginnen wir dort und prüfen sie anhand der Liste.</p>
+       <h3>Umfasst der Konfigurator auch eine Fahrzeugsuche?</h3>
+       <p>Suche und Konfiguration sind unterschiedliche Schritte. Bei Carvion Auto findet der Käufer zuerst das Auto und konfiguriert dann die Matte mit dem Konfigurator im Theme. Der Umfang der Suche wird auf der Seite zur <a class="inline-link" href="/de/services/shopify-fitment-search/">Kompatibilitätssuche</a> beschrieben.</p>
+     </section>
+     {{form}}</div>
+</div></main>

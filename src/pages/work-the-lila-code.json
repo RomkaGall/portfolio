@@ -1,0 +1,39 @@
+{
+  "id": "work-the-lila-code",
+  "langs": {
+    "de": {
+      "title": "The Lila Code: Shopify-Storefront mit Abonnements",
+      "description": "Ich habe The Lila Code auf einem kostenlosen Shopify-Theme anhand der Design-Referenzen der Künstlerin gebaut. Das Startseitenbild wechselt zufällig, die Galerie zeigt die Werke im Raster, und Besucher können die Arbeit der Autorin abonnieren.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Arbeiten\",\n        \"item\": \"https://romangalaniuk.com/de/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"The Lila Code\",\n        \"item\": \"https://romangalaniuk.com/de/work/the-lila-code/\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "The Lila Code: вітрина Shopify з підписками",
+      "description": "Я зібрав The Lila Code на безкоштовній темі Shopify за дизайн-референсами художниці. Зображення на головній змінюється випадково, Галерея показує роботи сіткою, відвідувачі можуть підписатися на творчість авторки.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Роман Галанюк, Shopify-розробник",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Роботи\",\n        \"item\": \"https://romangalaniuk.com/uk/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"The Lila Code\",\n        \"item\": \"https://romangalaniuk.com/uk/work/the-lila-code/\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "The Lila Code: Shopify Storefront with Subscriptions",
+      "description": "I built The Lila Code on a free Shopify theme using the artist’s design references. The homepage image changes at random, the Gallery shows the works in a grid, and visitors can subscribe to the author’s work.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify developer",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Work\",\n        \"item\": \"https://romangalaniuk.com/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"The Lila Code\",\n        \"item\": \"https://romangalaniuk.com/work/the-lila-code/\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/work/the-lila-code/",
+  "nav": "work",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

@@ -1,0 +1,59 @@
+<main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/notes/">Notes</a> · Migrations</p>
+  <h1>What transfers from WooCommerce to Shopify?</h1>
+  <p class="article-meta">By <a href="/about/">Roman Galaniuk</a> · Published <time datetime="2026-12-19">19 December 2026</time> · Updated <time datetime="2026-12-21">21 December 2026</time></p>
+  <div class="prose">
+     <section>
+       <p>This note is a transfer checklist for a WooCommerce to Shopify migration. The published example is <a class="inline-link" href="/work/alia-lingerie/">Alia Lingerie</a>, a lingerie store in Poland. On that move, orders, customers, and products went to Shopify on a free theme. The product customizer did not transfer with the data. I rebuilt it in the Shopify theme.</p>
+       <p>Use the lists below on your own store. A successful product import does not prove that variants, customers, orders, old URLs, or search titles arrived with them.</p>
+     </section>
+     <section>
+       <h2>Products, variants, and images</h2>
+       <p>Start with the product record. Put these fields on the transfer list if the store uses them:</p>
+       <ul>
+         <li>Title, description, SKU, price, and inventory</li>
+         <li>Variants, when a shopper buys a size, color, or another option rather than a single parent product</li>
+         <li>Product images, including the image a shopper sees first</li>
+       </ul>
+       <p>On Alia Lingerie, products moved. If the old store uses variants or product images, put those on the same check. After import, open the same sample products on Shopify and compare title, variants, price, stock, and images with WooCommerce.</p>
+       <p>Collections are a separate check. Shopify uses collections. A WooCommerce category does not automatically become the collection structure you want shoppers to browse. Write down which groups shoppers use, then check those groups after import.</p>
+     </section>
+     <section>
+       <h2>Customers and orders</h2>
+       <p>Customers and orders are store records, not theme design. On Alia Lingerie, both moved with the products. A customer record can include a name, email, and addresses. Order history helps staff answer a question about a past purchase.</p>
+       <p>After import, check a sample customer and a sample order: who the customer is, what they bought, and whether the order status is usable for staff. Do not treat a finished product import as proof that customers and orders arrived intact.</p>
+     </section>
+     <section>
+       <h2>Customer passwords do not transfer. Test how customers will sign in.</h2>
+       <p>Importing a WooCommerce customer record does not bring the customer’s old password into Shopify. Decide how returning customers will sign in before you switch stores. With <a class="inline-link" href="https://help.shopify.com/en/manual/customers/customer-accounts">Shopify customer accounts</a>, the default email sign-in sends a one-time code instead of asking for a password. If your store still uses a password-based account setup, plan for the activation or reset steps that setup requires.</p>
+       <p>Test a migrated customer profile using the sign-in flow you plan to launch. Check that the customer reaches the right account and can find the order history you expect to be available. Then tell staff what to say when returning customers ask how to sign in.</p>
+     </section>
+     <section>
+       <h2>Theme features, plugins, and staff tools</h2>
+       <p>A product record does not describe the buying step. Walk through a purchase on the old store and write down any step the new theme must reproduce. On Alia Lingerie, the product customizer was that step. It did not move with the products, so I rebuilt it in the Shopify theme.</p>
+       <p>WooCommerce plugins do not become Shopify apps by import. List the plugins staff use for prices, shipping, email, or order status. On Alia, after the move, a small app updates prices in bulk. A Telegram bot tracks new orders and callback requests, and it changes internal order statuses. Those jobs are store operations. They need their own list.</p>
+       <p>Ask what happens after the order: how staff update prices, find new orders, handle callbacks, and change statuses. A storefront review will not show those jobs.</p>
+     </section>
+     <section>
+       <h2>301 redirects from old product URLs</h2>
+       <p>Old links keep arriving after a migration: bookmarks, emails, ads, and search results. WooCommerce product URLs often look like <code>/product/product-name/</code>. Shopify product URLs look like <code>/products/product-name</code>.</p>
+       <p>Make a redirect list before the switch. Map each old product URL you still need to the new Shopify product URL, and use a 301 redirect so the old address points to the new one. Do the same for category URLs and for other pages that still receive visits.</p>
+       <p>Then test a sample. Open an old <code>/product/</code> URL and confirm it lands on the matching <code>/products/</code> URL. A redirect that sends every old product to the homepage, or that leaves the old URL as a 404, is not finished. Put redirects in the migration scope. They disappear from view if the review only opens the new storefront.</p>
+     </section>
+     <section>
+       <h2>Meta titles and descriptions</h2>
+       <p>A product name is not the same as a search title. Many WooCommerce stores keep an SEO title and a meta description on the product. Those fields do not help if they stay on the old store.</p>
+       <p>Add meta titles and descriptions to the transfer list. After import, open a product page and check the title tag and the meta description. On Shopify, that check is separate from the visible product title a shopper sees on the page.</p>
+     </section>
+     <section>
+       <h2>Check Search Console after launch</h2>
+       <p>After the new store is live, open Google Search Console. Look for 404s from old URLs, and check that the URLs you want indexed are the new Shopify URLs. A forgotten redirect shows up here as a missing page, not as a design problem.</p>
+       <p>Keep the launch date with any later search report. A change in clicks or impressions in the first days after a URL change is not a finished result, and it does not show which redirect or title caused it.</p>
+     </section>
+     <section>
+       <h2>What to send</h2>
+       <p>Send the store URL and the records you cannot lose. I move stores onto Shopify from another CMS. This checklist is the WooCommerce example.</p>
+       <p><a class="inline-link" href="/work/alia-lingerie/">See what moved and what I rebuilt for Alia Lingerie</a> · <a class="inline-link" href="/services/woocommerce-to-shopify/">Moving a store to Shopify</a></p>
+     </section>
+     {{form}}</div>
+</div></main>

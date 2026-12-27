@@ -1,0 +1,39 @@
+{
+  "id": "work-bright-and-shiny",
+  "langs": {
+    "de": {
+      "title": "Bright&Shiny: Shopify-Konfigurator und Bestellausdruck",
+      "description": "Ich habe für Bright&Shiny einen Shopify-Konfigurator mit einer App eingerichtet. Der Käufer kann Optionen gegen Aufpreis wählen, und ich habe außerdem einen Bestellausdruck für die Produktion erstellt.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Arbeiten\",\n        \"item\": \"https://romangalaniuk.com/de/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Bright&Shiny\",\n        \"item\": \"https://romangalaniuk.com/de/work/bright-and-shiny/\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "Bright&Shiny: конфігуратор Shopify і друк замовлення",
+      "description": "Я налаштував конфігуратор Shopify на застосунку для Bright&Shiny. Покупець може обрати опції за додаткову плату, а я також зробив друк замовлення для виробництва.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Роман Галанюк, Shopify-розробник",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Роботи\",\n        \"item\": \"https://romangalaniuk.com/uk/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Bright&Shiny\",\n        \"item\": \"https://romangalaniuk.com/uk/work/bright-and-shiny/\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "Bright&Shiny: Shopify Configurator and Order Printout",
+      "description": "I set up an app-based Shopify configurator for Bright&Shiny. The shopper can choose options for an extra charge, and I also made an order printout for production.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify developer",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Work\",\n        \"item\": \"https://romangalaniuk.com/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Bright&Shiny\",\n        \"item\": \"https://romangalaniuk.com/work/bright-and-shiny/\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/work/bright-and-shiny/",
+  "nav": "work",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

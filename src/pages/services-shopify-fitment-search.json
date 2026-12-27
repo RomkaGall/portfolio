@@ -1,0 +1,39 @@
+{
+  "id": "services-shopify-fitment-search",
+  "langs": {
+    "de": {
+      "title": "Shopify-Entwickler für Kompatibilitätssuche beauftragen | Roman Galaniuk",
+      "description": "Beauftragen Sie einen Shopify-Entwickler für die Kompatibilitätssuche nach Automodell oder nach Teilemarke und Modell. Siehe Carvion Auto und UDC Parts.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/fitment.jpg",
+      "ogAlt": "Shopify-Kompatibilitätssuche",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"BreadcrumbList\",\n        \"@id\": \"https://romangalaniuk.com/de/services/shopify-fitment-search/#breadcrumb\",\n        \"itemListElement\": [\n          { \"@type\": \"ListItem\", \"position\": 1, \"name\": \"Roman Galaniuk\", \"item\": \"https://romangalaniuk.com/de/\" },\n          { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"Kompatibilitätssuche\", \"item\": \"https://romangalaniuk.com/de/services/shopify-fitment-search/\" }\n        ]\n      },\n      {\n        \"@type\": \"Service\",\n        \"@id\": \"https://romangalaniuk.com/de/services/shopify-fitment-search/#service\",\n        \"name\": \"Shopify-Kompatibilitätssuche\",\n        \"serviceType\": \"Shopify-Kompatibilitätssuche\",\n        \"description\": \"Beauftragen Sie einen Shopify-Entwickler für die Kompatibilitätssuche nach Automodell oder nach Teilemarke und Modell. Siehe Carvion Auto und UDC Parts.\",\n        \"url\": \"https://romangalaniuk.com/de/services/shopify-fitment-search/\",\n        \"provider\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n        \"areaServed\": \"EU und USA\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "Hire a Shopify Developer for Fitment Search | Roman Galaniuk",
+      "description": "Hire a Shopify developer for fitment search by car model, or by part brand and model. See Carvion Auto and UDC Parts.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/fitment.jpg",
+      "ogAlt": "Shopify fitment search",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"BreadcrumbList\",\n        \"@id\": \"https://romangalaniuk.com/services/shopify-fitment-search/#breadcrumb\",\n        \"itemListElement\": [\n          { \"@type\": \"ListItem\", \"position\": 1, \"name\": \"Roman Galaniuk\", \"item\": \"https://romangalaniuk.com/\" },\n          { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"Fitment search\", \"item\": \"https://romangalaniuk.com/services/shopify-fitment-search/\" }\n        ]\n      },\n      {\n        \"@type\": \"Service\",\n        \"@id\": \"https://romangalaniuk.com/services/shopify-fitment-search/#service\",\n        \"name\": \"Shopify fitment search\",\n        \"serviceType\": \"Shopify fitment search\",\n        \"description\": \"Hire a Shopify developer for fitment search by car model, or by part brand and model. See Carvion Auto and UDC Parts.\",\n        \"url\": \"https://romangalaniuk.com/services/shopify-fitment-search/\",\n        \"provider\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n        \"areaServed\": \"EU and US\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "Найняти Shopify-розробника для пошуку за сумісністю | Роман Галанюк",
+      "description": "Найняти Shopify-розробника для пошуку за сумісністю за моделлю авто або за брендом і моделлю деталі. Дивіться Carvion Auto і UDC Parts.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/fitment.jpg",
+      "ogAlt": "Пошук за сумісністю в Shopify",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"BreadcrumbList\",\n        \"@id\": \"https://romangalaniuk.com/uk/services/shopify-fitment-search/#breadcrumb\",\n        \"itemListElement\": [\n          { \"@type\": \"ListItem\", \"position\": 1, \"name\": \"Роман Галанюк\", \"item\": \"https://romangalaniuk.com/uk/\" },\n          { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"Пошук за сумісністю\", \"item\": \"https://romangalaniuk.com/uk/services/shopify-fitment-search/\" }\n        ]\n      },\n      {\n        \"@type\": \"Service\",\n        \"@id\": \"https://romangalaniuk.com/uk/services/shopify-fitment-search/#service\",\n        \"name\": \"Пошук за сумісністю в Shopify\",\n        \"serviceType\": \"Пошук за сумісністю в Shopify\",\n        \"description\": \"Найняти Shopify-розробника для пошуку за сумісністю за моделлю авто або за брендом і моделлю деталі. Дивіться Carvion Auto і UDC Parts.\",\n        \"url\": \"https://romangalaniuk.com/uk/services/shopify-fitment-search/\",\n        \"provider\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n        \"areaServed\": \"ЄС і США\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/services/shopify-fitment-search/",
+  "nav": "services",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

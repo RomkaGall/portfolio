@@ -1,0 +1,38 @@
+<main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/notes/">Notes</a> · Configurators</p>
+  <h1>Do you need an app for a Shopify product configurator?</h1>
+  <p class="article-meta">By <a href="/about/">Roman Galaniuk</a> · Published <time datetime="2026-12-21">21 December 2026</time> · Updated <time datetime="2026-12-21">21 December 2026</time></p>
+  <div class="prose">
+     <section>
+       <p>Not always. An app is enough when it can show the choices, hide the combinations the store should prevent, and put the selection in the cart. A theme configurator is the other path: the option rules and the preview live in the theme. I have used both. On <a class="inline-link" href="/work/evamats/">Evamats</a>, no app covered the rules, so I built the configurator in the theme. On <a class="inline-link" href="/work/bright-and-shiny/">Bright&amp;Shiny</a>, I set up the configurator with an app.</p>
+       <p>Check what the buyer needs to choose and what the order needs to record. Then see whether the app covers both.</p>
+     </section>
+     <section>
+       <h2>What Evamats needed the buyer to choose</h2>
+       <p>Evamats sells EVA car mats in Poland. Buyers needed to choose a car model, mat type, color, and edging, and see the mat before adding it to the cart. No app covered the rules for those choices. I built a custom Shopify theme and put the configurator in the theme. The option logic lived in the theme because the available apps did not cover it.</p>
+       <p>The same configurator was reused for the same client on <a class="inline-link" href="/work/carvion-auto/">Carvion Auto</a>. That store still needed car-model search and the mat configurator after the new theme from Figma. The buying flow stayed: find the car, configure the mat, then add it to the cart.</p>
+     </section>
+     <section>
+       <h2>When an app was enough</h2>
+       <p>Bright&amp;Shiny is the published app example. I set up a configurator with an app, and I also made an order printout for production. The case does not claim that every configurator should be an app. It shows that an app can be the right tool when it covers the store’s choices.</p>
+       <p>If you already use a configurator app, start there. Check what it covers before deciding that the theme needs a new configurator. Replacing a working app is a separate decision from adding a preview the app does not show.</p>
+     </section>
+     <section>
+       <h2>A customizer is not always a visual configurator</h2>
+       <p>On <a class="inline-link" href="/work/alia-lingerie/">Alia Lingerie</a>, the WooCommerce product customizer did not transfer to Shopify. I rebuilt the customizer in the theme so buyers could still configure products on the page. That work kept the buying step. It is not the same published result as the Evamats preview, where the buyer sees the mat before the cart.</p>
+       <p>Write down the step the store must keep. “Configure a product” can mean option rules, a preview, a cart line, or all three. The app check and the theme check both start from that list.</p>
+     </section>
+     <section>
+       <h2>How to decide before building</h2>
+       <ul>
+         <li>List what the buyer can choose, and which choices depend on earlier ones.</li>
+         <li>Give one valid combination and one combination the store should prevent.</li>
+         <li>Decide what the preview must show, and when it must update.</li>
+         <li>Decide which selections must appear in the cart and on the order.</li>
+         <li>Check the current app against those rules. Keep it if it covers the agreed choices, preview, and order details. If it doesn’t, scope what needs to change and whether to build the configurator in the theme.</li>
+       </ul>
+       <p>A fitment search finds a compatible product; a configurator lets the buyer choose what to order. Carvion Auto uses both: the shopper searches by car model and then configures the mat using the in-theme configurator I first built for Evamats. The Evamats case shows which options the buyer chooses and what the preview shows before adding to cart.</p>
+       <p><a class="inline-link" href="/work/evamats/">Evamats case</a> · <a class="inline-link" href="/work/bright-and-shiny/">Bright&amp;Shiny case</a> · <a class="inline-link" href="/services/shopify-product-configurator/">Custom Shopify product configurator development</a></p>
+     </section>
+     {{form}}</div>
+</div></main>

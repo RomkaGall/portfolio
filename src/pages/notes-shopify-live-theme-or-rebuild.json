@@ -1,0 +1,39 @@
+{
+  "id": "notes-shopify-live-theme-or-rebuild",
+  "langs": {
+    "de": {
+      "title": "Laufendes Shopify-Theme bearbeiten oder neu aufbauen? | Roman Galaniuk",
+      "description": "Wann ein laufender Shopify-Shop Abschnitt-Änderungen braucht und wann ein neues Theme aus Figma. Beispiele: Gala, Carvion Auto und Gloves in a Bottle.",
+      "ogType": "article",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Article\",\n    \"headline\": \"Wann ein laufendes Shopify-Theme bearbeiten, und wann neu aufbauen\",\n    \"description\": \"Wann ein laufender Shopify-Shop Abschnitt-Änderungen braucht und wann ein neues Theme aus Figma. Beispiele: Gala, Carvion Auto und Gloves in a Bottle.\",\n    \"datePublished\": \"2026-12-24\",\n    \"dateModified\": \"2026-12-24\",\n    \"author\": { \"@type\": \"Person\", \"@id\": \"https://romangalaniuk.com/#roman\", \"name\": \"Roman Galaniuk\", \"url\": \"https://romangalaniuk.com/de/about/\" },\n    \"publisher\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n    \"mainEntityOfPage\": \"https://romangalaniuk.com/de/notes/shopify-live-theme-or-rebuild/\",\n    \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n    \"inLanguage\": \"de\"\n  }"
+    },
+    "en": {
+      "title": "Edit a Live Shopify Theme or Rebuild It? | Roman Galaniuk",
+      "description": "When a live Shopify store needs section edits, and when it needs a new theme from Figma. Examples: Gala, Carvion Auto, and Gloves in a Bottle.",
+      "ogType": "article",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify developer",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Article\",\n    \"headline\": \"When to edit a live Shopify theme, and when to rebuild it\",\n    \"description\": \"When a live Shopify store needs section edits, and when it needs a new theme from Figma. Examples: Gala, Carvion Auto, and Gloves in a Bottle.\",\n    \"datePublished\": \"2026-12-24\",\n    \"dateModified\": \"2026-12-24\",\n    \"author\": { \"@type\": \"Person\", \"@id\": \"https://romangalaniuk.com/#roman\", \"name\": \"Roman Galaniuk\", \"url\": \"https://romangalaniuk.com/about/\" },\n    \"publisher\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n    \"mainEntityOfPage\": \"https://romangalaniuk.com/notes/shopify-live-theme-or-rebuild/\",\n    \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n    \"inLanguage\": \"en\"\n  }"
+    },
+    "uk": {
+      "title": "Редагувати живу тему Shopify чи зібрати її заново? | Роман Галанюк",
+      "description": "Коли живому магазину Shopify потрібні правки секцій, а коли нова тема з Figma. Приклади: Gala, Carvion Auto і Gloves in a Bottle.",
+      "ogType": "article",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Роман Галанюк, Shopify-розробник",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Article\",\n    \"headline\": \"Коли редагувати живу тему Shopify, а коли зібрати її заново\",\n    \"description\": \"Коли живому магазину Shopify потрібні правки секцій, а коли нова тема з Figma. Приклади: Gala, Carvion Auto і Gloves in a Bottle.\",\n    \"datePublished\": \"2026-12-24\",\n    \"dateModified\": \"2026-12-24\",\n    \"author\": { \"@type\": \"Person\", \"@id\": \"https://romangalaniuk.com/#roman\", \"name\": \"Роман Галанюк\", \"url\": \"https://romangalaniuk.com/uk/about/\" },\n    \"publisher\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n    \"mainEntityOfPage\": \"https://romangalaniuk.com/uk/notes/shopify-live-theme-or-rebuild/\",\n    \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n    \"inLanguage\": \"uk\"\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/notes/shopify-live-theme-or-rebuild/",
+  "nav": "notes",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

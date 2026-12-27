@@ -1,0 +1,39 @@
+{
+  "id": "work-alaya-swim",
+  "langs": {
+    "de": {
+      "title": "Alaya Swim: Shopify-Theme-Unterstützung für mehr als 100 Varianten",
+      "description": "Ich habe Unterstützung für mehr als 100 Varianten gebaut und später das Theme von Alaya Swim für Shopifys native Optionen aktualisiert. Die Produktseite fordert Käufer zuerst zur Auswahl auf, und die Startseite zeigt die Instagram-App.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Arbeiten\",\n        \"item\": \"https://romangalaniuk.com/de/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Alaya Swim\",\n        \"item\": \"https://romangalaniuk.com/de/work/alaya-swim/\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "Alaya Swim: підтримка теми Shopify для 100+ варіантів",
+      "description": "Я зібрав підтримку понад 100 варіантів, а пізніше оновив тему Alaya Swim під рідні опції Shopify. Сторінка товару просить покупця спершу обрати опції, а головна показує застосунок Instagram.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Роман Галанюк, Shopify-розробник",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Роботи\",\n        \"item\": \"https://romangalaniuk.com/uk/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Alaya Swim\",\n        \"item\": \"https://romangalaniuk.com/uk/work/alaya-swim/\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "Alaya Swim: Shopify Theme Support for 100+ Variants",
+      "description": "I built support for more than 100 variants and later updated Alaya Swim’s theme to work with Shopify’s native options. The product page asks the shopper to choose options first, and the homepage shows the Instagram app.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify developer",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Work\",\n        \"item\": \"https://romangalaniuk.com/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Alaya Swim\",\n        \"item\": \"https://romangalaniuk.com/work/alaya-swim/\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/work/alaya-swim/",
+  "nav": "work",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

@@ -1,0 +1,39 @@
+{
+  "id": "work-elena-honch",
+  "langs": {
+    "de": {
+      "title": "Elena Honch: Shopify-Produktseiten-Konfigurator ohne App",
+      "description": "Ich habe für Elena Honch einen Konfigurator auf der Produktseite ohne App gebaut: Text, Textstil, Geschenkbox und Glückwunschbrief, plus Upsells mit 50 $ Rabatt von der Produktseite.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Arbeiten\",\n        \"item\": \"https://romangalaniuk.com/de/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Elena Honch\",\n        \"item\": \"https://romangalaniuk.com/de/work/elena-honch/\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "Elena Honch: конфігуратор на сторінці товару Shopify без застосунку",
+      "description": "Я зібрав конфігуратор на сторінці товару для Elena Honch без застосунку: текст, стиль тексту, подарункова коробка і вітальний лист, плюс апсели зі знижкою $50 зі сторінки товару.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Роман Галанюк, Shopify-розробник",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Роботи\",\n        \"item\": \"https://romangalaniuk.com/uk/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Elena Honch\",\n        \"item\": \"https://romangalaniuk.com/uk/work/elena-honch/\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "Elena Honch: Shopify Product-Page Configurator without an App",
+      "description": "I built a product-page configurator for Elena Honch without an app: text, text style, gift box, and a congratulatory letter, plus upsells with $50 off from the product page.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify developer",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Work\",\n        \"item\": \"https://romangalaniuk.com/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Elena Honch\",\n        \"item\": \"https://romangalaniuk.com/work/elena-honch/\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/work/elena-honch/",
+  "nav": "work",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

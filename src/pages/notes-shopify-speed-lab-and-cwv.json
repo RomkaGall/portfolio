@@ -1,0 +1,39 @@
+{
+  "id": "notes-shopify-speed-lab-and-cwv",
+  "langs": {
+    "de": {
+      "title": "PageSpeed-Laborwerte und Core Web Vitals auf Shopify | Roman Galaniuk",
+      "description": "Ein PageSpeed-Insights-Laborwert und Core-Web-Vitals-Felddaten sind unterschiedliche Messungen. Die Laborwerte von UDC Parts stiegen mobil von 40 auf 90 und auf dem Desktop von 65 auf 99.",
+      "ogType": "article",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Article\",\n    \"headline\": \"PageSpeed-Laborwerte und Core Web Vitals sind unterschiedliche Prüfungen\",\n    \"description\": \"Ein PageSpeed-Insights-Laborwert und Core-Web-Vitals-Felddaten sind unterschiedliche Messungen. Die Laborwerte von UDC Parts stiegen mobil von 40 auf 90 und auf dem Desktop von 65 auf 99.\",\n    \"datePublished\": \"2026-12-24\",\n    \"dateModified\": \"2026-12-24\",\n    \"author\": { \"@type\": \"Person\", \"@id\": \"https://romangalaniuk.com/#roman\", \"name\": \"Roman Galaniuk\", \"url\": \"https://romangalaniuk.com/de/about/\" },\n    \"publisher\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n    \"mainEntityOfPage\": \"https://romangalaniuk.com/de/notes/shopify-speed-lab-and-cwv/\",\n    \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n    \"inLanguage\": \"de\"\n  }"
+    },
+    "en": {
+      "title": "PageSpeed Lab Scores and Core Web Vitals on Shopify | Roman Galaniuk",
+      "description": "A PageSpeed Insights lab score and field Core Web Vitals are different measurements. UDC Parts lab scores went from 40 to 90 on mobile and 65 to 99 on desktop.",
+      "ogType": "article",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify developer",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Article\",\n    \"headline\": \"PageSpeed lab scores and Core Web Vitals are different checks\",\n    \"description\": \"A PageSpeed Insights lab score and field Core Web Vitals are different measurements. UDC Parts lab scores went from 40 to 90 on mobile and 65 to 99 on desktop.\",\n    \"datePublished\": \"2026-12-24\",\n    \"dateModified\": \"2026-12-24\",\n    \"author\": { \"@type\": \"Person\", \"@id\": \"https://romangalaniuk.com/#roman\", \"name\": \"Roman Galaniuk\", \"url\": \"https://romangalaniuk.com/about/\" },\n    \"publisher\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n    \"mainEntityOfPage\": \"https://romangalaniuk.com/notes/shopify-speed-lab-and-cwv/\",\n    \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n    \"inLanguage\": \"en\"\n  }"
+    },
+    "uk": {
+      "title": "Лабораторні оцінки PageSpeed і Core Web Vitals на Shopify | Роман Галанюк",
+      "description": "Лабораторна оцінка PageSpeed Insights і польові Core Web Vitals — різні вимірювання. Лабораторні оцінки UDC Parts зросли з 40 до 90 на мобільному і з 65 до 99 на десктопі.",
+      "ogType": "article",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Роман Галанюк, Shopify-розробник",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Article\",\n    \"headline\": \"Лабораторні оцінки PageSpeed і Core Web Vitals — різні перевірки\",\n    \"description\": \"Лабораторна оцінка PageSpeed Insights і польові Core Web Vitals — різні вимірювання. Лабораторні оцінки UDC Parts зросли з 40 до 90 на мобільному і з 65 до 99 на десктопі.\",\n    \"datePublished\": \"2026-12-24\",\n    \"dateModified\": \"2026-12-24\",\n    \"author\": { \"@type\": \"Person\", \"@id\": \"https://romangalaniuk.com/#roman\", \"name\": \"Роман Галанюк\", \"url\": \"https://romangalaniuk.com/uk/about/\" },\n    \"publisher\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n    \"mainEntityOfPage\": \"https://romangalaniuk.com/uk/notes/shopify-speed-lab-and-cwv/\",\n    \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n    \"inLanguage\": \"uk\"\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/notes/shopify-speed-lab-and-cwv/",
+  "nav": "notes",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

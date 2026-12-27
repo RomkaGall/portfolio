@@ -1,0 +1,39 @@
+{
+  "id": "work-gloves-in-a-bottle",
+  "langs": {
+    "de": {
+      "title": "Gloves in a Bottle: Shopify-Redesign mit Abonnements",
+      "description": "Ich habe die laufende Shopify-Storefront von Gloves in a Bottle aus Figma neu gestaltet, Appstle-Abonnements beibehalten und Paketvarianten für verschiedene Mengen eingerichtet.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Arbeiten\",\n        \"item\": \"https://romangalaniuk.com/de/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Gloves in a Bottle\",\n        \"item\": \"https://romangalaniuk.com/de/work/gloves-in-a-bottle/\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "Gloves in a Bottle: редизайн Shopify з підписками",
+      "description": "Я зробив редизайн живої вітрини Gloves in a Bottle на Shopify з Figma, лишив підписки Appstle і налаштував варіанти-набори з різною кількістю.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Роман Галанюк, Shopify-розробник",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Роботи\",\n        \"item\": \"https://romangalaniuk.com/uk/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Gloves in a Bottle\",\n        \"item\": \"https://romangalaniuk.com/uk/work/gloves-in-a-bottle/\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "Gloves in a Bottle: Shopify Redesign with Subscriptions",
+      "description": "I redesigned the live Gloves in a Bottle Shopify storefront from Figma, kept Appstle subscriptions, and set pack variants for different quantities.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify developer",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Work\",\n        \"item\": \"https://romangalaniuk.com/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Gloves in a Bottle\",\n        \"item\": \"https://romangalaniuk.com/work/gloves-in-a-bottle/\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/work/gloves-in-a-bottle/",
+  "nav": "work",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

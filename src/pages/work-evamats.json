@@ -1,0 +1,39 @@
+{
+  "id": "work-evamats",
+  "langs": {
+    "de": {
+      "title": "Evamats: Shopify-Automatten-Konfigurator im Theme",
+      "description": "Ich habe das Shopify-Theme von Evamats, die Fahrzeugsuche nach Marke, Modell und Baujahr sowie einen Matten-Konfigurator im Theme gebaut. Käufer wählen das Auto, dann die Matte und sehen sie vor dem Warenkorb.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/evamats.jpg",
+      "ogAlt": "Evamats Shopify-Konfigurator",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Arbeiten\",\n        \"item\": \"https://romangalaniuk.com/de/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Evamats\",\n        \"item\": \"https://romangalaniuk.com/de/work/evamats/\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "Evamats: конфігуратор автокилимків у темі Shopify",
+      "description": "Я зібрав тему Shopify для Evamats, пошук авто за брендом, моделлю і роком і конфігуратор килимка в темі. Покупець обирає авто, потім килимок і бачить його до кошика.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/evamats.jpg",
+      "ogAlt": "Конфігуратор Evamats на Shopify",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Роботи\",\n        \"item\": \"https://romangalaniuk.com/uk/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Evamats\",\n        \"item\": \"https://romangalaniuk.com/uk/work/evamats/\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "Evamats: Shopify Car Mat Configurator in the Theme",
+      "description": "I built Evamats’ Shopify theme, car search by brand, model, and year, and an in-theme mat configurator. Shoppers choose the car, then the mat, and see it before the cart.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/evamats.jpg",
+      "ogAlt": "Evamats Shopify configurator",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Work\",\n        \"item\": \"https://romangalaniuk.com/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Evamats\",\n        \"item\": \"https://romangalaniuk.com/work/evamats/\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/work/evamats/",
+  "nav": "work",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

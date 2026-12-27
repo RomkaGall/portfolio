@@ -1,0 +1,39 @@
+{
+  "id": "work-clixo",
+  "langs": {
+    "de": {
+      "title": "Clixo: Shopify-Storefront-Abschnitte aus Figma",
+      "description": "Ich habe die zugewiesenen Shopify-Storefront-Abschnitte von Clixo aus Figma umgesetzt, einschließlich Startseite, Produktseiten und eines separaten Bereichs für Clixo Classroom im selben Shop.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Arbeiten\",\n        \"item\": \"https://romangalaniuk.com/de/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Clixo\",\n        \"item\": \"https://romangalaniuk.com/de/work/clixo/\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "Clixo: секції вітрини Shopify з Figma",
+      "description": "Я зібрав призначені секції вітрини Clixo з Figma, зокрема головну, сторінки товарів і окрему секцію Clixo Classroom у тому самому магазині.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Роман Галанюк, Shopify-розробник",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Роботи\",\n        \"item\": \"https://romangalaniuk.com/uk/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Clixo\",\n        \"item\": \"https://romangalaniuk.com/uk/work/clixo/\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "Clixo: Shopify Storefront Sections from Figma",
+      "description": "I built Clixo’s assigned Shopify storefront sections from Figma, including the homepage, product pages, and a separate Clixo Classroom section inside the same store.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify developer",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Work\",\n        \"item\": \"https://romangalaniuk.com/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Clixo\",\n        \"item\": \"https://romangalaniuk.com/work/clixo/\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/work/clixo/",
+  "nav": "work",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

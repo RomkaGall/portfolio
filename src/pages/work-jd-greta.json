@@ -1,0 +1,39 @@
+{
+  "id": "work-jd-greta",
+  "langs": {
+    "de": {
+      "title": "JD Greta: Shopify-Shop auf einem kostenpflichtigen Theme einrichten",
+      "description": "Ich habe JD Greta auf einem kostenpflichtigen Shopify-Theme aufgebaut, Produkte hochgeladen und einen großen Teil der Arbeit in Metafelder und Storefront-Filter gesteckt.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Arbeiten\",\n        \"item\": \"https://romangalaniuk.com/de/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"JD Greta\",\n        \"item\": \"https://romangalaniuk.com/de/work/jd-greta/\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "JD Greta: налаштування магазину Shopify на платній темі",
+      "description": "Я зібрав JD Greta на платній темі Shopify, завантажив товари і значну частину роботи витратив на заповнення метаполів і налаштування фільтрів вітрини.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Роман Галанюк, Shopify-розробник",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Роботи\",\n        \"item\": \"https://romangalaniuk.com/uk/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"JD Greta\",\n        \"item\": \"https://romangalaniuk.com/uk/work/jd-greta/\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "JD Greta: Shopify Store Setup on a Paid Theme",
+      "description": "I built JD Greta on a paid Shopify theme, uploaded products, and spent a lot of the work filling metafields and setting up storefront filters.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify developer",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Work\",\n        \"item\": \"https://romangalaniuk.com/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"JD Greta\",\n        \"item\": \"https://romangalaniuk.com/work/jd-greta/\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/work/jd-greta/",
+  "nav": "work",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

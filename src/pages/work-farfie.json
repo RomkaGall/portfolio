@@ -1,0 +1,16 @@
+{
+  "id": "work-farfie",
+  "langs": {
+    "de": {
+      "file": "de/work/farfie/index.html"
+    },
+    "uk": {
+      "file": "uk/work/farfie/index.html"
+    },
+    "en": {
+      "file": "work/farfie/index.html"
+    }
+  },
+  "kind": "redirect",
+  "slug": "work/farfie/"
+}

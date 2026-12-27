@@ -1,0 +1,39 @@
+{
+  "id": "work-alia-lingerie",
+  "langs": {
+    "de": {
+      "title": "Alia Lingerie: Migration von WooCommerce zu Shopify",
+      "description": "Ich habe Alia Lingerie auf Shopify umgezogen und die Produktoptionen neu gebaut: ein Set oder ein Teil eines Sets, Größen, Maßanfertigung, Dessous-Personalisierung und ein Größenrechner.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Arbeiten\",\n        \"item\": \"https://romangalaniuk.com/de/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Alia Lingerie\",\n        \"item\": \"https://romangalaniuk.com/de/work/alia-lingerie/\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "Alia Lingerie: перенесення з WooCommerce на Shopify",
+      "description": "Я переніс Alia Lingerie на Shopify і зібрав опції товару наново: комплект або його частина, розміри, пошив за мірками, персоналізація білизни і калькулятор розміру.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Роман Галанюк, Shopify-розробник",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Роботи\",\n        \"item\": \"https://romangalaniuk.com/uk/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Alia Lingerie\",\n        \"item\": \"https://romangalaniuk.com/uk/work/alia-lingerie/\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "Alia Lingerie: WooCommerce to Shopify Migration",
+      "description": "I moved Alia Lingerie to Shopify and rebuilt the product options: a set or part of a set, sizes, made to measure, lingerie personalization, and a size calculator.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify developer",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Work\",\n        \"item\": \"https://romangalaniuk.com/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Alia Lingerie\",\n        \"item\": \"https://romangalaniuk.com/work/alia-lingerie/\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/work/alia-lingerie/",
+  "nav": "work",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

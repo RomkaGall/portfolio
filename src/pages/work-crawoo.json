@@ -1,0 +1,16 @@
+{
+  "id": "work-crawoo",
+  "langs": {
+    "de": {
+      "file": "de/work/crawoo/index.html"
+    },
+    "uk": {
+      "file": "uk/work/crawoo/index.html"
+    },
+    "en": {
+      "file": "work/crawoo/index.html"
+    }
+  },
+  "kind": "redirect",
+  "slug": "work/crawoo/"
+}

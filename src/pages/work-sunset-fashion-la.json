@@ -1,0 +1,39 @@
+{
+  "id": "work-sunset-fashion-la",
+  "langs": {
+    "de": {
+      "title": "SunsetFashionLA: Shopify-Build und SEO-Umsetzung",
+      "description": "Ich habe SunsetFashionLA von Grund auf auf einem bezahlten Shopify-Theme aufgebaut und Blog-SEO-Funktionen ergänzt: Inhaltsverzeichnis aus h2-Überschriften, Top posts, Artikelbewertungen und eine Autorenseite.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Arbeiten\",\n        \"item\": \"https://romangalaniuk.com/de/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"SunsetFashionLA\",\n        \"item\": \"https://romangalaniuk.com/de/work/sunset-fashion-la/\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "SunsetFashionLA: збірка Shopify і впровадження SEO",
+      "description": "Зібрав SunsetFashionLA з нуля на платній темі Shopify і додав SEO-функції блогу: зміст зі заголовків h2, Top posts, оцінки статей і сторінку автора.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Роман Галанюк, Shopify-розробник",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Роботи\",\n        \"item\": \"https://romangalaniuk.com/uk/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"SunsetFashionLA\",\n        \"item\": \"https://romangalaniuk.com/uk/work/sunset-fashion-la/\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "SunsetFashionLA: Shopify Build and SEO Implementation",
+      "description": "I built SunsetFashionLA from scratch on a paid Shopify theme and added blog SEO features: a table of contents from h2 headings, Top posts, article ratings, and an author page.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify developer",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Work\",\n        \"item\": \"https://romangalaniuk.com/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"SunsetFashionLA\",\n        \"item\": \"https://romangalaniuk.com/work/sunset-fashion-la/\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/work/sunset-fashion-la/",
+  "nav": "work",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

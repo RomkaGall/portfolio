@@ -1,0 +1,39 @@
+{
+  "id": "services-shopify-product-configurator",
+  "langs": {
+    "de": {
+      "title": "Shopify-Entwickler für einen Produktkonfigurator beauftragen | Roman Galaniuk",
+      "description": "Beauftragen Sie einen Shopify-Entwickler für einen Produktkonfigurator. Käufer wählen Optionen und sehen das Ergebnis vor dem Warenkorb. Evamats ist der veröffentlichte Fall.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/configurator.jpg",
+      "ogAlt": "Shopify-Produktkonfigurator",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"BreadcrumbList\",\n        \"@id\": \"https://romangalaniuk.com/de/services/shopify-product-configurator/#breadcrumb\",\n        \"itemListElement\": [\n          { \"@type\": \"ListItem\", \"position\": 1, \"name\": \"Roman Galaniuk\", \"item\": \"https://romangalaniuk.com/de/\" },\n          { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"Produktkonfigurator\", \"item\": \"https://romangalaniuk.com/de/services/shopify-product-configurator/\" }\n        ]\n      },\n      {\n        \"@type\": \"Service\",\n        \"@id\": \"https://romangalaniuk.com/de/services/shopify-product-configurator/#service\",\n        \"name\": \"Shopify-Produktkonfigurator\",\n        \"serviceType\": \"Entwicklung von Shopify-Produktkonfiguratoren\",\n        \"description\": \"Beauftragen Sie einen Shopify-Entwickler für einen Produktkonfigurator. Käufer wählen Optionen und sehen das Ergebnis vor dem Warenkorb. Evamats ist der veröffentlichte Fall.\",\n        \"url\": \"https://romangalaniuk.com/de/services/shopify-product-configurator/\",\n        \"provider\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n        \"areaServed\": \"EU und USA\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "Hire a Shopify Developer for a Product Configurator | Roman Galaniuk",
+      "description": "Hire a Shopify developer for a product configurator. Shoppers choose options and see the result before the cart. Evamats is the published case.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/configurator.jpg",
+      "ogAlt": "Shopify product configurator",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"BreadcrumbList\",\n        \"@id\": \"https://romangalaniuk.com/services/shopify-product-configurator/#breadcrumb\",\n        \"itemListElement\": [\n          { \"@type\": \"ListItem\", \"position\": 1, \"name\": \"Roman Galaniuk\", \"item\": \"https://romangalaniuk.com/\" },\n          { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"Product configurator\", \"item\": \"https://romangalaniuk.com/services/shopify-product-configurator/\" }\n        ]\n      },\n      {\n        \"@type\": \"Service\",\n        \"@id\": \"https://romangalaniuk.com/services/shopify-product-configurator/#service\",\n        \"name\": \"Shopify product configurator\",\n        \"serviceType\": \"Shopify product configurator development\",\n        \"description\": \"Hire a Shopify developer for a product configurator. Shoppers choose options and see the result before the cart. Evamats is the published case.\",\n        \"url\": \"https://romangalaniuk.com/services/shopify-product-configurator/\",\n        \"provider\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n        \"areaServed\": \"EU and US\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "Shopify-розробник для конфігуратора товару | Роман Галанюк",
+      "description": "Shopify-розробник для конфігуратора товару. Покупець обирає опції і бачить результат до кошика. Опублікований кейс — Evamats.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/configurator.jpg",
+      "ogAlt": "Конфігуратор товару в Shopify",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"BreadcrumbList\",\n        \"@id\": \"https://romangalaniuk.com/uk/services/shopify-product-configurator/#breadcrumb\",\n        \"itemListElement\": [\n          { \"@type\": \"ListItem\", \"position\": 1, \"name\": \"Роман Галанюк\", \"item\": \"https://romangalaniuk.com/uk/\" },\n          { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"Конфігуратор товару\", \"item\": \"https://romangalaniuk.com/uk/services/shopify-product-configurator/\" }\n        ]\n      },\n      {\n        \"@type\": \"Service\",\n        \"@id\": \"https://romangalaniuk.com/uk/services/shopify-product-configurator/#service\",\n        \"name\": \"Конфігуратор товару в Shopify\",\n        \"serviceType\": \"Розробка конфігуратора товару в Shopify\",\n        \"description\": \"Shopify-розробник для конфігуратора товару. Покупець обирає опції і бачить результат до кошика. Опублікований кейс — Evamats.\",\n        \"url\": \"https://romangalaniuk.com/uk/services/shopify-product-configurator/\",\n        \"provider\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n        \"areaServed\": \"EU and US\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/services/shopify-product-configurator/",
+  "nav": "services",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

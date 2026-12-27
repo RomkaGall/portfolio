@@ -201,8 +201,7 @@ h3 {
     color: var(--muted);
 }
 
-.contact-email a,
-.email-copy {
+.contact-email a {
     appearance: none;
     border: 0;
     padding: 0;
@@ -1466,8 +1465,7 @@ html.motion.is-ready .portrait-frame.is-float {
     color: var(--muted);
 }
 
-.footer-inner a,
-.footer-inner .email-copy {
+.footer-inner a {
     color: var(--ink);
 }
 

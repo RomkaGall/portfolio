@@ -1,0 +1,39 @@
+{
+  "id": "services-shopify-theme-customization",
+  "langs": {
+    "de": {
+      "title": "Shopify-Entwickler für Anpassungen am laufenden Theme beauftragen | Roman Galaniuk",
+      "description": "Beauftragen Sie einen Shopify-Entwickler für Änderungen an einem laufenden Theme: einen Abschnitt, eine Produktseiten-Funktion oder vorhandenen Code. Der Shop muss nicht neu aufgebaut werden.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/theme.jpg",
+      "ogAlt": "Anpassung des Shopify-Themes",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"BreadcrumbList\",\n        \"@id\": \"https://romangalaniuk.com/de/services/shopify-theme-customization/#breadcrumb\",\n        \"itemListElement\": [\n          { \"@type\": \"ListItem\", \"position\": 1, \"name\": \"Roman Galaniuk\", \"item\": \"https://romangalaniuk.com/de/\" },\n          { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"Anpassung des Shopify-Themes\", \"item\": \"https://romangalaniuk.com/de/services/shopify-theme-customization/\" }\n        ]\n      },\n      {\n        \"@type\": \"Service\",\n        \"@id\": \"https://romangalaniuk.com/de/services/shopify-theme-customization/#service\",\n        \"name\": \"Anpassung des Shopify-Themes\",\n        \"serviceType\": \"Anpassung des Shopify-Themes\",\n        \"description\": \"Beauftragen Sie einen Shopify-Entwickler für Änderungen an einem laufenden Theme: einen Abschnitt, eine Produktseiten-Funktion oder vorhandenen Code. Der Shop muss nicht neu aufgebaut werden.\",\n        \"url\": \"https://romangalaniuk.com/de/services/shopify-theme-customization/\",\n        \"provider\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n        \"areaServed\": \"EU und USA\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "Hire a Shopify Developer to Edit a Live Theme | Roman Galaniuk",
+      "description": "Hire a Shopify developer to change a live theme: a section, a product-page feature, or existing code. The store does not have to be rebuilt.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/theme.jpg",
+      "ogAlt": "Shopify theme customization",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"BreadcrumbList\",\n        \"@id\": \"https://romangalaniuk.com/services/shopify-theme-customization/#breadcrumb\",\n        \"itemListElement\": [\n          { \"@type\": \"ListItem\", \"position\": 1, \"name\": \"Roman Galaniuk\", \"item\": \"https://romangalaniuk.com/\" },\n          { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"Shopify theme customization\", \"item\": \"https://romangalaniuk.com/services/shopify-theme-customization/\" }\n        ]\n      },\n      {\n        \"@type\": \"Service\",\n        \"@id\": \"https://romangalaniuk.com/services/shopify-theme-customization/#service\",\n        \"name\": \"Shopify theme customization\",\n        \"serviceType\": \"Shopify theme customization\",\n        \"description\": \"Hire a Shopify developer to change a live theme: a section, a product-page feature, or existing code. The store does not have to be rebuilt.\",\n        \"url\": \"https://romangalaniuk.com/services/shopify-theme-customization/\",\n        \"provider\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n        \"areaServed\": \"EU and US\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "Shopify-розробник для правок живої теми | Роман Галанюк",
+      "description": "Shopify-розробник, щоб змінити живу тему: секцію, функцію на сторінці товару або наявний код. Магазин не обов’язково збирати наново.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/theme.jpg",
+      "ogAlt": "Доопрацювання теми Shopify",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"BreadcrumbList\",\n        \"@id\": \"https://romangalaniuk.com/uk/services/shopify-theme-customization/#breadcrumb\",\n        \"itemListElement\": [\n          { \"@type\": \"ListItem\", \"position\": 1, \"name\": \"Роман Галанюк\", \"item\": \"https://romangalaniuk.com/uk/\" },\n          { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"Доопрацювання теми Shopify\", \"item\": \"https://romangalaniuk.com/uk/services/shopify-theme-customization/\" }\n        ]\n      },\n      {\n        \"@type\": \"Service\",\n        \"@id\": \"https://romangalaniuk.com/uk/services/shopify-theme-customization/#service\",\n        \"name\": \"Доопрацювання теми Shopify\",\n        \"serviceType\": \"Доопрацювання теми Shopify\",\n        \"description\": \"Shopify-розробник, щоб змінити живу тему: секцію, функцію на сторінці товару або наявний код. Магазин не обов’язково збирати наново.\",\n        \"url\": \"https://romangalaniuk.com/uk/services/shopify-theme-customization/\",\n        \"provider\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n        \"areaServed\": \"EU and US\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/services/shopify-theme-customization/",
+  "nav": "services",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

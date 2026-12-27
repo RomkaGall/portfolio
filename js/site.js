@@ -8,83 +8,45 @@
         window.gtag("event", name, params || {});
     }
 
-    function copyText(value) {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-            return navigator.clipboard.writeText(value);
-        }
-        return new Promise(function (resolve, reject) {
-            var area = document.createElement("textarea");
-            area.value = value;
-            area.setAttribute("readonly", "");
-            area.style.position = "fixed";
-            area.style.left = "-9999px";
-            document.body.appendChild(area);
-            area.select();
-            try {
-                document.execCommand("copy") ? resolve() : reject();
-            } catch (error) {
-                reject(error);
-            }
-            document.body.removeChild(area);
-        });
-    }
-
     var copyByLang = {
-        en: {
-            copied: "Copied",
-            sending: "Sending…",
-            sent: "Sent. I’ll reply within 24 hours.",
-            failed: "The form did not send. Write to ",
-            notLive: "Not live yet",
-            studioSubject: "Studio brief",
-            storeSubject: "Store analysis request",
-            openMenu: "Open menu",
-            closeMenu: "Close menu",
-            subjectTag: " (EN)",
-            zoomImage: "Enlarge screenshot"
+        "en": {
+            "sending": "Sending…",
+            "sent": "Sent. I’ll reply within 24 hours.",
+            "failed": "The form did not send. Write to ",
+            "notLive": "Not live yet",
+            "studioSubject": "Studio brief",
+            "storeSubject": "Store analysis request",
+            "subjectTag": " (EN)",
+            "zoomImage": "Enlarge screenshot",
+            "openMenu": "Open menu",
+            "closeMenu": "Close menu"
         },
-        uk: {
-            copied: "Скопійовано",
-            sending: "Надсилаю…",
-            sent: "Надіслано. Відповім протягом 24 годин.",
-            failed: "Форма не надіслалась. Напишіть на ",
-            notLive: "Ще не запущено",
-            studioSubject: "Бриф від студії",
-            storeSubject: "Запит на розбір магазину",
-            openMenu: "Відкрити меню",
-            closeMenu: "Закрити меню",
-            subjectTag: " (UK)",
-            zoomImage: "Збільшити знімок"
+        "uk": {
+            "sending": "Надсилаю…",
+            "sent": "Надіслано. Відповім протягом 24 годин.",
+            "failed": "Форма не надіслалась. Напишіть на ",
+            "notLive": "Ще не запущено",
+            "studioSubject": "Бриф від студії",
+            "storeSubject": "Запит на розбір магазину",
+            "subjectTag": " (UK)",
+            "zoomImage": "Збільшити знімок",
+            "openMenu": "Відкрити меню",
+            "closeMenu": "Закрити меню"
         },
-        de: {
-            copied: "Kopiert",
-            sending: "Sende…",
-            sent: "Gesendet. Ich antworte innerhalb von 24 Stunden.",
-            failed: "Das Formular wurde nicht gesendet. Schreiben Sie an ",
-            notLive: "Noch nicht live",
-            studioSubject: "Studio-Briefing",
-            storeSubject: "Anfrage zur Shop-Analyse",
-            openMenu: "Menü öffnen",
-            closeMenu: "Menü schließen",
-            subjectTag: " (DE)",
-            zoomImage: "Screenshot vergrößern"
+        "de": {
+            "sending": "Sende…",
+            "sent": "Gesendet. Ich antworte innerhalb von 24 Stunden.",
+            "failed": "Das Formular wurde nicht gesendet. Schreiben Sie an ",
+            "notLive": "Noch nicht live",
+            "studioSubject": "Studio-Briefing",
+            "storeSubject": "Anfrage zur Shop-Analyse",
+            "subjectTag": " (DE)",
+            "zoomImage": "Screenshot vergrößern",
+            "openMenu": "Menü öffnen",
+            "closeMenu": "Menü schließen"
         }
     };
     var copy = copyByLang[lang];
-
-    document.querySelectorAll(".email-copy").forEach(function (button) {
-        button.addEventListener("click", function () {
-            track("contact_intent", { method: "copy", lang: lang });
-            copyText(emailAddress).then(function () {
-                var original = button.getAttribute("data-label") || button.textContent;
-                button.setAttribute("data-label", original);
-                button.textContent = copy.copied;
-                window.setTimeout(function () {
-                    button.textContent = original;
-                }, 1600);
-            });
-        });
-    });
 
     document.addEventListener("click", function (event) {
         var mailto = event.target.closest('a[href^="mailto:"]');
@@ -187,23 +149,95 @@
     });
 
     var workMenuCopy = {
-        en: [
-            { slug: "evamats", name: "Evamats", text: "Theme and in-theme configurator. Buyers choose the car and see the mat before the cart.", image: "/images/stores/evamats.webp", alt: "Evamats Shopify storefront homepage" },
-            { slug: "vector-ebike", name: "Vector Ebike", text: "Store built from scratch for a German electric motorcycle seller.", image: "/images/stores/vector.webp", alt: "Vector Ebike Shopify storefront homepage" },
-            { slug: "udc-parts", name: "UDC Parts", text: "Store from Figma, with search by part brand and model.", image: "/images/stores/udc.webp", alt: "UDC Parts Shopify storefront homepage" },
-            { slug: "carvion-auto", name: "Carvion Auto", text: "Theme from Figma, configurator, and six EU country domains.", image: "/images/stores/carvion.webp", alt: "Carvion Auto Shopify storefront homepage" }
+        "en": [
+            {
+                "slug": "evamats",
+                "name": "Evamats",
+                "text": "Theme and in-theme configurator. Buyers choose the car and see the mat before the cart.",
+                "image": "/images/stores/evamats.webp",
+                "alt": "Evamats Shopify storefront homepage"
+            },
+            {
+                "slug": "vector-ebike",
+                "name": "Vector Ebike",
+                "text": "Store built from scratch for a German electric motorcycle seller.",
+                "image": "/images/stores/vector.webp",
+                "alt": "Vector Ebike Shopify storefront homepage"
+            },
+            {
+                "slug": "udc-parts",
+                "name": "UDC Parts",
+                "text": "Store from Figma, with search by part brand and model.",
+                "image": "/images/stores/udc.webp",
+                "alt": "UDC Parts Shopify storefront homepage"
+            },
+            {
+                "slug": "carvion-auto",
+                "name": "Carvion Auto",
+                "text": "Theme from Figma, configurator, and six EU country domains.",
+                "image": "/images/stores/carvion.webp",
+                "alt": "Carvion Auto Shopify storefront homepage"
+            }
         ],
-        uk: [
-            { slug: "evamats", name: "Evamats", text: "Тема і конфігуратор у ній. Покупець обирає авто і бачить килимок до кошика.", image: "/images/stores/evamats.webp", alt: "Головна вітрини Evamats на Shopify" },
-            { slug: "vector-ebike", name: "Vector Ebike", text: "Магазин з нуля для німецького продавця електромотоциклів.", image: "/images/stores/vector.webp", alt: "Головна вітрини Vector Ebike на Shopify" },
-            { slug: "udc-parts", name: "UDC Parts", text: "Магазин за Figma з пошуком за брендом і моделлю деталі.", image: "/images/stores/udc.webp", alt: "Головна вітрини UDC Parts на Shopify" },
-            { slug: "carvion-auto", name: "Carvion Auto", text: "Тема з Figma, конфігуратор і шість доменів країн ЄС.", image: "/images/stores/carvion.webp", alt: "Головна вітрини Carvion Auto на Shopify" }
+        "uk": [
+            {
+                "slug": "evamats",
+                "name": "Evamats",
+                "text": "Тема і конфігуратор у ній. Покупець обирає авто і бачить килимок до кошика.",
+                "image": "/images/stores/evamats.webp",
+                "alt": "Головна вітрини Evamats на Shopify"
+            },
+            {
+                "slug": "vector-ebike",
+                "name": "Vector Ebike",
+                "text": "Магазин з нуля для німецького продавця електромотоциклів.",
+                "image": "/images/stores/vector.webp",
+                "alt": "Головна вітрини Vector Ebike на Shopify"
+            },
+            {
+                "slug": "udc-parts",
+                "name": "UDC Parts",
+                "text": "Магазин за Figma з пошуком за брендом і моделлю деталі.",
+                "image": "/images/stores/udc.webp",
+                "alt": "Головна вітрини UDC Parts на Shopify"
+            },
+            {
+                "slug": "carvion-auto",
+                "name": "Carvion Auto",
+                "text": "Тема з Figma, конфігуратор і шість доменів країн ЄС.",
+                "image": "/images/stores/carvion.webp",
+                "alt": "Головна вітрини Carvion Auto на Shopify"
+            }
         ],
-        de: [
-            { slug: "evamats", name: "Evamats", text: "Theme und Konfigurator im Theme. Käufer wählen das Auto und sehen die Matte vor dem Warenkorb.", image: "/images/stores/evamats.webp", alt: "Evamats Shopify-Storefront-Startseite" },
-            { slug: "vector-ebike", name: "Vector Ebike", text: "Shop von Grund auf für einen deutschen Verkäufer von Elektromotorrädern.", image: "/images/stores/vector.webp", alt: "Vector Ebike Shopify-Storefront-Startseite" },
-            { slug: "udc-parts", name: "UDC Parts", text: "Shop aus Figma mit Suche nach Teilemarke und Modell.", image: "/images/stores/udc.webp", alt: "UDC Parts Shopify-Storefront-Startseite" },
-            { slug: "carvion-auto", name: "Carvion Auto", text: "Theme aus Figma, Konfigurator und sechs Länderdomains in der EU.", image: "/images/stores/carvion.webp", alt: "Carvion Auto Shopify-Storefront-Startseite" }
+        "de": [
+            {
+                "slug": "evamats",
+                "name": "Evamats",
+                "text": "Theme und Konfigurator im Theme. Käufer wählen das Auto und sehen die Matte vor dem Warenkorb.",
+                "image": "/images/stores/evamats.webp",
+                "alt": "Evamats Shopify-Storefront-Startseite"
+            },
+            {
+                "slug": "vector-ebike",
+                "name": "Vector Ebike",
+                "text": "Shop von Grund auf für einen deutschen Verkäufer von Elektromotorrädern.",
+                "image": "/images/stores/vector.webp",
+                "alt": "Vector Ebike Shopify-Storefront-Startseite"
+            },
+            {
+                "slug": "udc-parts",
+                "name": "UDC Parts",
+                "text": "Shop aus Figma mit Suche nach Teilemarke und Modell.",
+                "image": "/images/stores/udc.webp",
+                "alt": "UDC Parts Shopify-Storefront-Startseite"
+            },
+            {
+                "slug": "carvion-auto",
+                "name": "Carvion Auto",
+                "text": "Theme aus Figma, Konfigurator und sechs Länderdomains in der EU.",
+                "image": "/images/stores/carvion.webp",
+                "alt": "Carvion Auto Shopify-Storefront-Startseite"
+            }
         ]
     };
 

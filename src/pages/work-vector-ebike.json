@@ -1,0 +1,39 @@
+{
+  "id": "work-vector-ebike",
+  "langs": {
+    "de": {
+      "title": "Vector Ebike: Shopify-Katalog, Search Console und Generative AI | Roman Galaniuk",
+      "description": "Ich habe den Shopify-Shop und Katalog für Vector Ebike aufgebaut. Search-Console-Ergebnisse (Web) und Generative-AI-Funktionen: 1.023 Impressionen am 26. Mai und 2.348 am 13. Dezember.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/vector.jpg",
+      "ogAlt": "Vector Ebike Shopify-Shop",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Arbeiten\",\n        \"item\": \"https://romangalaniuk.com/de/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Vector Ebike\",\n        \"item\": \"https://romangalaniuk.com/de/work/vector-ebike/\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "Vector Ebike: кейс SEO і GEO на Shopify | Роман Галанюк",
+      "description": "Я зібрав магазин і каталог Vector Ebike на Shopify. Search Console, тип Web, плюс Generative AI features: 1,023 показів 26 травня і 2,348 13 грудня.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/vector.jpg",
+      "ogAlt": "Магазин Vector Ebike на Shopify",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Роботи\",\n        \"item\": \"https://romangalaniuk.com/uk/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Vector Ebike\",\n        \"item\": \"https://romangalaniuk.com/uk/work/vector-ebike/\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "Vector Ebike Shopify SEO and GEO Case | Roman Galaniuk",
+      "description": "I built Vector Ebike’s Shopify store and catalog. Search Console Web results, plus Generative AI features: 1,023 impressions on 26 May and 2,348 on 13 December.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/vector.jpg",
+      "ogAlt": "Vector Ebike Shopify store",
+      "lastmod": "2026-12-24",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Work\",\n        \"item\": \"https://romangalaniuk.com/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Vector Ebike\",\n        \"item\": \"https://romangalaniuk.com/work/vector-ebike/\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/work/vector-ebike/",
+  "nav": "work",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

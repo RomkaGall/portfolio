@@ -1,0 +1,51 @@
+<main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/notes/">Notes</a> · Technical SEO</p>
+  <h1>Shopify product page SEO checklist</h1>
+  <p class="article-meta">By <a href="/about/">Roman Galaniuk</a> · Published <time datetime="2026-12-19">19 December 2026</time> · Updated <time datetime="2026-12-21">21 December 2026</time></p>
+  <div class="prose">
+     <section>
+       <p>Open one product URL and check the items below before rewriting titles across the catalog. The published examples are <a class="inline-link" href="/work/vector-ebike/">Vector Ebike</a> and <a class="inline-link" href="/work/udc-parts/">UDC Parts</a>. On Vector Ebike I set the catalog structure, added JSON-LD, and wrote a meta title and description for every product. On UDC Parts the SEO work included JSON-LD, redirects, and meta templates.</p>
+       <p>This checklist is the page-level check. It does not replace a Search Console report, and a change in clicks does not show which item on this list made the difference.</p>
+     </section>
+     <section>
+       <h2>Start with the catalog, then the product URL</h2>
+       <p>Look at how products are grouped and where their pages sit in the store. Then open one product page. Check the visible product facts, the meta title, the meta description, and the structured data separately. A clear product title on the page does not prove that the search title, the canonical URL, or the JSON-LD match it.</p>
+       <p>On Vector Ebike, product, collection, and article texts were drafted with AI. Specs were checked against official documents, and the client checked the facts before publication. Metadata does not replace that product information.</p>
+     </section>
+     <section>
+       <h2>Duplicate URLs: /collections/x/products/y</h2>
+       <p>Shopify can serve the same product at <code>/products/product-name</code> and at <code>/collections/collection-name/products/product-name</code>. Open both paths for the same product. If the clean <code>/products/</code> address is the version you want indexed, check that the collection path points to it with a canonical tag. On the clean product URL, check that the canonical points back to itself.</p>
+       <p>Start with a product that belongs to more than one collection. If two paths each name themselves as canonical, check the theme and inspect the URLs in Google Search Console. A canonical tells Google which URL you prefer; it is not proof of which one Google selected.</p>
+     </section>
+     <section>
+       <h2>Canonical tags on filters and variants</h2>
+       <p>Open a filtered collection, for example <code>?filter.v.option.color=Black</code>, and a product variant URL with <code>?variant=</code> followed by its ID. These parameters keep a shopper’s selection in the URL. If you don’t intend to index the selection separately, check that the filtered collection points to the main collection and the variant points to the main product page.</p>
+       <p>Use the page title and description to spot URLs that may be serving the same content. Matching titles alone do not prove that both URLs are indexed. If you intentionally want a particular page indexed on its own, check its canonical and inspect the URL in Search Console rather than assuming a query parameter does or doesn’t make it indexable.</p>
+     </section>
+     <section>
+       <h2>JSON-LD for Product and Offer</h2>
+       <p>Structured data on a product page should describe the product a shopper can see. Check that the JSON-LD includes a <code>Product</code> and an <code>Offer</code>, and that the name, image, price, currency, and availability match the page.</p>
+       <p>A mismatch is a page problem, not a ranking theory. If the visible price is one amount and the Offer price is another, fix the source of that data before adding more markup. On Vector Ebike and UDC Parts, JSON-LD was part of the SEO work. The useful check is still the same: compare the markup with the product page in front of you.</p>
+     </section>
+     <section>
+       <h2>Hreflang when the store uses Markets or more than one language</h2>
+       <p>If the store serves more than one language or country, check hreflang on the product page. Each language or market URL should list the other versions, and those other versions should point back.</p>
+       <p><a class="inline-link" href="/work/carvion-auto/">Carvion Auto</a> uses one Shopify Markets store with a domain for each country: .de, .cz, .it, .es, .fr, and .lv. Vector Ebike runs in English, German, and nine more European languages. Those setups create more than one product URL. Hreflang is how a search engine can tell that the pages are versions of the same product, not unrelated duplicates. Confirm the tags on a live product URL. A Markets domain or a translated page does not prove the tags are present.</p>
+     </section>
+     <section>
+       <h2>Alt text on product images</h2>
+       <p>Open the product images and read the alt text. It should describe the product or the view in the image, such as the product name and the color, not a file name and not a repeated keyword list.</p>
+       <p>Check the first image and at least one variant image. A variant photo with empty or copied alt text is easy to miss if the review only looks at the product title.</p>
+     </section>
+     <section>
+       <h2>404s and old product URLs</h2>
+       <p>Check old URLs reported as not found in Search Console, and start with addresses that customers or other sites still link to. Open a sample. If a product moved or has a direct replacement, use a 301 redirect to the relevant page. If there is no relevant replacement and the product is gone for good, return a real 404. Don’t redirect unrelated products to the homepage or serve a page that says “not found” with a success status.</p>
+       <p>On UDC Parts, redirects were part of the SEO work. After a product URL change, open several old addresses and confirm both the redirect and the destination instead of assuming the previous mapping still fits.</p>
+     </section>
+     <section>
+       <h2>Keep the work and the measurement separate</h2>
+       <p>Record what you changed on the product page: the URL, the canonical tag, the JSON-LD field, the alt text, or the redirect. Keep the reporting window attached to the Search Console numbers.</p>
+       <p>The <a class="inline-link" href="/work/vector-ebike/">Vector Ebike case</a> records the work and the dated monthly figures. Those figures belong to that store and those dates. They are not a promise that another catalog will move by the same amount. If you need help implementing changes, see <a class="inline-link" href="/services/shopify-technical-seo/">Shopify technical SEO services</a>.</p>
+     </section>
+     {{form}}</div>
+</div></main>
