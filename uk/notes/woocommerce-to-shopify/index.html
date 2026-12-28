@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Чекліст міграції з WooCommerce на Shopify</title>
-  <meta name="description" content="Чекліст перенесення з WooCommerce на Shopify: товари, варіанти, зображення, клієнти, замовлення, паролі, купони, 301-редиректи, мета-теги і перевірка Search Console після запуску.">
+  <meta name="description" content="Чекліст міграції з WooCommerce на Shopify у три етапи: перед міграцією, день запуску і перші два тижні. Товари, клієнти, замовлення, паролі, купони, редиректи і Search Console.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://romangalaniuk.com/uk/notes/woocommerce-to-shopify/">
   <link rel="alternate" hreflang="en" href="https://romangalaniuk.com/notes/woocommerce-to-shopify/">
@@ -20,7 +20,7 @@
   <meta property="og:locale" content="uk_UA">
   <meta property="og:site_name" content="Роман Галанюк">
   <meta property="og:title" content="Чекліст міграції з WooCommerce на Shopify">
-  <meta property="og:description" content="Чекліст перенесення з WooCommerce на Shopify: товари, варіанти, зображення, клієнти, замовлення, паролі, купони, 301-редиректи, мета-теги і перевірка Search Console після запуску.">
+  <meta property="og:description" content="Чекліст міграції з WooCommerce на Shopify у три етапи: перед міграцією, день запуску і перші два тижні. Товари, клієнти, замовлення, паролі, купони, редиректи і Search Console.">
   <meta property="og:url" content="https://romangalaniuk.com/uk/notes/woocommerce-to-shopify/">
   <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
   <meta property="og:image:width" content="1200">
@@ -28,18 +28,18 @@
   <meta property="og:image:alt" content="Роман Галанюк, Shopify-розробник">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Чекліст міграції з WooCommerce на Shopify">
-  <meta name="twitter:description" content="Чекліст перенесення з WooCommerce на Shopify: товари, варіанти, зображення, клієнти, замовлення, паролі, купони, 301-редиректи, мета-теги і перевірка Search Console після запуску.">
+  <meta name="twitter:description" content="Чекліст міграції з WooCommerce на Shopify у три етапи: перед міграцією, день запуску і перші два тижні. Товари, клієнти, замовлення, паролі, купони, редиректи і Search Console.">
   <meta name="twitter:image" content="https://romangalaniuk.com/images/og.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=site23">
+  <link rel="stylesheet" href="/css/style.css?v=site26">
   <script type="application/ld+json">
   {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Чекліст міграції з WooCommerce на Shopify",
-      "description": "Чекліст перенесення з WooCommerce на Shopify: товари, варіанти, зображення, клієнти, замовлення, паролі, купони, 301-редиректи, мета-теги і перевірка Search Console після запуску.",
+      "description": "Чекліст міграції з WooCommerce на Shopify у три етапи: перед міграцією, день запуску і перші два тижні. Товари, клієнти, замовлення, паролі, купони, редиректи і Search Console.",
       "datePublished": "2026-12-19",
       "dateModified": "2026-12-28",
       "author": {
@@ -83,62 +83,78 @@
   <p class="article-meta">Автор <a href="/uk/about/">Роман Галанюк</a> · Опубліковано <time datetime="2026-12-19">19 грудня 2026</time> · Оновлено <time datetime="2026-12-28">28 грудня 2026</time></p>
   <div class="prose">
      <section>
-       <p>Ця нотатка — чекліст перенесення для міграції з WooCommerce на Shopify. Вона відповідає, що треба знати перед переїздом і які проблеми з’являються після того, як імпорт товарів уже виглядає завершеним. Опубліковані приклади: <a class="inline-link" href="/uk/work/alia-lingerie/">Alia Lingerie</a>, магазин білизни в Польщі, і <a class="inline-link" href="/uk/work/vector-ebike/">Vector Ebike</a>, магазин електромотоциклів у Німеччині. На Alia Lingerie замовлення, клієнти й товари пішли на Shopify на безкоштовній темі. Кастомайзер товару не переїхав разом із даними. Я зібрав його заново в темі Shopify. На Vector Ebike також переїхали товари, клієнти і замовлення.</p>
-       <p>Використайте списки нижче у своєму магазині. Успішний імпорт товарів не доводить, що разом із ними прибули варіанти, клієнти, замовлення, старі URL чи пошукові заголовки. Якщо вже знаєте, що міграцію треба зробити, сторінка послуги — <a class="inline-link" href="/uk/services/woocommerce-to-shopify/">міграція з WooCommerce на Shopify</a>.</p>
+       <p>Ця нотатка — чекліст перенесення для міграції з WooCommerce на Shopify. Пройдіть його в три етапи: перед міграцією, у день запуску і в перші два тижні. Успішний імпорт товарів не доводить, що разом із ними прибули варіанти, клієнти, замовлення, старі URL чи пошукові заголовки. Опубліковані приклади: <a class="inline-link" href="/uk/work/alia-lingerie/">Alia Lingerie</a>, магазин білизни в Польщі, і <a class="inline-link" href="/uk/work/vector-ebike/">Vector Ebike</a>, магазин електромотоциклів у Німеччині. На Alia Lingerie замовлення, клієнти й товари пішли на Shopify на безкоштовній темі. Кастомайзер товару не переїхав разом із даними. Я зібрав його заново в темі Shopify. На Vector Ebike також переїхали товари, клієнти і замовлення.</p>
+       <p>Відмічайте пункти у своєму магазині. Якщо вже знаєте, що міграцію треба зробити, сторінка послуги — <a class="inline-link" href="/uk/services/woocommerce-to-shopify/">міграція з WooCommerce на Shopify</a>.</p>
+       <p class="checklist-actions"><button type="button" class="btn" data-print-checklist>Друкувати / Зберегти як PDF</button></p>
      </section>
      <section>
-       <h2>Товари, варіанти й зображення</h2>
-       <p>Почніть із запису товару. Поставте ці поля в список перенесення, якщо магазин ними користується:</p>
-       <ul>
-         <li>Назва, опис, SKU, ціна й залишок</li>
-         <li>Варіанти, коли покупець купує розмір, колір або іншу опцію, а не один батьківський товар</li>
-         <li>Зображення товару, включно із зображенням, яке покупець бачить першим</li>
+       <h2>Перед міграцією</h2>
+       <p>Складіть список перенесення, поки магазин WooCommerce ще живий. Вирішіть, що має прибути, що доведеться зібрати заново і як клієнти, що повертаються, входитимуть. Зробіть це до того, як хтось вважатиме завершений імпорт завершеною міграцією.</p>
+       <h3>Каталог і записи товарів</h3>
+       <p>Почніть із запису товару. Варіативні товари WooCommerce можуть мати більше атрибутів, ніж опцій у Shopify. Shopify дозволяє до трьох опцій на товар. Якщо товар використовує більше, вирішіть, які атрибути стануть опціями і де житиме решта, перш ніж імпортувати. Колекції — окрема перевірка: категорія WooCommerce не стає автоматично тією структурою колекцій, якою покупці мають користуватися.</p>
+       <ul class="checklist">
+         <li><label class="check-item"><input type="checkbox" name="before-product-fields"><span>Назва, опис, SKU, ціна й залишок є в списку перенесення.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-variants"><span>Варіанти записані там, де покупець купує розмір, колір або іншу опцію, а не лише батьківський товар.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-images"><span>Зображення товару записані, включно із зображенням, яке покупець бачить першим.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-option-limit"><span>Для товарів із більш ніж трьома атрибутами є план щодо ліміту Shopify у три опції.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-collections"><span>Записано групи, якими покупці справді користуються, щоб після імпорту перевірити колекції.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-meta"><span>Мета-заголовки й описи є в списку перенесення. Назва товару — це не те саме, що пошуковий заголовок.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-custom-fields"><span>Свої поля і додаткові дані товару записані, і для кожного поля вирішено: метаполе, опція варіанта чи видимий текст сторінки.</span></label></li>
        </ul>
-       <p>На Alia Lingerie і Vector Ebike товари переїхали. Якщо старий магазин використовує варіанти або зображення товарів, поставте їх на ту саму перевірку. Після імпорту відкрийте ті самі зразкові товари на Shopify і порівняйте назву, варіанти, ціну, залишок і зображення з WooCommerce.</p>
-       <p>Варіативні товари WooCommerce можуть мати більше атрибутів, ніж опцій у Shopify. Shopify дозволяє до трьох опцій на товар. Якщо товар використовує більше, вирішіть, які атрибути стануть опціями і де житиме решта, перш ніж імпортувати.</p>
-       <p>Колекції — окрема перевірка. Shopify використовує колекції. Категорія WooCommerce не стає автоматично тією структурою колекцій, якою покупці мають користуватися. Запишіть, якими групами користуються покупці, потім перевірте ці групи після імпорту.</p>
-     </section>
-     <section>
-       <h2>Клієнти й замовлення</h2>
-       <p>Клієнти й замовлення — записи магазину, а не дизайн теми. На Alia Lingerie і Vector Ebike обидва переїхали разом із товарами. Запис клієнта може містити ім’я, пошту й адреси. Історія замовлень допомагає співробітникам відповісти на питання про минулу покупку.</p>
-       <p>Після імпорту перевірте зразкового клієнта й зразкове замовлення: хто цей клієнт, що він купив і чи статус замовлення зручний для співробітників. Не вважайте завершений імпорт товарів доказом того, що клієнти й замовлення прибули цілими.</p>
-     </section>
-     <section>
-       <h2>Паролі клієнтів не переїжджають. Перевірте, як клієнти входитимуть.</h2>
-       <p>Імпорт запису клієнта WooCommerce не переносить старий пароль клієнта в Shopify. Вирішіть, як клієнти, що повертаються, входитимуть, перш ніж перемикати магазини. З <a class="inline-link" href="https://help.shopify.com/en/manual/customers/customer-accounts">акаунтами клієнтів Shopify</a> типовий вхід через пошту надсилає одноразовий код замість запиту пароля. Якщо ваш магазин і далі використовує налаштування акаунта з паролем, сплануйте кроки активації або скидання, яких це налаштування потребує.</p>
-       <p>Перевірте перенесений профіль клієнта через той вхід, який плануєте запустити. Перевірте, що клієнт потрапляє в правильний акаунт і може знайти історію замовлень, яку ви очікуєте бачити доступною. Потім скажіть співробітникам, що говорити, коли клієнти, що повертаються, питають, як увійти.</p>
-     </section>
-     <section>
-       <h2>Функції теми, плагіни й інструменти співробітників</h2>
-       <p>Запис товару не описує крок покупки. Пройдіть покупку на старому магазині й запишіть будь-який крок, який нова тема має відтворити. На Alia Lingerie таким кроком був кастомайзер товару. Він не переїхав із товарами, тож я зібрав його заново в темі Shopify.</p>
-       <p>Плагіни WooCommerce не стають застосунками Shopify через імпорт. Складіть список плагінів, якими співробітники користуються для цін, доставки, пошти, купонів, відгуків, підписок чи статусу замовлення. На Alia після переїзду невеликий застосунок масово оновлює ціни. Telegram-бот відстежує нові замовлення і запити на зворотний дзвінок і змінює внутрішні статуси замовлень. Ці задачі — операції магазину. Їм потрібен свій список.</p>
-       <p>Запитайте, що відбувається після замовлення: як співробітники оновлюють ціни, знаходять нові замовлення, обробляють зворотні дзвінки й змінюють статуси. Перегляд вітрини цих задач не покаже.</p>
-     </section>
-     <section>
-       <h2>Купони, відгуки, сторінки і свої поля</h2>
-       <p>Ці записи часто стоять поруч із каталогом. Поставте їх у чекліст, якщо магазин ними користується:</p>
-       <ul>
-         <li>Купони і правила знижок. Купон WooCommerce сам не стає знижкою Shopify. Запишіть коди і правила, які команді ще потрібні.</li>
-         <li>Відгуки про товари. Відгукам зазвичай потрібен застосунок відгуків Shopify або спланований експорт. Імпорт товарів не доводить, що вони прибули.</li>
-         <li>Сторінки і записи блогу. URL контенту й далі отримують відвідування. Зіставте ті, які лишаєте.</li>
-         <li>Свої поля і додаткові дані товару. Вирішіть, чи кожне поле стає метаполем, опцією варіанта чи видимим текстом сторінки.</li>
+       <h3>Клієнти, замовлення і вхід</h3>
+       <p>Клієнти й замовлення — записи магазину, а не дизайн теми. Запис клієнта може містити ім’я, пошту й адреси. Історія замовлень допомагає співробітникам відповісти на питання про минулу покупку. Імпорт запису клієнта WooCommerce не переносить старий пароль клієнта в Shopify. З <a class="inline-link" href="https://help.shopify.com/en/manual/customers/customer-accounts">акаунтами клієнтів Shopify</a> типовий вхід через пошту надсилає одноразовий код замість запиту пароля. Якщо магазин і далі використовує налаштування акаунта з паролем, сплануйте кроки активації або скидання, яких це налаштування потребує.</p>
+       <ul class="checklist">
+         <li><label class="check-item"><input type="checkbox" name="before-customers"><span>Записано клієнтів, які мають переїхати, включно з ім’ям, поштою й адресами.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-orders"><span>Записано замовлення, які команді ще потрібні, зі статусом, яким можна користуватися.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-passwords"><span>Є письмовий план, як клієнти, що повертаються, входитимуть після перемикання.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-staff-signin"><span>Співробітники знають, що казати, коли клієнт, що повертається, питає, як увійти.</span></label></li>
+       </ul>
+       <h3>Крок покупки, плагіни і записи поруч із каталогом</h3>
+       <p>Запис товару не описує крок покупки. Пройдіть покупку на старому магазині й запишіть будь-який крок, який нова тема має відтворити. На Alia Lingerie таким кроком був кастомайзер товару. Він не переїхав із товарами. Плагіни WooCommerce не стають застосунками Shopify через імпорт. На Alia після переїзду невеликий застосунок масово оновлює ціни. Telegram-бот відстежує нові замовлення і запити на зворотний дзвінок і змінює внутрішні статуси замовлень.</p>
+       <p>Купони, відгуки, сторінки і свої поля часто стоять поруч із каталогом. Купон WooCommerce сам не стає знижкою Shopify. Відгукам зазвичай потрібен застосунок відгуків Shopify або спланований експорт. URL контенту й далі отримують відвідування.</p>
+       <ul class="checklist">
+         <li><label class="check-item"><input type="checkbox" name="before-buying-step"><span>Покупку на старому магазині пройдено, і записано кожен крок покупки, який нова тема має відтворити.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-plugins"><span>Записано плагіни, якими співробітники користуються для цін, доставки, пошти, купонів, відгуків, підписок чи статусу замовлення.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-staff-tools"><span>Записано задачі команди після замовлення: оновлення цін, пошук нових замовлень, обробка передзвонів і зміна статусів.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-coupons"><span>Записано коди купонів і правила знижок, які команді ще потрібні.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-reviews"><span>Для відгуків про товари є спланований експорт або застосунок відгуків Shopify. Імпорт товарів не доводить, що вони прибули.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-pages"><span>Сторінки і записи блогу, які й далі отримують візити, записані для зіставлення URL.</span></label></li>
+       </ul>
+       <h3>Редиректи й пошукові заголовки</h3>
+       <p>Старі посилання продовжують приходити після міграції: закладки, листи, реклама й результати пошуку. URL товарів WooCommerce часто виглядають як <code>/product/product-name/</code>. URL категорій часто виглядають як <code>/product-category/name/</code>. URL товарів Shopify виглядають як <code>/products/product-name</code>. URL колекцій виглядають як <code>/collections/collection-name</code>. Багато магазинів WooCommerce також тримають SEO-заголовок і мета-опис на товарі, часто через Yoast або Rank Math. Ці поля не допомагають, якщо вони лишаються в старому магазині.</p>
+       <ul class="checklist">
+         <li><label class="check-item"><input type="checkbox" name="before-redirect-map"><span>Список редиректів зіставляє кожен старий URL товару, який іще потрібен, із новим URL товару Shopify через 301-редирект.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-category-redirects"><span>URL категорій та інші сторінки, які й далі отримують візити, є в тому самому списку редиректів.</span></label></li>
        </ul>
      </section>
      <section>
-       <h2>301-редиректи зі старих URL товарів</h2>
-       <p>Старі посилання продовжують приходити після міграції: закладки, листи, реклама й результати пошуку. URL товарів WooCommerce часто виглядають як <code>/product/product-name/</code>. URL категорій часто виглядають як <code>/product-category/name/</code>. URL товарів Shopify виглядають як <code>/products/product-name</code>. URL колекцій виглядають як <code>/collections/collection-name</code>.</p>
-       <p>Складіть список редиректів до перемикання. Зіставте кожен старий URL товару, який вам іще потрібен, із новим URL товару Shopify і використайте 301-редирект, щоб стара адреса вела на нову. Зробіть те саме для URL категорій і для інших сторінок, які й далі отримують візити.</p>
-       <p>Потім перевірте зразок. Відкрийте старий URL <code>/product/</code> і підтвердьте, що він веде на відповідний URL <code>/products/</code>. Редирект, який відправляє кожен старий товар на головну або лишає старий URL як 404, не завершений. Поставте редиректи в обсяг міграції. Вони зникають з поля зору, якщо перевірка відкриває лише нову вітрину.</p>
+       <h2>День запуску</h2>
+       <p>У день запуску перевірте, що прибуло і що покупець або співробітник справді може зробити. Не вважайте завершений імпорт товарів доказом того, що клієнти, замовлення, редиректи чи пошукові заголовки прибули цілими. На Alia Lingerie і Vector Ebike переїхали товари, клієнти і замовлення. Окремо все одно лишалася перевірка кроку покупки, входу і старих URL.</p>
+       <ul class="checklist">
+         <li><label class="check-item"><input type="checkbox" name="launch-sample-products"><span>Ті самі зразкові товари відкриті на Shopify і порівняні з WooCommerce: назва, варіанти, ціна, залишок і зображення.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-collections"><span>Групи колекцій, записані перед переїздом, є на місці і зручні для покупців.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-custom-fields"><span>Свої поля з’являються там, куди їх призначили: метаполе, опція варіанта чи видимий текст сторінки.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-customer-order"><span>Зразковий клієнт і зразкове замовлення показують, хто цей клієнт, що він купив і статус, яким співробітники можуть користуватися.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-signin"><span>Перенесений профіль клієнта перевірено через той вхід, який планують запустити. Клієнт потрапляє в правильний акаунт і може знайти очікувану історію замовлень.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-buying-step"><span>Крок покупки й далі працює на товарі, якому потрібні опції, кастомайзер або інший вибір на вітрині.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-coupons-reviews"><span>Купони, які команді ще потрібні, і відгуки, які мали переїхати, перевірені в новому магазині.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-pages"><span>Залишені сторінки і записи блогу відкриваються за URL, якими й далі користуються покупці і пошук, або ведуть на новий URL.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-meta"><span>На сторінці товару видно потрібний тег title і мета-опис, окремо від видимої назви товару.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-redirect-sample"><span>Старий URL <code>/product/</code> веде на відповідний URL <code>/products/</code>. Редирект, який відправляє кожен старий товар на головну або лишає старий URL як 404, не завершений.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-staff-tools"><span>Співробітники й далі можуть робити задачі, які були в плагінах: ціни, нові замовлення, передзвони і статуси замовлень.</span></label></li>
+       </ul>
      </section>
      <section>
-       <h2>Мета-заголовки й описи</h2>
-       <p>Назва товару — це не те саме, що пошуковий заголовок. Багато магазинів WooCommerce тримають SEO-заголовок і мета-опис на товарі, часто через плагін на кшталт Yoast або Rank Math. Ці поля не допомагають, якщо вони лишаються в старому магазині.</p>
-       <p>Додайте мета-заголовки й описи до списку перенесення. Після імпорту відкрийте сторінку товару і перевірте тег title і мета-опис. На Shopify ця перевірка окрема від видимої назви товару, яку покупець бачить на сторінці.</p>
-     </section>
-     <section>
-       <h2>Перевірте Search Console після запуску</h2>
-       <p>Після того як новий магазин запрацює, відкрийте Google Search Console. Шукайте 404 зі старих URL і перевірте, що URL, які ви хочете індексувати, — це нові URL Shopify. Забутий редирект з’являється тут як відсутня сторінка, а не як проблема дизайну.</p>
-       <p>Тримайте дату запуску разом із будь-яким пізнішим звітом пошуку. Зміна кліків або показів у перші дні після зміни URL — це не завершений результат, і вона не показує, який редирект або заголовок її спричинив.</p>
+       <h2>Перші два тижні</h2>
+       <p>Після запуску нового магазину перевіряйте шляхи, яких не видно під час перегляду вітрини. Забутий редирект з’являється як відсутня сторінка. Зміна кліків або показів у перші дні після зміни URL — це не завершений результат, і вона не показує, який редирект або заголовок її спричинив. Тримайте дату запуску разом із будь-яким пізнішим звітом пошуку.</p>
+       <ul class="checklist">
+         <li><label class="check-item"><input type="checkbox" name="weeks-search-console"><span>Відкрито Google Search Console, і 404 зі старих URL записані для виправлення редиректом.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="weeks-indexed-urls"><span>URL, які мають індексуватися, — це нові URL Shopify.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="weeks-old-links"><span>Старі URL товарів, категорій і контенту із закладок, листів і реклами й далі ведуть на відповідну нову сторінку.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="weeks-signin-questions"><span>Клієнти, що повертаються, можуть увійти, і співробітники мають коротку відповідь, коли хтось питає старий пароль.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="weeks-orders-reviews"><span>Нові замовлення, перенесена історія замовлень і відгуки й далі виглядають придатними після перших днів живого трафіку.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="weeks-search-report"><span>Дата запуску збережена разом із будь-яким пізнішим звітом кліків або показів. Ранній рух після зміни URL не вважається завершеним SEO-результатом.</span></label></li>
+       </ul>
      </section>
      <section>
        <h2>Що надіслати</h2>
@@ -177,6 +193,6 @@
   </div>
 </footer>
 <div class="dock"><a class="btn" href="#contact">Надішліть посилання на магазин</a></div>
-<script src="/js/site.js?v=site9"></script>
+<script src="/js/site.js?v=site10"></script>
 </body>
 </html>

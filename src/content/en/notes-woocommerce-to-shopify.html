@@ -4,62 +4,78 @@
   <p class="article-meta">By <a href="/about/">Roman Galaniuk</a> · Published <time datetime="2026-12-19">19 December 2026</time> · Updated <time datetime="2026-12-28">28 December 2026</time></p>
   <div class="prose">
      <section>
-       <p>This note is a transfer checklist for a WooCommerce to Shopify migration. It answers what to know before the move, and which problems show up after a product import looks finished. Published examples: <a class="inline-link" href="/work/alia-lingerie/">Alia Lingerie</a>, a lingerie store in Poland, and <a class="inline-link" href="/work/vector-ebike/">Vector Ebike</a>, an electric motorcycle store in Germany. On Alia Lingerie, orders, customers, and products went to Shopify on a free theme. The product customizer did not transfer with the data. I rebuilt it in the Shopify theme. On Vector Ebike, products, customers, and orders also moved.</p>
-       <p>Use the lists below on your own store. A successful product import does not prove that variants, customers, orders, old URLs, or search titles arrived with them. If you already know you need the migration done, the service page is <a class="inline-link" href="/services/woocommerce-to-shopify/">WooCommerce to Shopify migration</a>.</p>
+       <p>This note is a transfer checklist for a WooCommerce to Shopify migration. Work through it in three phases: before migration, launch day, and the first two weeks. A successful product import does not prove that variants, customers, orders, old URLs, or search titles arrived with them. Published examples: <a class="inline-link" href="/work/alia-lingerie/">Alia Lingerie</a>, a lingerie store in Poland, and <a class="inline-link" href="/work/vector-ebike/">Vector Ebike</a>, an electric motorcycle store in Germany. On Alia Lingerie, orders, customers, and products went to Shopify on a free theme. The product customizer did not transfer with the data. I rebuilt it in the Shopify theme. On Vector Ebike, products, customers, and orders also moved.</p>
+       <p>Tick the items on your own store. If you already know you need the migration done, the service page is <a class="inline-link" href="/services/woocommerce-to-shopify/">WooCommerce to Shopify migration</a>.</p>
+       <p class="checklist-actions"><button type="button" class="btn" data-print-checklist>Print / Save as PDF</button></p>
      </section>
      <section>
-       <h2>Products, variants, and images</h2>
-       <p>Start with the product record. Put these fields on the transfer list if the store uses them:</p>
-       <ul>
-         <li>Title, description, SKU, price, and inventory</li>
-         <li>Variants, when a shopper buys a size, color, or another option rather than a single parent product</li>
-         <li>Product images, including the image a shopper sees first</li>
+       <h2>Before migration</h2>
+       <p>Write the transfer list while the WooCommerce store is still the live store. Decide what must arrive, what must be rebuilt, and how returning customers will sign in. Do this before anyone treats a finished import as a finished migration.</p>
+       <h3>Catalog and product records</h3>
+       <p>Start with the product record. WooCommerce variable products can use more attributes than Shopify options. Shopify allows up to three options on a product. If a product uses more, decide which attributes become options and where the rest should live before you import. Collections are a separate check: a WooCommerce category does not automatically become the collection structure shoppers should browse.</p>
+       <ul class="checklist">
+         <li><label class="check-item"><input type="checkbox" name="before-product-fields"><span>Title, description, SKU, price, and inventory are on the transfer list.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-variants"><span>Variants are listed where a shopper buys a size, color, or another option, not only a parent product.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-images"><span>Product images are listed, including the image a shopper sees first.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-option-limit"><span>Products with more than three attributes have a plan for Shopify’s three-option limit.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-collections"><span>The groups shoppers actually browse are written down, so collections can be checked after import.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-meta"><span>Meta titles and descriptions are on the transfer list. A product name is not the same as a search title.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-custom-fields"><span>Custom fields and extra product data are listed, with a decision for each field: metafield, variant option, or visible page content.</span></label></li>
        </ul>
-       <p>On Alia Lingerie and Vector Ebike, products moved. If the old store uses variants or product images, put those on the same check. After import, open the same sample products on Shopify and compare title, variants, price, stock, and images with WooCommerce.</p>
-       <p>WooCommerce variable products can use more attributes than Shopify options. Shopify allows up to three options on a product. If a product uses more, decide which attributes become options and where the rest should live before you import.</p>
-       <p>Collections are a separate check. Shopify uses collections. A WooCommerce category does not automatically become the collection structure you want shoppers to browse. Write down which groups shoppers use, then check those groups after import.</p>
-     </section>
-     <section>
-       <h2>Customers and orders</h2>
-       <p>Customers and orders are store records, not theme design. On Alia Lingerie and Vector Ebike, both moved with the products. A customer record can include a name, email, and addresses. Order history helps staff answer a question about a past purchase.</p>
-       <p>After import, check a sample customer and a sample order: who the customer is, what they bought, and whether the order status is usable for staff. Do not treat a finished product import as proof that customers and orders arrived intact.</p>
-     </section>
-     <section>
-       <h2>Customer passwords do not transfer. Test how customers will sign in.</h2>
-       <p>Importing a WooCommerce customer record does not bring the customer’s old password into Shopify. Decide how returning customers will sign in before you switch stores. With <a class="inline-link" href="https://help.shopify.com/en/manual/customers/customer-accounts">Shopify customer accounts</a>, the default email sign-in sends a one-time code instead of asking for a password. If your store still uses a password-based account setup, plan for the activation or reset steps that setup requires.</p>
-       <p>Test a migrated customer profile using the sign-in flow you plan to launch. Check that the customer reaches the right account and can find the order history you expect to be available. Then tell staff what to say when returning customers ask how to sign in.</p>
-     </section>
-     <section>
-       <h2>Theme features, plugins, and staff tools</h2>
-       <p>A product record does not describe the buying step. Walk through a purchase on the old store and write down any step the new theme must reproduce. On Alia Lingerie, the product customizer was that step. It did not move with the products, so I rebuilt it in the Shopify theme.</p>
-       <p>WooCommerce plugins do not become Shopify apps by import. List the plugins staff use for prices, shipping, email, coupons, reviews, subscriptions, or order status. On Alia, after the move, a small app updates prices in bulk. A Telegram bot tracks new orders and callback requests, and it changes internal order statuses. Those jobs are store operations. They need their own list.</p>
-       <p>Ask what happens after the order: how staff update prices, find new orders, handle callbacks, and change statuses. A storefront review will not show those jobs.</p>
-     </section>
-     <section>
-       <h2>Coupons, reviews, pages, and custom fields</h2>
-       <p>These records often sit beside the catalog. Put them on the checklist if the store uses them:</p>
-       <ul>
-         <li>Coupons and discount rules. A WooCommerce coupon does not become a Shopify discount by itself. Write down the codes and rules staff still need.</li>
-         <li>Product reviews. Reviews usually need a Shopify reviews app, or a planned export. A product import does not prove they arrived.</li>
-         <li>Pages and blog posts. Content URLs still receive visits. Map the ones you keep.</li>
-         <li>Custom fields and extra product data. Decide whether each field becomes a metafield, a variant option, or visible page content.</li>
+       <h3>Customers, orders, and sign-in</h3>
+       <p>Customers and orders are store records, not theme design. A customer record can include a name, email, and addresses. Order history helps staff answer a question about a past purchase. Importing a WooCommerce customer record does not bring the customer’s old password into Shopify. With <a class="inline-link" href="https://help.shopify.com/en/manual/customers/customer-accounts">Shopify customer accounts</a>, the default email sign-in sends a one-time code instead of asking for a password. If the store still uses a password-based account setup, plan the activation or reset steps that setup requires.</p>
+       <ul class="checklist">
+         <li><label class="check-item"><input type="checkbox" name="before-customers"><span>Customers that must move are listed, including name, email, and addresses.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-orders"><span>Orders that staff still need are listed, with a usable order status.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-passwords"><span>The store has a written plan for how returning customers will sign in after the switch.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-staff-signin"><span>Staff know what to say when a returning customer asks how to sign in.</span></label></li>
+       </ul>
+       <h3>Buying step, plugins, and records beside the catalog</h3>
+       <p>A product record does not describe the buying step. Walk through a purchase on the old store and write down any step the new theme must reproduce. On Alia Lingerie, the product customizer was that step. It did not move with the products. WooCommerce plugins do not become Shopify apps by import. On Alia, after the move, a small app updates prices in bulk. A Telegram bot tracks new orders and callback requests, and it changes internal order statuses.</p>
+       <p>Coupons, reviews, pages, and custom fields often sit beside the catalog. A WooCommerce coupon does not become a Shopify discount by itself. Reviews usually need a Shopify reviews app, or a planned export. Content URLs still receive visits.</p>
+       <ul class="checklist">
+         <li><label class="check-item"><input type="checkbox" name="before-buying-step"><span>A purchase on the old store has been walked through, and every buying step the new theme must reproduce is written down.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-plugins"><span>Plugins staff use for prices, shipping, email, coupons, reviews, subscriptions, or order status are listed.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-staff-tools"><span>Staff jobs after the order are listed: updating prices, finding new orders, handling callbacks, and changing statuses.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-coupons"><span>Coupon codes and discount rules staff still need are written down.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-reviews"><span>Product reviews have a planned export or a Shopify reviews app. A product import does not prove they arrived.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-pages"><span>Pages and blog posts that still receive visits are listed for URL mapping.</span></label></li>
+       </ul>
+       <h3>Redirects and search titles</h3>
+       <p>Old links keep arriving after a migration: bookmarks, emails, ads, and search results. WooCommerce product URLs often look like <code>/product/product-name/</code>. Category URLs often look like <code>/product-category/name/</code>. Shopify product URLs look like <code>/products/product-name</code>. Collection URLs look like <code>/collections/collection-name</code>. Many WooCommerce stores also keep an SEO title and a meta description on the product, often through Yoast or Rank Math. Those fields do not help if they stay on the old store.</p>
+       <ul class="checklist">
+         <li><label class="check-item"><input type="checkbox" name="before-redirect-map"><span>A redirect list maps each old product URL that still matters to the new Shopify product URL, using a 301 redirect.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-category-redirects"><span>Category URLs and other pages that still receive visits are on the same redirect list.</span></label></li>
        </ul>
      </section>
      <section>
-       <h2>301 redirects from old product URLs</h2>
-       <p>Old links keep arriving after a migration: bookmarks, emails, ads, and search results. WooCommerce product URLs often look like <code>/product/product-name/</code>. Category URLs often look like <code>/product-category/name/</code>. Shopify product URLs look like <code>/products/product-name</code>. Collection URLs look like <code>/collections/collection-name</code>.</p>
-       <p>Make a redirect list before the switch. Map each old product URL you still need to the new Shopify product URL, and use a 301 redirect so the old address points to the new one. Do the same for category URLs and for other pages that still receive visits.</p>
-       <p>Then test a sample. Open an old <code>/product/</code> URL and confirm it lands on the matching <code>/products/</code> URL. A redirect that sends every old product to the homepage, or that leaves the old URL as a 404, is not finished. Put redirects in the migration scope. They disappear from view if the review only opens the new storefront.</p>
+       <h2>Launch day</h2>
+       <p>On launch day, check what arrived and what a shopper or staff member can actually do. Do not treat a finished product import as proof that customers, orders, redirects, or search titles arrived intact. On Alia Lingerie and Vector Ebike, products, customers, and orders moved. That still left a separate check for the buying step, sign-in, and old URLs.</p>
+       <ul class="checklist">
+         <li><label class="check-item"><input type="checkbox" name="launch-sample-products"><span>The same sample products are open on Shopify and compared with WooCommerce: title, variants, price, stock, and images.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-collections"><span>The collection groups written down before the move are present and usable for shoppers.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-custom-fields"><span>Custom fields appear where they were assigned: metafield, variant option, or visible page content.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-customer-order"><span>A sample customer and a sample order show who the customer is, what they bought, and a status staff can use.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-signin"><span>A migrated customer profile is tested with the sign-in flow planned for launch. The customer reaches the right account and can find the expected order history.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-buying-step"><span>The buying step still works on a product that needed options, a customizer, or another storefront choice.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-coupons-reviews"><span>Coupons staff still need, and product reviews that were meant to move, are checked on the new store.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-pages"><span>Kept pages and blog posts open at the URLs shoppers and search results still use, or they redirect to the new URL.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-meta"><span>A product page shows the intended title tag and meta description, separate from the visible product title.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-redirect-sample"><span>An old <code>/product/</code> URL lands on the matching <code>/products/</code> URL. A redirect that sends every old product to the homepage, or that leaves the old URL as a 404, is not finished.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-staff-tools"><span>Staff can still do the jobs that sat in plugins: prices, new orders, callbacks, and order statuses.</span></label></li>
+       </ul>
      </section>
      <section>
-       <h2>Meta titles and descriptions</h2>
-       <p>A product name is not the same as a search title. Many WooCommerce stores keep an SEO title and a meta description on the product, often through a plugin such as Yoast or Rank Math. Those fields do not help if they stay on the old store.</p>
-       <p>Add meta titles and descriptions to the transfer list. After import, open a product page and check the title tag and the meta description. On Shopify, that check is separate from the visible product title a shopper sees on the page.</p>
-     </section>
-     <section>
-       <h2>Check Search Console after launch</h2>
-       <p>After the new store is live, open Google Search Console. Look for 404s from old URLs, and check that the URLs you want indexed are the new Shopify URLs. A forgotten redirect shows up here as a missing page, not as a design problem.</p>
-       <p>Keep the launch date with any later search report. A change in clicks or impressions in the first days after a URL change is not a finished result, and it does not show which redirect or title caused it.</p>
+       <h2>First two weeks</h2>
+       <p>After the new store is live, keep checking the paths that do not show up in a storefront review. A forgotten redirect shows up as a missing page. A change in clicks or impressions in the first days after a URL change is not a finished result, and it does not show which redirect or title caused it. Keep the launch date with any later search report.</p>
+       <ul class="checklist">
+         <li><label class="check-item"><input type="checkbox" name="weeks-search-console"><span>Google Search Console is open, and 404s from old URLs are listed for a redirect fix.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="weeks-indexed-urls"><span>The URLs that should be indexed are the new Shopify URLs.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="weeks-old-links"><span>Old product, category, and content URLs from bookmarks, emails, and ads still land on the matching new page.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="weeks-signin-questions"><span>Returning customers can sign in, and staff have a short answer when someone asks for the old password.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="weeks-orders-reviews"><span>New orders, migrated order history, and reviews still look usable after the first days of live traffic.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="weeks-search-report"><span>The launch date is kept with any later clicks or impressions report. Early movement after a URL change is not treated as a finished SEO result.</span></label></li>
+       </ul>
      </section>
      <section>
        <h2>What to send</h2>

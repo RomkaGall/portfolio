@@ -1,6 +1,6 @@
 # Роман Галанюк
 
-> Роман Галанюк — фриланс Shopify-розробник з України. Він збирає теми з Figma, кастомні конфігуратори товарів і пошук за сумісністю та працює з живими магазинами Shopify. Планує і виконує міграції на Shopify з WooCommerce, PrestaShop і BigCommerce. Опубліковані приклади WooCommerce: Alia Lingerie і Vector Ebike. Веб з 2018, Shopify з 2020. 150+ проєктів, включно з дрібними правками. У портфоліо 19 проєктів. Англійська, українська і російська.
+> Роман Галанюк — фриланс Shopify-розробник з України. Він збирає і покращує магазини Shopify: розробка магазину, кастомні функції, міграції, швидкість, технічне SEO і підтримка. Конфігуратори і пошук за сумісністю входять у кастомну роботу. Планує і виконує міграції на Shopify з WooCommerce, PrestaShop і BigCommerce. Опубліковані приклади WooCommerce: Alia Lingerie і Vector Ebike. Веб з 2018, Shopify з 2020. 150+ проєктів, включно з дрібними правками. У портфоліо 19 проєктів. Англійська, українська і російська.
 
 Портфоліо: https://romangalaniuk.com/uk/
 Усі роботи: https://romangalaniuk.com/uk/work/
@@ -21,16 +21,28 @@ Telegram: https://t.me/RomkaGall
 
 Повний список: https://romangalaniuk.com/uk/services/
 
+### Розробка магазину Shopify
+
 - [Figma на Shopify](https://romangalaniuk.com/uk/services/figma-to-shopify/)
+
+### Кастомна розробка Shopify
+
+- [Доопрацювання теми Shopify](https://romangalaniuk.com/uk/services/shopify-theme-customization/)
 - [Конфігуратор товарів](https://romangalaniuk.com/uk/services/shopify-product-configurator/)
 - [Пошук за сумісністю](https://romangalaniuk.com/uk/services/shopify-fitment-search/)
+- [Робота з каталогом Shopify за допомогою ШІ](https://romangalaniuk.com/uk/services/shopify-ai-integration/)
+
+### Міграція на Shopify
+
 - [Міграція з WooCommerce на Shopify](https://romangalaniuk.com/uk/services/woocommerce-to-shopify/)
 - [Міграція з PrestaShop на Shopify](https://romangalaniuk.com/uk/services/prestashop-to-shopify/)
 - [Міграція з BigCommerce на Shopify](https://romangalaniuk.com/uk/services/bigcommerce-to-shopify/)
+
+### Оптимізація та підтримка Shopify
+
 - [Швидкість](https://romangalaniuk.com/uk/services/shopify-speed-optimization/)
 - [Технічне SEO](https://romangalaniuk.com/uk/services/shopify-technical-seo/)
-- [Робота з каталогом Shopify за допомогою ШІ](https://romangalaniuk.com/uk/services/shopify-ai-integration/)
-- [Доопрацювання теми Shopify](https://romangalaniuk.com/uk/services/shopify-theme-customization/)
+
 - [Студіям](https://romangalaniuk.com/uk/studios/)
 
 ## Кейси

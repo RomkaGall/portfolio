@@ -810,4 +810,33 @@
             }
         }).catch(function () {});
     }
+
+    var checklistKey = "rg_checklist:" + location.pathname;
+    var checklistBoxes = document.querySelectorAll(".checklist input[type='checkbox']");
+    if (checklistBoxes.length) {
+        var saved = {};
+        try {
+            saved = JSON.parse(localStorage.getItem(checklistKey) || "{}") || {};
+        } catch (error) {
+            saved = {};
+        }
+        checklistBoxes.forEach(function (box) {
+            if (box.name && saved[box.name]) box.checked = true;
+            box.addEventListener("change", function () {
+                var next = {};
+                checklistBoxes.forEach(function (item) {
+                    if (item.name) next[item.name] = item.checked;
+                });
+                try {
+                    localStorage.setItem(checklistKey, JSON.stringify(next));
+                } catch (error) {}
+            });
+        });
+    }
+
+    document.addEventListener("click", function (event) {
+        var printButton = event.target.closest("[data-print-checklist]");
+        if (!printButton) return;
+        window.print();
+    });
 })();

@@ -1,6 +1,6 @@
 # Roman Galaniuk
 
-> Roman Galaniuk ist freiberuflicher Shopify-Entwickler mit Sitz in der Ukraine. Er baut Themes aus Figma, individuelle Produktkonfiguratoren und Kompatibilitätssuche und arbeitet an laufenden Shopify-Shops. Er plant und setzt Shopify-Migrationen von WooCommerce, PrestaShop und BigCommerce um. Veröffentlichte WooCommerce-Beispiele sind Alia Lingerie und Vector Ebike. Web seit 2018, Shopify seit 2020. 150+ Projekte, einschließlich kleiner Korrekturen. 19 Projekte sind im Portfolio. Englisch, Ukrainisch und Russisch.
+> Roman Galaniuk ist freiberuflicher Shopify-Entwickler mit Sitz in der Ukraine. Er entwickelt und verbessert Shopify-Shops: Shop-Entwicklung, individuelle Funktionen, Migrationen, Geschwindigkeit, technisches SEO und Support. Konfiguratoren und Kompatibilitätssuche gehören zur individuellen Arbeit. Er plant und setzt Shopify-Migrationen von WooCommerce, PrestaShop und BigCommerce um. Veröffentlichte WooCommerce-Beispiele sind Alia Lingerie und Vector Ebike. Web seit 2018, Shopify seit 2020. 150+ Projekte, einschließlich kleiner Korrekturen. 19 Projekte sind im Portfolio. Englisch, Ukrainisch und Russisch.
 
 Portfolio: https://romangalaniuk.com/de/
 Alle Arbeiten: https://romangalaniuk.com/de/work/
@@ -21,16 +21,28 @@ Studios können einen Figma-Link oder eine Aufgabenliste senden, wenn der Shop n
 
 Vollständige Liste: https://romangalaniuk.com/de/services/
 
+### Shopify-Shop-Entwicklung
+
 - [Figma zu Shopify](https://romangalaniuk.com/de/services/figma-to-shopify/)
+
+### Individuelle Shopify-Entwicklung
+
+- [Anpassung des Shopify-Themes](https://romangalaniuk.com/de/services/shopify-theme-customization/)
 - [Produktkonfigurator](https://romangalaniuk.com/de/services/shopify-product-configurator/)
 - [Kompatibilitätssuche](https://romangalaniuk.com/de/services/shopify-fitment-search/)
+- [Shopify-Katalogarbeit mit KI](https://romangalaniuk.com/de/services/shopify-ai-integration/)
+
+### Shopify-Migration
+
 - [WooCommerce-zu-Shopify-Migration](https://romangalaniuk.com/de/services/woocommerce-to-shopify/)
 - [PrestaShop-zu-Shopify-Migration](https://romangalaniuk.com/de/services/prestashop-to-shopify/)
 - [BigCommerce-zu-Shopify-Migration](https://romangalaniuk.com/de/services/bigcommerce-to-shopify/)
+
+### Shopify-Optimierung und Support
+
 - [Geschwindigkeit](https://romangalaniuk.com/de/services/shopify-speed-optimization/)
 - [Technisches SEO](https://romangalaniuk.com/de/services/shopify-technical-seo/)
-- [Shopify-Katalogarbeit mit KI](https://romangalaniuk.com/de/services/shopify-ai-integration/)
-- [Anpassung des Shopify-Themes](https://romangalaniuk.com/de/services/shopify-theme-customization/)
+
 - [Studios](https://romangalaniuk.com/de/studios/)
 
 ## Fälle

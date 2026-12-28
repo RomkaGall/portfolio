@@ -4,62 +4,78 @@
   <p class="article-meta">Von <a href="/de/about/">Roman Galaniuk</a> · Veröffentlicht am <time datetime="2026-12-19">19. Dezember 2026</time> · Aktualisiert am <time datetime="2026-12-28">28. Dezember 2026</time></p>
   <div class="prose">
      <section>
-       <p>Diese Notiz ist eine Übertragungs-Checkliste für eine Migration von WooCommerce nach Shopify. Sie beantwortet, was Sie vor dem Umzug wissen sollten und welche Probleme auftauchen, nachdem ein Produktimport schon fertig aussieht. Veröffentlichte Beispiele: <a class="inline-link" href="/de/work/alia-lingerie/">Alia Lingerie</a>, ein Dessous-Shop in Polen, und <a class="inline-link" href="/de/work/vector-ebike/">Vector Ebike</a>, ein Shop für elektrische Motorräder in Deutschland. Bei Alia Lingerie gingen Bestellungen, Kunden und Produkte auf ein kostenloses Shopify-Theme. Der Produktkonfigurator wurde nicht mit den Daten übernommen. Ich habe ihn im Shopify-Theme neu gebaut. Bei Vector Ebike sind ebenfalls Produkte, Kunden und Bestellungen umgezogen.</p>
-       <p>Nutzen Sie die folgenden Listen für Ihren eigenen Shop. Ein erfolgreicher Produktimport beweist noch nicht, dass Varianten, Kunden, Bestellungen, alte URLs oder Suchtitel mitangekommen sind. Wenn Sie die Migration schon umsetzen lassen wollen, ist die Leistungsseite <a class="inline-link" href="/de/services/woocommerce-to-shopify/">WooCommerce-zu-Shopify-Migration</a>.</p>
+       <p>Diese Notiz ist eine Übertragungs-Checkliste für eine Migration von WooCommerce nach Shopify. Arbeiten Sie sie in drei Phasen durch: vor der Migration, am Launch-Tag und in den ersten zwei Wochen. Ein erfolgreicher Produktimport beweist noch nicht, dass Varianten, Kunden, Bestellungen, alte URLs oder Suchtitel mitangekommen sind. Veröffentlichte Beispiele: <a class="inline-link" href="/de/work/alia-lingerie/">Alia Lingerie</a>, ein Dessous-Shop in Polen, und <a class="inline-link" href="/de/work/vector-ebike/">Vector Ebike</a>, ein Shop für elektrische Motorräder in Deutschland. Bei Alia Lingerie gingen Bestellungen, Kunden und Produkte auf ein kostenloses Shopify-Theme. Der Produktkonfigurator wurde nicht mit den Daten übernommen. Ich habe ihn im Shopify-Theme neu gebaut. Bei Vector Ebike sind ebenfalls Produkte, Kunden und Bestellungen umgezogen.</p>
+       <p>Haken Sie die Punkte an Ihrem eigenen Shop ab. Wenn Sie die Migration schon umsetzen lassen wollen, ist die Leistungsseite <a class="inline-link" href="/de/services/woocommerce-to-shopify/">WooCommerce-zu-Shopify-Migration</a>.</p>
+       <p class="checklist-actions"><button type="button" class="btn" data-print-checklist>Drucken / Als PDF speichern</button></p>
      </section>
      <section>
-       <h2>Produkte, Varianten und Bilder</h2>
-       <p>Beginnen Sie beim Produktdatensatz. Setzen Sie diese Felder auf die Übertragungsliste, wenn der Shop sie nutzt:</p>
-       <ul>
-         <li>Titel, Beschreibung, SKU, Preis und Bestand</li>
-         <li>Varianten, wenn ein Käufer eine Größe, Farbe oder eine andere Option kauft und nicht nur ein einzelnes Hauptprodukt</li>
-         <li>Produktbilder, einschließlich des Bildes, das ein Käufer zuerst sieht</li>
+       <h2>Vor der Migration</h2>
+       <p>Schreiben Sie die Übertragungsliste, solange der WooCommerce-Shop noch der laufende Shop ist. Entscheiden Sie, was ankommen muss, was neu gebaut werden muss und wie sich wiederkehrende Kunden anmelden. Tun Sie das, bevor jemand einen fertigen Import für eine fertige Migration hält.</p>
+       <h3>Katalog und Produktdatensätze</h3>
+       <p>Beginnen Sie beim Produktdatensatz. Variable WooCommerce-Produkte können mehr Attribute nutzen als Shopify-Optionen. Shopify erlaubt bis zu drei Optionen pro Produkt. Wenn ein Produkt mehr nutzt, entscheiden Sie vor dem Import, welche Attribute zu Optionen werden und wo der Rest liegen soll. Kollektionen sind eine separate Prüfung: Eine WooCommerce-Kategorie wird nicht automatisch zur gewünschten Kollektionsstruktur für Käufer.</p>
+       <ul class="checklist">
+         <li><label class="check-item"><input type="checkbox" name="before-product-fields"><span>Titel, Beschreibung, SKU, Preis und Bestand stehen auf der Übertragungsliste.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-variants"><span>Varianten sind festgehalten, wenn ein Käufer eine Größe, Farbe oder eine andere Option kauft und nicht nur ein Hauptprodukt.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-images"><span>Produktbilder sind festgehalten, einschließlich des Bildes, das ein Käufer zuerst sieht.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-option-limit"><span>Für Produkte mit mehr als drei Attributen gibt es einen Plan für das Shopify-Limit von drei Optionen.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-collections"><span>Die Gruppen, die Käufer tatsächlich nutzen, sind notiert, damit die Kollektionen nach dem Import geprüft werden können.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-meta"><span>Meta-Titel und Meta-Beschreibungen stehen auf der Übertragungsliste. Ein Produktname ist nicht dasselbe wie ein Suchtitel.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-custom-fields"><span>Eigene Felder und zusätzliche Produktdaten sind festgehalten, und für jedes Feld ist entschieden: Metafeld, Variantenoption oder sichtbarer Seitentext.</span></label></li>
        </ul>
-       <p>Bei Alia Lingerie und Vector Ebike sind die Produkte umgezogen. Wenn der alte Shop Varianten oder Produktbilder nutzt, gehören diese in dieselbe Prüfung. Öffnen Sie nach dem Import dieselben Beispielprodukte auf Shopify und vergleichen Sie Titel, Varianten, Preis, Lagerbestand und Bilder mit WooCommerce.</p>
-       <p>Variable WooCommerce-Produkte können mehr Attribute nutzen als Shopify-Optionen. Shopify erlaubt bis zu drei Optionen pro Produkt. Wenn ein Produkt mehr nutzt, entscheiden Sie vor dem Import, welche Attribute zu Optionen werden und wo der Rest liegen soll.</p>
-       <p>Kollektionen sind eine separate Prüfung. Shopify verwendet Kollektionen. Eine WooCommerce-Kategorie wird nicht automatisch zur gewünschten Kollektionsstruktur für Käufer. Halten Sie fest, welche Gruppen Käufer nutzen, und prüfen Sie diese Gruppen nach dem Import.</p>
-     </section>
-     <section>
-       <h2>Kunden und Bestellungen</h2>
-       <p>Kunden und Bestellungen sind Shop-Datensätze, kein Theme-Design. Bei Alia Lingerie und Vector Ebike sind beide zusammen mit den Produkten umgezogen. Ein Kundendatensatz kann Name, E-Mail und Adressen enthalten. Die Bestellhistorie hilft Mitarbeitenden, Fragen zu einem früheren Kauf zu beantworten.</p>
-       <p>Prüfen Sie nach dem Import einen Beispielkunden und eine Beispielbestellung: wer der Kunde ist, was er gekauft hat und ob der Bestellstatus für Mitarbeitende nutzbar ist. Betrachten Sie einen abgeschlossenen Produktimport nicht als Beweis dafür, dass Kunden und Bestellungen vollständig angekommen sind.</p>
-     </section>
-     <section>
-       <h2>Kundenpasswörter werden nicht übernommen. Testen Sie, wie sich Kunden anmelden.</h2>
-       <p>Der Import eines WooCommerce-Kundendatensatzes überträgt das alte Passwort des Kunden nicht nach Shopify. Entscheiden Sie vor der Umstellung des Shops, wie sich wiederkehrende Kunden anmelden. Bei <a class="inline-link" href="https://help.shopify.com/en/manual/customers/customer-accounts">Shopify-Kundenkonten</a> sendet die Standardanmeldung per E-Mail einen Einmalcode, statt nach einem Passwort zu fragen. Wenn Ihr Shop weiterhin ein passwortbasiertes Kontosystem verwendet, planen Sie die dafür nötigen Aktivierungs- oder Zurücksetzungsschritte ein.</p>
-       <p>Testen Sie ein migriertes Kundenprofil mit dem Anmeldeablauf, den Sie live schalten möchten. Prüfen Sie, dass der Kunde zum richtigen Konto gelangt und die erwartete Bestellhistorie findet. Informieren Sie anschließend Ihre Mitarbeitenden, was sie wiederkehrenden Kunden bei Fragen zur Anmeldung sagen sollen.</p>
-     </section>
-     <section>
-       <h2>Theme-Funktionen, Plugins und Werkzeuge für Mitarbeitende</h2>
-       <p>Ein Produktdatensatz beschreibt nicht den Kaufschritt. Gehen Sie im alten Shop einen Kauf komplett durch und notieren Sie jeden Schritt, den das neue Theme nachbilden muss. Bei Alia Lingerie war der Produktkonfigurator dieser Schritt. Er zog nicht mit den Produkten um, also habe ich ihn im Shopify-Theme neu gebaut.</p>
-       <p>WooCommerce-Plugins werden durch einen Import nicht zu Shopify-Apps. Listen Sie die Plugins auf, die Mitarbeitende für Preise, Versand, E-Mails, Gutscheine, Bewertungen, Abonnements oder Bestellstatus nutzen. Bei Alia aktualisiert nach dem Umzug eine kleine App Preise gesammelt. Ein Telegram-Bot verfolgt neue Bestellungen sowie Rückrufanfragen und ändert interne Bestellstatus. Diese Aufgaben gehören zum Shop-Betrieb und brauchen eine eigene Liste.</p>
-       <p>Fragen Sie, was nach der Bestellung passiert: wie Mitarbeitende Preise aktualisieren, neue Bestellungen finden, Rückrufe bearbeiten und Status ändern. Eine Prüfung der Storefront zeigt diese Abläufe nicht.</p>
-     </section>
-     <section>
-       <h2>Gutscheine, Bewertungen, Seiten und eigene Felder</h2>
-       <p>Diese Datensätze liegen oft neben dem Katalog. Setzen Sie sie auf die Checkliste, wenn der Shop sie nutzt:</p>
-       <ul>
-         <li>Gutscheine und Rabattregeln. Ein WooCommerce-Gutschein wird nicht von selbst zu einem Shopify-Rabatt. Halten Sie die Codes und Regeln fest, die Mitarbeitende noch brauchen.</li>
-         <li>Produktbewertungen. Bewertungen brauchen meist eine Shopify-Bewertungs-App oder einen geplanten Export. Ein Produktimport beweist nicht, dass sie angekommen sind.</li>
-         <li>Seiten und Blogbeiträge. Content-URLs erhalten weiterhin Besuche. Ordnen Sie die zu, die Sie behalten.</li>
-         <li>Eigene Felder und zusätzliche Produktdaten. Entscheiden Sie, ob jedes Feld ein Metafeld, eine Variantenoption oder sichtbarer Seitentext wird.</li>
+       <h3>Kunden, Bestellungen und Anmeldung</h3>
+       <p>Kunden und Bestellungen sind Shop-Datensätze, kein Theme-Design. Ein Kundendatensatz kann Name, E-Mail und Adressen enthalten. Die Bestellhistorie hilft Mitarbeitenden, Fragen zu einem früheren Kauf zu beantworten. Der Import eines WooCommerce-Kundendatensatzes überträgt das alte Passwort des Kunden nicht nach Shopify. Bei <a class="inline-link" href="https://help.shopify.com/en/manual/customers/customer-accounts">Shopify-Kundenkonten</a> sendet die Standardanmeldung per E-Mail einen Einmalcode, statt nach einem Passwort zu fragen. Wenn der Shop weiterhin ein passwortbasiertes Kontosystem verwendet, planen Sie die dafür nötigen Aktivierungs- oder Zurücksetzungsschritte ein.</p>
+       <ul class="checklist">
+         <li><label class="check-item"><input type="checkbox" name="before-customers"><span>Kunden, die umziehen müssen, sind festgehalten, einschließlich Name, E-Mail und Adressen.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-orders"><span>Bestellungen, die Mitarbeitende noch brauchen, sind festgehalten, mit einem nutzbaren Bestellstatus.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-passwords"><span>Es gibt einen schriftlichen Plan, wie sich wiederkehrende Kunden nach der Umstellung anmelden.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-staff-signin"><span>Mitarbeitende wissen, was sie sagen, wenn ein wiederkehrender Kunde nach der Anmeldung fragt.</span></label></li>
+       </ul>
+       <h3>Kaufschritt, Plugins und Datensätze neben dem Katalog</h3>
+       <p>Ein Produktdatensatz beschreibt nicht den Kaufschritt. Gehen Sie im alten Shop einen Kauf komplett durch und notieren Sie jeden Schritt, den das neue Theme nachbilden muss. Bei Alia Lingerie war der Produktkonfigurator dieser Schritt. Er zog nicht mit den Produkten um. WooCommerce-Plugins werden durch einen Import nicht zu Shopify-Apps. Bei Alia aktualisiert nach dem Umzug eine kleine App Preise gesammelt. Ein Telegram-Bot verfolgt neue Bestellungen sowie Rückrufanfragen und ändert interne Bestellstatus.</p>
+       <p>Gutscheine, Bewertungen, Seiten und eigene Felder liegen oft neben dem Katalog. Ein WooCommerce-Gutschein wird nicht von selbst zu einem Shopify-Rabatt. Bewertungen brauchen meist eine Shopify-Bewertungs-App oder einen geplanten Export. Content-URLs erhalten weiterhin Besuche.</p>
+       <ul class="checklist">
+         <li><label class="check-item"><input type="checkbox" name="before-buying-step"><span>Ein Kauf im alten Shop ist durchgegangen, und jeder Kaufschritt, den das neue Theme nachbilden muss, ist notiert.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-plugins"><span>Plugins, die Mitarbeitende für Preise, Versand, E-Mails, Gutscheine, Bewertungen, Abonnements oder Bestellstatus nutzen, sind aufgelistet.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-staff-tools"><span>Aufgaben der Mitarbeitenden nach der Bestellung sind festgehalten: Preise aktualisieren, neue Bestellungen finden, Rückrufe bearbeiten und Status ändern.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-coupons"><span>Gutscheincodes und Rabattregeln, die Mitarbeitende noch brauchen, sind festgehalten.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-reviews"><span>Produktbewertungen haben einen geplanten Export oder eine Shopify-Bewertungs-App. Ein Produktimport beweist nicht, dass sie angekommen sind.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-pages"><span>Seiten und Blogbeiträge, die weiterhin Besuche erhalten, sind für die URL-Zuordnung festgehalten.</span></label></li>
+       </ul>
+       <h3>Weiterleitungen und Suchtitel</h3>
+       <p>Alte Links treffen nach einer Migration weiterhin ein: Lesezeichen, E-Mails, Anzeigen und Suchergebnisse. WooCommerce-Produkt-URLs sehen oft wie <code>/product/product-name/</code> aus. Kategorie-URLs sehen oft wie <code>/product-category/name/</code> aus. Shopify-Produkt-URLs sehen wie <code>/products/product-name</code> aus. Kollektions-URLs sehen wie <code>/collections/collection-name</code> aus. Viele WooCommerce-Shops speichern außerdem einen SEO-Titel und eine Meta-Beschreibung am Produkt, oft über Yoast oder Rank Math. Diese Felder helfen nicht, wenn sie im alten Shop bleiben.</p>
+       <ul class="checklist">
+         <li><label class="check-item"><input type="checkbox" name="before-redirect-map"><span>Eine Weiterleitungsliste ordnet jede alte Produkt-URL, die noch zählt, der neuen Shopify-Produkt-URL zu und nutzt eine 301-Weiterleitung.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="before-category-redirects"><span>Kategorie-URLs und andere Seiten, die noch Besuche erhalten, stehen auf derselben Weiterleitungsliste.</span></label></li>
        </ul>
      </section>
      <section>
-       <h2>301-Weiterleitungen von alten Produkt-URLs</h2>
-       <p>Alte Links treffen nach einer Migration weiterhin ein: Lesezeichen, E-Mails, Anzeigen und Suchergebnisse. WooCommerce-Produkt-URLs sehen oft wie <code>/product/product-name/</code> aus. Kategorie-URLs sehen oft wie <code>/product-category/name/</code> aus. Shopify-Produkt-URLs sehen wie <code>/products/product-name</code> aus. Kollektions-URLs sehen wie <code>/collections/collection-name</code> aus.</p>
-       <p>Erstellen Sie vor der Umstellung eine Weiterleitungsliste. Ordnen Sie jede alte Produkt-URL, die Sie noch brauchen, der neuen Shopify-Produkt-URL zu und richten Sie eine 301-Weiterleitung ein, damit die alte Adresse auf die neue verweist. Tun Sie dasselbe für Kategorie-URLs und andere Seiten, die noch Besuche erhalten.</p>
-       <p>Testen Sie anschließend eine Stichprobe. Öffnen Sie eine alte <code>/product/</code>-URL und bestätigen Sie, dass sie auf der passenden <code>/products/</code>-URL landet. Eine Weiterleitung, die jedes alte Produkt auf die Startseite schickt oder die alte URL als 404 stehen lässt, ist nicht fertig. Nehmen Sie Weiterleitungen in den Migrationsumfang auf. Sie geraten aus dem Blick, wenn bei der Prüfung nur die neue Storefront geöffnet wird.</p>
+       <h2>Am Launch-Tag</h2>
+       <p>Prüfen Sie am Launch-Tag, was angekommen ist und was ein Käufer oder Mitarbeitende tatsächlich tun können. Betrachten Sie einen abgeschlossenen Produktimport nicht als Beweis dafür, dass Kunden, Bestellungen, Weiterleitungen oder Suchtitel vollständig angekommen sind. Bei Alia Lingerie und Vector Ebike sind Produkte, Kunden und Bestellungen umgezogen. Kaufschritt, Anmeldung und alte URLs blieben trotzdem eine eigene Prüfung.</p>
+       <ul class="checklist">
+         <li><label class="check-item"><input type="checkbox" name="launch-sample-products"><span>Dieselben Beispielprodukte sind auf Shopify geöffnet und mit WooCommerce verglichen: Titel, Varianten, Preis, Lagerbestand und Bilder.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-collections"><span>Die vor dem Umzug notierten Kollektionsgruppen sind vorhanden und für Käufer nutzbar.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-custom-fields"><span>Eigene Felder erscheinen dort, wo sie zugeordnet wurden: Metafeld, Variantenoption oder sichtbarer Seitentext.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-customer-order"><span>Ein Beispielkunde und eine Beispielbestellung zeigen, wer der Kunde ist, was er gekauft hat und einen Status, den Mitarbeitende nutzen können.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-signin"><span>Ein migriertes Kundenprofil ist mit dem Anmeldeablauf geprüft, der live gehen soll. Der Kunde gelangt zum richtigen Konto und findet die erwartete Bestellhistorie.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-buying-step"><span>Der Kaufschritt funktioniert weiter bei einem Produkt, das Optionen, einen Konfigurator oder eine andere Storefront-Auswahl brauchte.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-coupons-reviews"><span>Gutscheine, die Mitarbeitende noch brauchen, und Produktbewertungen, die umziehen sollten, sind im neuen Shop geprüft.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-pages"><span>Behaltene Seiten und Blogbeiträge öffnen sich unter den URLs, die Käufer und Suchergebnisse noch nutzen, oder sie leiten auf die neue URL weiter.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-meta"><span>Eine Produktseite zeigt das vorgesehene Title-Tag und die Meta-Beschreibung, getrennt vom sichtbaren Produkttitel.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-redirect-sample"><span>Eine alte <code>/product/</code>-URL landet auf der passenden <code>/products/</code>-URL. Eine Weiterleitung, die jedes alte Produkt auf die Startseite schickt oder die alte URL als 404 stehen lässt, ist nicht fertig.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="launch-staff-tools"><span>Mitarbeitende können die Aufgaben aus den Plugins weiterhin erledigen: Preise, neue Bestellungen, Rückrufe und Bestellstatus.</span></label></li>
+       </ul>
      </section>
      <section>
-       <h2>Meta-Titel und Meta-Beschreibungen</h2>
-       <p>Ein Produktname ist nicht dasselbe wie ein Suchtitel. Viele WooCommerce-Shops speichern einen SEO-Titel und eine Meta-Beschreibung am Produkt, oft über ein Plugin wie Yoast oder Rank Math. Diese Felder helfen nicht, wenn sie im alten Shop bleiben.</p>
-       <p>Setzen Sie Meta-Titel und Meta-Beschreibungen auf die Übertragungsliste. Öffnen Sie nach dem Import eine Produktseite und prüfen Sie das Title-Tag und die Meta-Beschreibung. Auf Shopify ist diese Prüfung getrennt vom sichtbaren Produkttitel, den ein Käufer auf der Seite sieht.</p>
-     </section>
-     <section>
-       <h2>Search Console nach dem Launch prüfen</h2>
-       <p>Öffnen Sie Google Search Console, nachdem der neue Shop live ist. Achten Sie auf 404-Fehler durch alte URLs und prüfen Sie, dass die URLs, die indexiert werden sollen, die neuen Shopify-URLs sind. Eine vergessene Weiterleitung zeigt sich hier als fehlende Seite, nicht als Designproblem.</p>
-       <p>Bewahren Sie das Launch-Datum bei jedem späteren Suchbericht auf. Eine Veränderung bei Klicks oder Impressionen in den ersten Tagen nach einer URL-Änderung ist kein fertiges Ergebnis und zeigt nicht, welche Weiterleitung oder welcher Titel sie ausgelöst hat.</p>
+       <h2>Die ersten zwei Wochen</h2>
+       <p>Prüfen Sie nach dem Livegang des neuen Shops weiter die Wege, die eine Storefront-Prüfung nicht zeigt. Eine vergessene Weiterleitung zeigt sich als fehlende Seite. Eine Veränderung bei Klicks oder Impressionen in den ersten Tagen nach einer URL-Änderung ist kein fertiges Ergebnis und zeigt nicht, welche Weiterleitung oder welcher Titel sie ausgelöst hat. Bewahren Sie das Launch-Datum bei jedem späteren Suchbericht auf.</p>
+       <ul class="checklist">
+         <li><label class="check-item"><input type="checkbox" name="weeks-search-console"><span>Google Search Console ist geöffnet, und 404-Fehler durch alte URLs sind für eine Weiterleitungskorrektur festgehalten.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="weeks-indexed-urls"><span>Die URLs, die indexiert werden sollen, sind die neuen Shopify-URLs.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="weeks-old-links"><span>Alte Produkt-, Kategorie- und Content-URLs aus Lesezeichen, E-Mails und Anzeigen landen weiterhin auf der passenden neuen Seite.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="weeks-signin-questions"><span>Wiederkehrende Kunden können sich anmelden, und Mitarbeitende haben eine kurze Antwort, wenn jemand nach dem alten Passwort fragt.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="weeks-orders-reviews"><span>Neue Bestellungen, übernommene Bestellhistorie und Bewertungen wirken nach den ersten Tagen mit Live-Traffic weiterhin nutzbar.</span></label></li>
+         <li><label class="check-item"><input type="checkbox" name="weeks-search-report"><span>Das Launch-Datum liegt bei jedem späteren Bericht zu Klicks oder Impressionen. Frühe Bewegung nach einer URL-Änderung gilt nicht als fertiges SEO-Ergebnis.</span></label></li>
+       </ul>
      </section>
      <section>
        <h2>Was Sie senden können</h2>
