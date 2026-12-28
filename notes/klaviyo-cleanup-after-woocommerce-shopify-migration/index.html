@@ -1,0 +1,302 @@
+<!-- generated from src; edit src and run node src/build.js -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Klaviyo Cleanup After a WooCommerce to Shopify Migration</title>
+  <meta name="description" content="How I reviewed Klaviyo profiles after a WooCommerce-to-Shopify migration, matched orders by email and phone, and suppressed inactive contacts.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://romangalaniuk.com/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/">
+  <link rel="alternate" hreflang="en" href="https://romangalaniuk.com/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/">
+  <link rel="alternate" hreflang="uk" href="https://romangalaniuk.com/uk/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/">
+  <link rel="alternate" hreflang="de" href="https://romangalaniuk.com/de/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/">
+  <link rel="alternate" hreflang="x-default" href="https://romangalaniuk.com/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/">
+  <meta property="og:locale:alternate" content="uk_UA">
+  <meta property="og:locale:alternate" content="de_DE">
+  <link rel="icon" href="/images/favicon.ico?v=r3" sizes="any">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png?v=r3">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Roman Galaniuk">
+  <meta property="og:title" content="Klaviyo Cleanup After a WooCommerce to Shopify Migration">
+  <meta property="og:description" content="How I reviewed Klaviyo profiles after a WooCommerce-to-Shopify migration, matched orders by email and phone, and suppressed inactive contacts.">
+  <meta property="og:url" content="https://romangalaniuk.com/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/">
+  <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Roman Galaniuk, Shopify developer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Klaviyo Cleanup After a WooCommerce to Shopify Migration">
+  <meta name="twitter:description" content="How I reviewed Klaviyo profiles after a WooCommerce-to-Shopify migration, matched orders by email and phone, and suppressed inactive contacts.">
+  <meta name="twitter:image" content="https://romangalaniuk.com/images/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css?v=site29">
+  <script type="application/ld+json">
+  {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "How to Reduce Active Klaviyo Profiles Without Losing Customers",
+      "description": "How I reviewed Klaviyo profiles after a WooCommerce-to-Shopify migration, matched orders by email and phone, and suppressed inactive contacts.",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "author": {
+        "@type": "Person",
+        "@id": "https://romangalaniuk.com/#roman",
+        "name": "Roman Galaniuk",
+        "url": "https://romangalaniuk.com/about/"
+      },
+      "publisher": { "@id": "https://romangalaniuk.com/#roman" },
+      "mainEntityOfPage": "https://romangalaniuk.com/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/",
+      "image": "https://romangalaniuk.com/images/og.jpg",
+      "inLanguage": "en"
+    }
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-R40ZEQTCLN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-R40ZEQTCLN');
+  </script>
+</head>
+<body><header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">Roman Galaniuk</a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/work/">Work</a></li>
+        <li><a href="/studios/">Studios</a></li>
+        <li><a href="/notes/" aria-current="page">Notes</a></li>
+        <li class="lang-switch"><a href="/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/" hreflang="en" lang="en" aria-current="page">EN</a><span aria-hidden="true">/</span><a href="/uk/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/" hreflang="uk" lang="uk">UA</a><span aria-hidden="true">/</span><a href="/de/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/" hreflang="de" lang="de">DE</a></li>
+        <li><a href="#contact" class="nav-cta">Send your store URL</a></li>
+      </ul>
+    </nav>
+  </div>
+</header><main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/notes/">Notes</a> · Email &amp; CRM</p>
+  <h1>How to Reduce Active Klaviyo Profiles Without Losing Customers</h1>
+  <p class="article-meta">By <a href="/about/">Roman Galaniuk</a> · Published <time datetime="2026-12-28">28 December 2026</time></p>
+  <div class="prose">
+     <section>
+       <p>A practical Alia Lingerie case study: cleaning up Klaviyo after a WooCommerce-to-Shopify migration without accidentally suppressing real buyers.</p>
+       <p>When <a class="inline-link" href="/work/alia-lingerie/">Alia Lingerie</a> moved from WooCommerce to Shopify in June 2025, some historical order data did not transfer into Klaviyo completely. As a result, people who had purchased before the migration could appear in Klaviyo as profiles with no recorded orders.</p>
+       <p>A simple "never purchased" filter could have removed real customers from the email audience. I approached the cleanup in three stages: Klaviyo's built-in recommendation, a custom segment checked against Shopify, and a separate review of the remaining active profiles.</p>
+     </section>
+     <section>
+       <h2>Why the migration made database cleanup risky</h2>
+       <p>The Klaviyo metric <code>Placed Order = 0</code> for all time was no longer reliable on its own.</p>
+       <p>A customer could have a real order in Shopify but no corresponding purchase event in Klaviyo. Email matching was not enough either: some customers had placed orders using a different email address.</p>
+       <p>That meant every cleanup segment needed to be checked against Shopify, using both email and phone number where possible.</p>
+       <p>I also avoided using email opens as the main engagement signal. Apple Mail Privacy Protection can preload tracking pixels without a person actually opening or reading a message. Klaviyo explains this limitation in its <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/4416803987739">Apple Mail Privacy Protection documentation</a>.</p>
+     </section>
+     <section>
+       <h2>Stage 1: Start with Klaviyo's built-in suppression recommendation</h2>
+       <p>The first step was to check the recommendation available on Klaviyo's Suppressed profiles page.</p>
+       <p>Klaviyo's built-in recommendation identifies long-term inactive profiles. At the time of this cleanup, the recommendation used these criteria:</p>
+       <ul>
+         <li>The profile could receive email marketing and had not been suppressed during the previous 90 days.</li>
+         <li>The profile was created at least 365 days earlier.</li>
+         <li>It had received at least five emails over approximately the previous 72 weeks.</li>
+         <li>It had never opened or clicked an email.</li>
+         <li>It had no recorded website visits, product views, started checkouts or purchases.</li>
+       </ul>
+       <p>On December 23, 2026, Klaviyo recommended suppressing <strong>512 profiles</strong>. I applied the recommendation on the same day.</p>
+       <p>After that, the Suppression page showed zero profiles remaining in the recommendation and December 23, 2026 as the last application date.</p>
+       <figure class="figure figure-shot"><img loading="lazy" decoding="async" src="/images/alia_klaviyo_3.webp" width="473" height="258" alt="Klaviyo Suppression page showing zero remaining suppression recommendations and the last application date of December 23, 2026."><figcaption>Klaviyo's Suppression page after the recommendation was applied. The page shows zero profiles remaining in the recommendation and December 23, 2026 as the last application date. The 1,754 figure is the total number of suppressed profiles in the account, not the number added by this cleanup.</figcaption></figure>
+       <p>This built-in recommendation was a useful first filter, but it was not enough for a store that had recently migrated platforms.</p>
+       <p>It relies on the activity recorded in Klaviyo. It does not independently compare Shopify order records by phone number. It also considers email opens, which can be affected by Apple Mail Privacy Protection.</p>
+       <p>For these reasons, I treated the recommendation as the first cleanup stage, not as a complete database audit.</p>
+       <p>More details: <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/24312135764251">Klaviyo's suppression recommendations</a>.</p>
+     </section>
+     <section>
+       <h2>Stage 2: Build a custom segment and check it against Shopify</h2>
+       <p>Next, I created a Klaviyo segment named <strong>CLEANUP — Old Never Purchased</strong>.</p>
+       <p>The segment included profiles that met all of these conditions:</p>
+       <ul>
+         <li><code>Placed Order</code> — zero times over all time.</li>
+         <li><code>Clicked Email</code> — zero times in the last 365 days.</li>
+         <li>Profile creation date — before December 23, 2025.</li>
+         <li>Can receive email marketing.</li>
+         <li><code>Received Email</code> — at least five times in the last 72 weeks.</li>
+         <li><code>Active on Site</code> — zero times in the last 365 days.</li>
+       </ul>
+       <p>The segment contained <strong>738 profiles</strong>.</p>
+       <figure class="figure figure-shot"><img loading="lazy" decoding="async" src="/images/alia_klaviyo_1.webp" width="1857" height="1546" alt="Klaviyo segment builder showing the CLEANUP — Old Never Purchased conditions."><figcaption>The CLEANUP — Old Never Purchased segment in Klaviyo. It combines order history, email clicks, profile age, marketing eligibility, received emails and recent on-site activity.</figcaption></figure>
+       <p>Before suppressing anyone, I compared these profiles with Shopify customer and order records.</p>
+       <p>The email match found very few orders. However, matching by phone number revealed <strong>five real buyers</strong> whose Shopify orders used a different email address.</p>
+       <p>Those five customers were excluded from the suppression batch and returned to the active profile pool. This was important: restoring a profile to active status does not itself create marketing consent, so eligibility for marketing emails still depends on the customer's actual consent status.</p>
+       <p>The other <strong>733 profiles were suppressed</strong>.</p>
+       <p>This custom segment did not overlap with the 512 profiles from the first stage. The segment required a profile to be able to receive email marketing, while the profiles from the built-in recommendation had already been suppressed.</p>
+       <p>The result was a more reliable cleanup than applying the Klaviyo recommendation alone.</p>
+     </section>
+     <section>
+       <h2>Stage 3: Review the remaining active database</h2>
+       <p>After the first two stages, I reviewed the remaining active database rather than stopping at the old, completely inactive contacts.</p>
+       <p>The API snapshot on December 25, 2026 showed:</p>
+       <div class="table-wrap">
+         <table>
+           <caption>Klaviyo API snapshot on 25 December 2026</caption>
+           <thead>
+             <tr>
+               <th scope="col">Metric</th>
+               <th scope="col">Count</th>
+             </tr>
+           </thead>
+           <tbody>
+             <tr>
+               <th scope="row">Total profiles</th>
+               <td>3,899</td>
+             </tr>
+             <tr>
+               <th scope="row">Active email profiles</th>
+               <td>2,412</td>
+             </tr>
+           </tbody>
+         </table>
+       </div>
+       <p>An active email profile in Klaviyo is a profile with an email address that is not suppressed for email. This is not the same as an email marketing subscriber: active profiles can include people who provided an email address at checkout without explicitly subscribing to marketing.</p>
+       <p>Klaviyo's <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/115000976672">billing documentation</a> explains how active and suppressed profiles affect the Profiles and Email plan.</p>
+       <p>For the final review, I checked the remaining active profiles against Shopify again, using both email and phone number.</p>
+       <p>A profile was considered for suppression only when all of the following were true:</p>
+       <ul>
+         <li>No purchase could be found in Klaviyo or in Shopify using the email address or phone number.</li>
+         <li>The profile was at least 90 days old.</li>
+         <li>There had been no email clicks, cart activity or started checkouts during the previous 365 days.</li>
+         <li>There had been no more than one day with a recorded website visit, product view or collection view during that period.</li>
+       </ul>
+       <p>This produced a group of <strong>266 profiles</strong>:</p>
+       <ul>
+         <li><strong>34</strong> had no recorded day of website or product activity during the year.</li>
+         <li><strong>232</strong> had exactly one recorded day of such activity.</li>
+       </ul>
+       <p>This group was a separate stage, not a subset of the earlier 738-profile segment. Most of these profiles were either younger than one year or had a single day of recorded activity, so they did not qualify for the earlier, narrower segment.</p>
+       <p>I checked the group again before taking action. No one had become more active or placed an order in the meantime.</p>
+       <p>On December 28, 2026, I manually suppressed all <strong>266 profiles</strong>.</p>
+     </section>
+     <section>
+       <h2>What changed after the final suppression</h2>
+       <p>All 266 profiles received a manual email suppression status. They could no longer receive marketing email campaigns, and they were excluded from the active email profile count.</p>
+       <p>The API snapshots show the following:</p>
+       <div class="table-wrap">
+         <table>
+           <caption>Klaviyo API snapshots on 25 and 28 December 2026</caption>
+           <thead>
+             <tr>
+               <th scope="col">Metric</th>
+               <th scope="col">December 25, 2026</th>
+               <th scope="col">December 28, 2026</th>
+             </tr>
+           </thead>
+           <tbody>
+             <tr>
+               <th scope="row">Total profiles</th>
+               <td>3,899</td>
+               <td>3,906</td>
+             </tr>
+             <tr>
+               <th scope="row">Active email profiles</th>
+               <td>2,412</td>
+               <td>2,152</td>
+             </tr>
+           </tbody>
+         </table>
+       </div>
+       <p>Although 266 profiles were manually suppressed, the active profile count decreased by 260 between these two snapshots. The figures are not expected to match exactly because other profile changes also occurred in the account during the same period.</p>
+       <p>The main result was not just a lower active profile count. The additional Shopify checks helped avoid suppressing real customers whose historical purchases were missing from Klaviyo after the migration.</p>
+     </section>
+     <section>
+       <h2>What suppression changes — and what it does not</h2>
+       <p>The profiles were not permanently deleted. They remained in Klaviyo, with their historical records available.</p>
+       <p>Manual email suppression prevents a profile from receiving marketing emails and removes it from the active email profile count once the change has been processed.</p>
+       <p>However, suppression does not change the person's email consent status. A manually suppressed profile may still show an existing subscribed status, but it cannot receive marketing emails while suppressed. If the profile is later unsuppressed, it can receive marketing only when its consent status and remaining suppression rules allow it.</p>
+       <p>Approved transactional emails may still be sent to manually suppressed profiles under Klaviyo's rules. Hard-bounced and invalid email addresses are treated differently.</p>
+       <p>SMS eligibility is also separate: unsubscribing from SMS does not automatically remove an otherwise active email profile from the Profiles and Email billing count.</p>
+       <p>See <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/115005246108">Klaviyo's guide to suppressed email profiles</a>.</p>
+     </section>
+     <section>
+       <h2>What the account could move to next</h2>
+       <p>The plan selector showed a <strong>2,500 active profile / 25,000 email send plan at $60 per month</strong>, compared with the current <strong>5,000 active profile / 50,000 send plan at $100 per month</strong> at the time of the screenshot.</p>
+       <figure class="figure figure-shot"><img loading="lazy" decoding="async" src="/images/alia_klaviyo_4.webp" width="665" height="195" alt="Klaviyo Profiles and Email plan selector comparing the 2,500-profile and 5,000-profile plans."><figcaption>Klaviyo's plan selector showing the available 2,500 active profile / 25,000 email plan at $60 per month and the current 5,000 active profile / 50,000 email plan at $100 per month. The screenshot illustrates the available plan options; it does not confirm that a downgrade was completed.</figcaption></figure>
+       <p>This showed that a smaller plan was available based on the active profile count. It did not, by itself, confirm that the downgrade had been completed. The required email sending volume still needed to be considered.</p>
+       <p>Klaviyo can take up to 72 hours to refresh the active profile count after a large cleanup. A lower plan must cover the account's active profile count.</p>
+       <p>Klaviyo also provides a separate Profiles auto-downgrade setting for eligible paid Profiles and Email plans. When enabled, it checks profile usage before renewal and applies an eligible downgrade in the next billing cycle. See <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/4405883690651">Klaviyo's upgrade and downgrade preferences</a>.</p>
+     </section>
+     <section>
+       <h2>Which profiles I left alone</h2>
+       <p>Not every profile without a recent purchase should be suppressed.</p>
+       <p>I left these groups for a separate decision:</p>
+       <ul>
+         <li>New contacts younger than 90 days.</li>
+         <li>Profiles that clicked an email, added something to the cart or started checkout.</li>
+         <li>People who visited the website or viewed products several times.</li>
+         <li>Previous customers who had placed an order more than a year ago.</li>
+       </ul>
+       <p>A customer who has not purchased recently is still a real customer. Removing every inactive buyer might lower the Klaviyo bill, but it could also remove a useful audience for future campaigns.</p>
+     </section>
+     <section>
+       <h2>How to keep the database clean</h2>
+       <p>A one-time cleanup is not enough. The same problems can return as new profiles enter the account.</p>
+       <p>For this store, a regular monthly or quarterly review should include:</p>
+       <ol>
+         <li>Reviewing Klaviyo's built-in suppression recommendation.</li>
+         <li>Checking long-term inactive segments against Shopify orders by both email and phone.</li>
+         <li>Keeping recent clicks, cart activity and checkout events separate from weak, one-time website activity.</li>
+         <li>Checking marketing consent separately from active profile status.</li>
+         <li>Reviewing the billing count after large cleanup operations and selecting a plan that matches both profile count and email sending needs.</li>
+       </ol>
+       <p>The goal is not to reduce the database as much as possible. It is to stop paying for profiles that have no realistic value while protecting real customers and people who still show signs of interest.</p>
+     </section>
+     <section>
+       <h2>The result</h2>
+       <p>The cleanup was completed in three separate stages:</p>
+       <ul>
+         <li><strong>512 profiles</strong> were identified and suppressed using Klaviyo's built-in recommendation.</li>
+         <li><strong>733 profiles</strong> were suppressed from the custom segment after five real buyers were found through Shopify phone-number matching and protected.</li>
+         <li><strong>266 additional profiles</strong> were manually suppressed after reviewing the remaining active database.</li>
+       </ul>
+       <p>In total, <strong>1,511 profiles were suppressed across the three stages</strong>.</p>
+       <p>The API comparison between December 25 and December 28 showed a reduction from 2,412 to 2,152 active email profiles.</p>
+       <p>The important part was not simply lowering the count. It was checking the data behind the count, finding customers hidden by incomplete migration history, and making suppression decisions based on actual purchase and engagement signals.</p>
+       <p>For another WooCommerce-to-Shopify project, see the <a class="inline-link" href="/work/alia-lingerie/">Alia Lingerie migration case</a>, the <a class="inline-link" href="/notes/woocommerce-to-shopify/">WooCommerce to Shopify migration checklist</a>, and the <a class="inline-link" href="/services/woocommerce-to-shopify/">WooCommerce to Shopify migration service</a>.</p>
+     </section>
+     <section class="cta-box" id="contact">
+  <h2>Request a free store review</h2>
+  <p class="offer">I’ll reply within 24 hours with a first look, the next step, and a preliminary estimate.</p>
+  <p class="after-send">I’ll look at the store, then send a first look and the next step. After that, updates go by email or Telegram at agreed milestones. I’m in Ukraine: EET (UTC+2) in winter, EEST (UTC+3) in summer.</p>
+  <p class="contact-email">Email: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a><br>Telegram: <a href="https://t.me/RomkaGall">@RomkaGall</a></p>
+  <form class="contact-form" action="https://formspree.io/f/mdezwnko" method="POST">
+    <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label>Store URL
+      <input name="store" type="text" inputmode="url" autocomplete="url" required placeholder="https://yourstore.com">
+    </label>
+    <label>Your email
+      <input name="email" type="email" autocomplete="email" required placeholder="you@store.com">
+    </label>
+    <label>What should I look at
+      <textarea name="change" rows="4" required placeholder="A slow page, a missing feature, or I’m not sure yet"></textarea>
+    </label>
+    <button class="btn" type="submit">Send</button>
+    <p class="form-status" role="status" hidden></p>
+  </form>
+</section>
+  </div>
+</div></main><footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>Roman Galaniuk</span>
+    <span>Shopify developer in Ukraine</span>
+    <a href="/about/">About</a>
+    <a href="/notes/">Notes</a>
+    <a href="https://t.me/RomkaGall">Telegram</a>
+    <a href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/">LinkedIn</a>
+    <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
+  </div>
+</footer>
+<div class="dock"><a class="btn" href="#contact">Send your store URL</a></div>
+<script src="/js/site.js?v=site11"></script>
+</body>
+</html>

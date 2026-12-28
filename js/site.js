@@ -782,9 +782,12 @@
         if (!prose) return;
         if (!prose.querySelector(".figure, .shot-slide, [data-slider]")) return;
 
-        document.body.classList.add("case-media-page");
-        splitCaseSections(prose);
-        prose.querySelectorAll("[data-slider]").forEach(prepareSlider);
+        var isNoteArticle = /\/notes\/.+/.test(location.pathname);
+        if (!isNoteArticle) {
+            document.body.classList.add("case-media-page");
+            splitCaseSections(prose);
+            prose.querySelectorAll("[data-slider]").forEach(prepareSlider);
+        }
 
         var jobs = [
             loadStylesheet("/css/vendor/glightbox.min.css?v=site3"),

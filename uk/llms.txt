@@ -76,6 +76,7 @@ Telegram: https://t.me/RomkaGall
 
 ## Нотатки
 
+- [Як скоротити активні профілі Klaviyo без втрати покупців](https://romangalaniuk.com/uk/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/)
 - [Фриланс Shopify-розробник чи агенція: що підходить вашому магазину?](https://romangalaniuk.com/uk/notes/freelance-shopify-developer-vs-agency/)
 - [Чекліст SEO сторінки товару в Shopify](https://romangalaniuk.com/uk/notes/shopify-technical-seo/)
 - [Чекліст міграції з WooCommerce на Shopify](https://romangalaniuk.com/uk/notes/woocommerce-to-shopify/)

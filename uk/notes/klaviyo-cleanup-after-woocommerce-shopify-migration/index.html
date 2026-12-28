@@ -1,0 +1,302 @@
+<!-- generated from src; edit src and run node src/build.js -->
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Як очистити базу Klaviyo після міграції з WooCommerce на Shopify</title>
+  <meta name="description" content="Практичний кейс очищення Klaviyo після міграції на Shopify: перевірка замовлень за телефоном і email та безпечне скорочення активних профілів.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://romangalaniuk.com/uk/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/">
+  <link rel="alternate" hreflang="en" href="https://romangalaniuk.com/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/">
+  <link rel="alternate" hreflang="uk" href="https://romangalaniuk.com/uk/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/">
+  <link rel="alternate" hreflang="de" href="https://romangalaniuk.com/de/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/">
+  <link rel="alternate" hreflang="x-default" href="https://romangalaniuk.com/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="de_DE">
+  <link rel="icon" href="/images/favicon.ico?v=r3" sizes="any">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png?v=r3">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:site_name" content="Роман Галанюк">
+  <meta property="og:title" content="Як очистити базу Klaviyo після міграції з WooCommerce на Shopify">
+  <meta property="og:description" content="Практичний кейс очищення Klaviyo після міграції на Shopify: перевірка замовлень за телефоном і email та безпечне скорочення активних профілів.">
+  <meta property="og:url" content="https://romangalaniuk.com/uk/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/">
+  <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Роман Галанюк, Shopify-розробник">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Як очистити базу Klaviyo після міграції з WooCommerce на Shopify">
+  <meta name="twitter:description" content="Практичний кейс очищення Klaviyo після міграції на Shopify: перевірка замовлень за телефоном і email та безпечне скорочення активних профілів.">
+  <meta name="twitter:image" content="https://romangalaniuk.com/images/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css?v=site29">
+  <script type="application/ld+json">
+  {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Як скоротити активні профілі Klaviyo без втрати покупців",
+      "description": "Практичний кейс очищення Klaviyo після міграції на Shopify: перевірка замовлень за телефоном і email та безпечне скорочення активних профілів.",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "author": {
+        "@type": "Person",
+        "@id": "https://romangalaniuk.com/#roman",
+        "name": "Роман Галанюк",
+        "url": "https://romangalaniuk.com/uk/about/"
+      },
+      "publisher": { "@id": "https://romangalaniuk.com/#roman" },
+      "mainEntityOfPage": "https://romangalaniuk.com/uk/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/",
+      "image": "https://romangalaniuk.com/images/og.jpg",
+      "inLanguage": "uk"
+    }
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-R40ZEQTCLN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-R40ZEQTCLN');
+  </script>
+</head>
+<body><header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/uk/">Роман Галанюк</a>
+    <button class="nav-toggle" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Головне">
+      <ul>
+        <li><a href="/uk/services/">Послуги</a></li>
+        <li><a href="/uk/work/">Роботи</a></li>
+        <li><a href="/uk/studios/">Студіям</a></li>
+        <li><a href="/uk/notes/" aria-current="page">Нотатки</a></li>
+        <li class="lang-switch"><a href="/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/" hreflang="en" lang="en">EN</a><span aria-hidden="true">/</span><a href="/uk/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/" hreflang="uk" lang="uk" aria-current="page">UA</a><span aria-hidden="true">/</span><a href="/de/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/" hreflang="de" lang="de">DE</a></li>
+        <li><a href="#contact" class="nav-cta">Надішліть посилання на магазин</a></li>
+      </ul>
+    </nav>
+  </div>
+</header><main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/uk/">Роман Галанюк</a> · <a href="/uk/notes/">Нотатки</a> · Email-маркетинг</p>
+  <h1>Як скоротити активні профілі Klaviyo без втрати покупців</h1>
+  <p class="article-meta">Автор <a href="/uk/about/">Роман Галанюк</a> · Опубліковано <time datetime="2026-12-28">28 грудня 2026</time></p>
+  <div class="prose">
+     <section>
+       <p>Практичний кейс <a class="inline-link" href="/uk/work/alia-lingerie/">Alia Lingerie</a>: очищення бази Klaviyo після міграції з WooCommerce на Shopify без випадкового пригнічення профілів реальних покупців.</p>
+       <p>Після переїзду Alia Lingerie з WooCommerce на Shopify у червні 2025 року частина історичних замовлень неповністю потрапила до Klaviyo. Тому покупці, які замовляли раніше, могли відображатися в Klaviyo як контакти без жодного зафіксованого замовлення.</p>
+       <p>Звичайний фільтр «ніколи не купував» міг виключити з email-аудиторії реальних клієнтів. Тому очищення відбувалося в три етапи: вбудована рекомендація Klaviyo, власний сегмент із перевіркою замовлень у Shopify та окрема перевірка решти активних профілів.</p>
+     </section>
+     <section>
+       <h2>Чому після міграції очищати базу було ризиковано</h2>
+       <p>Метрика Klaviyo <code>Placed Order = 0</code> за весь час більше не була достатньо надійною сама по собі.</p>
+       <p>Покупець міг мати реальне замовлення в Shopify, але відповідна подія покупки не з'являлася в Klaviyo. Зіставлення лише за email також було недостатнім: деякі клієнти оформлювали замовлення з іншою адресою електронної пошти.</p>
+       <p>Тому кожен сегмент для очищення потрібно було перевіряти за даними Shopify, використовуючи і email, і номер телефону.</p>
+       <p>Я також не використовував відкриття листів як основний сигнал залученості. Apple Mail Privacy Protection може автоматично завантажувати пікселі відстеження, навіть якщо людина фактично не відкривала й не читала листа. Klaviyo пояснює це в <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/4416803987739">документації про Apple Mail Privacy Protection</a>.</p>
+     </section>
+     <section>
+       <h2>Етап 1. Почали з вбудованої рекомендації Klaviyo</h2>
+       <p>Спочатку я перевірив рекомендацію, яка доступна на сторінці Suppressed profiles у Klaviyo.</p>
+       <p>Вбудована рекомендація допомагає знайти давно неактивні профілі. На момент цього очищення вона використовувала такі критерії:</p>
+       <ul>
+         <li>Профіль міг отримувати email-маркетинг, і протягом попередніх 90 днів його не пригнічували.</li>
+         <li>Профіль був створений щонайменше 365 днів тому.</li>
+         <li>За приблизно останні 72 тижні він отримав щонайменше п'ять листів.</li>
+         <li>Людина жодного разу не відкривала й не натискала листи.</li>
+         <li>Не було зафіксовано відвідувань сайту, переглядів товарів, початку оформлення замовлення або покупок.</li>
+       </ul>
+       <p>23 грудня 2026 року Klaviyo запропонував пригнітити <strong>512 профілів</strong>. Рекомендацію застосували того самого дня.</p>
+       <p>Після цього сторінка Suppression показувала нуль профілів, рекомендованих для пригнічення, а датою останнього застосування було зазначено 23 грудня 2026 року.</p>
+       <figure class="figure figure-shot"><img loading="lazy" decoding="async" src="/images/alia_klaviyo_3.webp" width="473" height="258" alt="Сторінка Suppression у Klaviyo з нулем залишкових рекомендацій щодо пригнічення і датою останнього застосування 23 грудня 2026 року."><figcaption>Сторінка Suppression у Klaviyo після застосування рекомендації. На сторінці нуль профілів у рекомендації, а датою останнього застосування вказано 23 грудня 2026 року. Значення 1 754 — це загальна кількість пригнічених профілів в акаунті, а не кількість, додана цим очищенням.</figcaption></figure>
+       <p>Ця вбудована рекомендація стала хорошим першим фільтром, але для магазину після міграції її було недостатньо.</p>
+       <p>Вона спирається на події, записані в Klaviyo, і самостійно не звіряє замовлення Shopify за номером телефону. Крім того, вона враховує відкриття листів, на які може впливати Apple Mail Privacy Protection.</p>
+       <p>Тому я використав рекомендацію як перший етап очищення, а не як повний аудит бази.</p>
+       <p>Детальніше: <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/24312135764251">рекомендації Klaviyo щодо пригнічення профілів</a>.</p>
+     </section>
+     <section>
+       <h2>Етап 2. Створили власний сегмент і перевірили його за Shopify</h2>
+       <p>Потім я створив у Klaviyo сегмент <strong>CLEANUP — Old Never Purchased</strong>.</p>
+       <p>До нього потрапляли профілі, які одночасно відповідали всім умовам:</p>
+       <ul>
+         <li><code>Placed Order</code> — жодного разу за весь час.</li>
+         <li><code>Clicked Email</code> — жодного разу за останні 365 днів.</li>
+         <li>Дата створення профілю — раніше 23 грудня 2025 року.</li>
+         <li>Може отримувати email-маркетинг.</li>
+         <li><code>Received Email</code> — щонайменше п'ять разів за останні 72 тижні.</li>
+         <li><code>Active on Site</code> — жодного разу за останні 365 днів.</li>
+       </ul>
+       <p>У сегменті було <strong>738 профілів</strong>.</p>
+       <figure class="figure figure-shot"><img loading="lazy" decoding="async" src="/images/alia_klaviyo_1.webp" width="1857" height="1546" alt="Конструктор сегмента Klaviyo з умовами CLEANUP — Old Never Purchased."><figcaption>Сегмент CLEANUP — Old Never Purchased у Klaviyo. Він поєднує історію замовлень, кліки по email, вік профілю, можливість отримувати маркетинг, отримані листи й недавню активність на сайті.</figcaption></figure>
+       <p>Перед пригніченням я зіставив ці профілі з даними клієнтів і замовлень у Shopify.</p>
+       <p>За email знайшлося дуже мало замовлень. Але перевірка за номером телефону виявила <strong>п'ятьох реальних покупців</strong>, які оформлювали замовлення в Shopify з іншою адресою електронної пошти.</p>
+       <p>Цих п'ятьох клієнтів виключили зі списку для пригнічення та повернули їхні профілі до активної бази. Важливо: повернення профілю в активний стан саме по собі не створює згоди на маркетингові розсилки. Можливість надсилати таким клієнтам маркетингові листи все одно залежить від фактичного статусу згоди.</p>
+       <p>Решту <strong>733 профілів пригнітили</strong>.</p>
+       <p>Цей сегмент не перетинався з першою групою із 512 профілів. У власному сегменті була умова, що профіль може отримувати email-маркетинг, тоді як профілі з першого етапу вже були пригнічені.</p>
+       <p>Так вдалося провести точніше очищення, ніж якби використовувалася лише рекомендація Klaviyo.</p>
+     </section>
+     <section>
+       <h2>Етап 3. Перевірили решту активної бази</h2>
+       <p>Після перших двох етапів я перевірив усю решту активних профілів, а не зупинився лише на старих повністю неактивних контактах.</p>
+       <p>За даними API станом на 25 грудня 2026 року:</p>
+       <div class="table-wrap">
+         <table>
+           <caption>Знімок API Klaviyo на 25 грудня 2026 року</caption>
+           <thead>
+             <tr>
+               <th scope="col">Показник</th>
+               <th scope="col">Кількість</th>
+             </tr>
+           </thead>
+           <tbody>
+             <tr>
+               <th scope="row">Усього профілів</th>
+               <td>3 899</td>
+             </tr>
+             <tr>
+               <th scope="row">Активних email-профілів</th>
+               <td>2 412</td>
+             </tr>
+           </tbody>
+         </table>
+       </div>
+       <p>Активний email-профіль у Klaviyo — це профіль з адресою електронної пошти, який не пригнічений для email. Це не те саме, що підписник на маркетингові розсилки: серед активних можуть бути люди, які залишили email під час оформлення замовлення, але явно не підписувалися на маркетинг.</p>
+       <p>У <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/115000976672">документації Klaviyo про оплату</a> пояснюється, як активні та пригнічені профілі впливають на тариф Profiles and Email.</p>
+       <p>Для фінальної перевірки я знову зіставив решту активних профілів із Shopify — за email і телефоном.</p>
+       <p>Профіль розглядали для пригнічення лише тоді, коли одночасно виконувалися такі умови:</p>
+       <ul>
+         <li>Не було покупки ні в Klaviyo, ні в Shopify за email або номером телефону.</li>
+         <li>Вік профілю становив щонайменше 90 днів.</li>
+         <li>За останні 365 днів не було кліків по email, додавання товарів у кошик або початку оформлення замовлення.</li>
+         <li>За цей період був максимум один день із зафіксованим відвідуванням сайту, переглядом товару або колекції.</li>
+       </ul>
+       <p>У результаті сформували групу з <strong>266 профілів</strong>:</p>
+       <ul>
+         <li><strong>34</strong> не мали жодного зафіксованого дня активності на сайті або в переглядах товарів протягом року.</li>
+         <li><strong>232</strong> мали рівно один такий день.</li>
+       </ul>
+       <p>Ця група була окремим етапом, а не частиною попереднього сегмента із 738 профілів. Більшість контактів були або молодшими за рік, або мали один день зафіксованої активності, тому не відповідали умовам попереднього, вужчого сегмента.</p>
+       <p>Перед дією групу перевірили повторно. За цей час ніхто не став активнішим і не зробив замовлення.</p>
+       <p>28 грудня 2026 року всі <strong>266 профілів пригнітили вручну</strong>.</p>
+     </section>
+     <section>
+       <h2>Що змінилося після фінального пригнічення</h2>
+       <p>Усі 266 профілів отримали статус ручного пригнічення для email. Вони більше не могли отримувати маркетингові email-розсилки й були виключені з ліміту активних email-профілів.</p>
+       <p>Датовані знімки API показують такі значення:</p>
+       <div class="table-wrap">
+         <table>
+           <caption>Знімки API Klaviyo на 25 і 28 грудня 2026 року</caption>
+           <thead>
+             <tr>
+               <th scope="col">Показник</th>
+               <th scope="col">25 грудня 2026</th>
+               <th scope="col">28 грудня 2026</th>
+             </tr>
+           </thead>
+           <tbody>
+             <tr>
+               <th scope="row">Усього профілів</th>
+               <td>3 899</td>
+               <td>3 906</td>
+             </tr>
+             <tr>
+               <th scope="row">Активних email-профілів</th>
+               <td>2 412</td>
+               <td>2 152</td>
+             </tr>
+           </tbody>
+         </table>
+       </div>
+       <p>Хоча вручну пригнітили 266 профілів, активний лічильник між цими двома знімками зменшився на 260. Значення не зобов'язані збігатися точно, оскільки протягом цього періоду в акаунті відбувалися й інші зміни профілів.</p>
+       <p>Головний результат полягав не лише в зменшенні кількості активних профілів. Додаткова звірка із Shopify допомогла уникнути пригнічення реальних клієнтів, чиї історичні покупки не потрапили до Klaviyo після міграції.</p>
+     </section>
+     <section>
+       <h2>Що змінює пригнічення, а що — ні</h2>
+       <p>Профілі не видаляли назавжди. Вони залишилися в Klaviyo разом з історичними даними.</p>
+       <p>Ручне пригнічення email забороняє профілю отримувати маркетингові листи та після обробки виключає його з ліміту активних email-профілів.</p>
+       <p>Однак пригнічення не змінює статус згоди людини на розсилку. Профіль може залишатися позначеним як підписаний, але не отримуватиме маркетингових листів, поки має статус пригніченого. Якщо згодом ручне пригнічення зняти, можливість маркетингової відправки залежатиме від статусу згоди та інших обмежень.</p>
+       <p>Схвалені транзакційні листи за правилами Klaviyo можуть надсилатися профілям із ручним пригніченням. Для адрес із hard bounce або недійсною адресою діють інші правила.</p>
+       <p>Статус SMS також обліковується окремо: відписка від SMS сама по собі не виключає email-профіль з активного ліміту Profiles and Email.</p>
+       <p>Детальніше: <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/115005246108">документація Klaviyo про пригнічені email-профілі</a>.</p>
+     </section>
+     <section>
+       <h2>На який тариф можна було перейти далі</h2>
+       <p>У виборі тарифу Klaviyo відображав варіант <strong>2 500 активних профілів і 25 000 email-відправлень за $60 на місяць</strong> порівняно з поточним тарифом <strong>5 000 активних профілів і 50 000 відправлень за $100 на місяць</strong> на момент знімка.</p>
+       <figure class="figure figure-shot"><img loading="lazy" decoding="async" src="/images/alia_klaviyo_4.webp" width="665" height="195" alt="Вибір тарифу Klaviyo Profiles and Email з порівнянням планів на 2 500 і 5 000 профілів."><figcaption>Вибір тарифу Klaviyo з доступним планом 2 500 активних профілів / 25 000 email за $60 на місяць і поточним планом 5 000 активних профілів / 50 000 email за $100 на місяць. Знімок показує доступні варіанти тарифу; він не підтверджує, що зниження вже виконано.</figcaption></figure>
+       <p>Це показувало, що за кількістю активних профілів акаунт відповідав нижчому тарифу. Але сам знімок не підтверджує, що перехід уже був завершений. Також потрібно враховувати необхідний обсяг email-відправлень.</p>
+       <p>Після масового очищення Klaviyo може оновлювати активний лічильник до 72 годин. Нижчий тариф має покривати фактичну кількість активних профілів.</p>
+       <p>Для платних планів Profiles and Email Klaviyo також має окреме налаштування автоматичного зниження тарифу за кількістю профілів. Якщо воно активоване, платформа перевіряє використання перед продовженням підписки, а доступне зниження застосовується в наступному розрахунковому циклі. Детальніше: <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/4405883690651">налаштування підвищення та зниження тарифу Klaviyo</a>.</p>
+     </section>
+     <section>
+       <h2>Які профілі я поки залишив</h2>
+       <p>Не кожен контакт без недавньої покупки потребує пригнічення.</p>
+       <p>Я залишив для окремого рішення такі групи:</p>
+       <ul>
+         <li>Нові контакти молодші за 90 днів.</li>
+         <li>Профілі, які натискали листи, додавали товари в кошик або починали оформлення замовлення.</li>
+         <li>Люди, які кілька разів відвідували сайт або переглядали товари.</li>
+         <li>Попередні покупці, які зробили замовлення понад рік тому.</li>
+       </ul>
+       <p>Людина, яка давно нічого не купувала, все одно залишається реальним клієнтом. Видалення всіх неактивних покупців може зменшити рахунок Klaviyo, але водночас позбавити магазин корисної аудиторії для майбутніх кампаній.</p>
+     </section>
+     <section>
+       <h2>Як підтримувати чистоту бази надалі</h2>
+       <p>Одного очищення недостатньо. Та сама проблема може повторюватися, коли в акаунті з'являються нові профілі.</p>
+       <p>Для цього магазину регулярна перевірка раз на місяць або квартал має включати:</p>
+       <ol>
+         <li>Перегляд вбудованої рекомендації Klaviyo щодо пригнічення.</li>
+         <li>Зіставлення довгостроково неактивних сегментів із замовленнями Shopify за email і телефоном.</li>
+         <li>Окрему оцінку недавніх кліків, кошиків і початків checkout та слабкої одноразової активності на сайті.</li>
+         <li>Перевірку згоди на маркетинг окремо від активного статусу профілю.</li>
+         <li>Перевірку білінгового лічильника після масштабного очищення та вибір тарифу з урахуванням кількості профілів і потреби у відправленнях.</li>
+       </ol>
+       <p>Мета — не скоротити базу за будь-яку ціну. Потрібно перестати платити за контакти без реальної цінності, але при цьому зберегти покупців і людей, які ще проявляють інтерес.</p>
+     </section>
+     <section>
+       <h2>Результат</h2>
+       <p>Очищення пройшло в три окремі етапи:</p>
+       <ul>
+         <li><strong>512 профілів</strong> виявили за вбудованою рекомендацією Klaviyo та пригнітили.</li>
+         <li><strong>733 профілі</strong> пригнітили з власного сегмента після того, як п'ятьох реальних покупців знайшли за збігом номерів телефонів у Shopify та захистили від пригнічення.</li>
+         <li>Ще <strong>266 профілів</strong> пригнітили вручну після повторної перевірки решти активної бази.</li>
+       </ul>
+       <p>Загалом у межах трьох етапів було пригнічено <strong>1 511 профілів</strong>.</p>
+       <p>Порівняння API за 25–28 грудня показало скорочення кількості активних email-профілів з 2 412 до 2 152.</p>
+       <p>Важливо було не просто зменшити лічильник. Потрібно було перевірити дані за ним, знайти клієнтів, прихованих через неповну історію міграції, і приймати рішення про пригнічення на основі реальних покупок та сигналів залученості.</p>
+       <p>Також можна переглянути <a class="inline-link" href="/uk/work/alia-lingerie/">кейс міграції Alia Lingerie</a>, <a class="inline-link" href="/uk/notes/woocommerce-to-shopify/">чекліст міграції WooCommerce на Shopify</a> і <a class="inline-link" href="/uk/services/woocommerce-to-shopify/">послугу міграції з WooCommerce на Shopify</a>.</p>
+     </section>
+     <section class="cta-box" id="contact">
+  <h2>Замовте безкоштовний розбір магазину</h2>
+  <p class="offer">Відповім протягом 24 годин першим розбором, наступним кроком і попередньою оцінкою.</p>
+  <p class="after-send">Подивлюсь магазин і надішлю перший розбір і наступний крок. Далі оновлення йдуть поштою або в Telegram на узгоджених етапах. Я в Україні: EET (UTC+2) взимку, EEST (UTC+3) влітку.</p>
+  <p class="contact-email">Пошта: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a><br>Telegram: <a href="https://t.me/RomkaGall">@RomkaGall</a></p>
+  <form class="contact-form" action="https://formspree.io/f/mdezwnko" method="POST">
+    <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label>Посилання на магазин
+      <input name="store" type="text" inputmode="url" autocomplete="url" required placeholder="https://yourstore.com">
+    </label>
+    <label>Ваша пошта
+      <input name="email" type="email" autocomplete="email" required placeholder="you@store.com">
+    </label>
+    <label>На що подивитись
+      <textarea name="change" rows="4" required placeholder="Повільна сторінка, бракує функції або ще не знаю, з чого почати"></textarea>
+    </label>
+    <button class="btn" type="submit">Надіслати</button>
+    <p class="form-status" role="status" hidden></p>
+  </form>
+</section>
+  </div>
+</div></main><footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>Роман Галанюк</span>
+    <span>Shopify-розробник в Україні</span>
+    <a href="/uk/about/">Про мене</a>
+    <a href="/uk/notes/">Нотатки</a>
+    <a href="https://t.me/RomkaGall">Telegram</a>
+    <a href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/">LinkedIn</a>
+    <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
+  </div>
+</footer>
+<div class="dock"><a class="btn" href="#contact">Надішліть посилання на магазин</a></div>
+<script src="/js/site.js?v=site11"></script>
+</body>
+</html>

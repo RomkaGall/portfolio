@@ -76,6 +76,7 @@ Diese drei Projekte wurden nicht auf Shopify gebaut.
 
 ## Notizen
 
+- [Aktive Klaviyo-Profile reduzieren, ohne Kunden zu verlieren](https://romangalaniuk.com/de/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/)
 - [Freiberuflicher Shopify-Entwickler oder Agentur: Was passt zu Ihrem Shop?](https://romangalaniuk.com/de/notes/freelance-shopify-developer-vs-agency/)
 - [SEO-Checkliste für die Shopify-Produktseite](https://romangalaniuk.com/de/notes/shopify-technical-seo/)
 - [Checkliste für die Migration von WooCommerce zu Shopify](https://romangalaniuk.com/de/notes/woocommerce-to-shopify/)
