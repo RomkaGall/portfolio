@@ -1,0 +1,95 @@
+<main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/services/">Services</a> · PrestaShop to Shopify</p>
+  <h1>PrestaShop to Shopify Migration</h1>
+  <div class="prose">
+     <section>
+       <p>I plan and implement a PrestaShop to Shopify migration: product data, combinations, customers, orders, custom functionality, SEO redirects, and the storefront work Shopify still needs. Combinations, customer groups, specific prices, modules, and multilingual catalogs do not copy across as PrestaShop stored them. Send the PrestaShop URL and the records you cannot lose. I’ll reply within 24 hours with a first look and an estimate. Published migration examples on this site are WooCommerce stores: <a class="inline-link" href="/work/alia-lingerie/">Alia Lingerie</a> and <a class="inline-link" href="/work/vector-ebike/">Vector Ebike</a>. They show how I check transferred records and rebuilt buying steps. They are not PrestaShop cases.</p>
+     </section>
+     <section>
+       <h2>What can be migrated?</h2>
+       <p>The catalog and history we agree can move. Each PrestaShop field needs a Shopify destination before import.</p>
+       <div class="table-wrap">
+         <table>
+           <caption>PrestaShop data and the matching Shopify check</caption>
+           <thead>
+             <tr>
+               <th scope="col">On PrestaShop</th>
+               <th scope="col">What to check on Shopify</th>
+             </tr>
+           </thead>
+           <tbody>
+             <tr>
+               <th scope="row">Products, combinations, and images</th>
+               <td>Each combination becomes a variant with its own reference, price, stock, and image where the store uses them.</td>
+             </tr>
+             <tr>
+               <th scope="row">Attributes and features</th>
+               <td>Attributes that shoppers buy become options. Features often become metafields or filters. Shopify allows up to three options on a product.</td>
+             </tr>
+             <tr>
+               <th scope="row">Categories</th>
+               <td>Nested PrestaShop categories need a collection plan. A category tree does not become Shopify navigation by itself.</td>
+             </tr>
+             <tr>
+               <th scope="row">Customers, addresses, and orders</th>
+               <td>Names, emails, addresses, and order history if the store needs them. Passwords do not transfer.</td>
+             </tr>
+             <tr>
+               <th scope="row">CMS pages, SEO fields, and URLs</th>
+               <td>Pages you keep, meta titles and descriptions, and 301 redirects from old product, category, and CMS URLs.</td>
+             </tr>
+           </tbody>
+         </table>
+       </div>
+     </section>
+     <section>
+       <h2>What needs to be rebuilt?</h2>
+       <p>PrestaShop modules and overrides do not become Shopify apps by import. List every module the store or staff still depend on: payments, shipping, filters, SEO, mail, checkout extras, and back-office jobs. Some jobs exist in Shopify. Some need an app. Some need theme code.</p>
+       <ul>
+         <li>Customer groups and group prices. Map who sees which price before you switch. Shopify B2B catalogs, customer tags, or a planned discount setup may replace a PrestaShop group, depending on the store.</li>
+         <li>Specific prices, cart rules, and catalog discounts. Write down the rules that still have to work on launch day.</li>
+         <li>Multistore. One PrestaShop install can run several shops. Shopify uses Markets, extra stores, or both. That choice belongs in the audit.</li>
+         <li>Multilingual catalog. Product, category, and CMS translations need a Shopify language plan, not only a default-language import.</li>
+         <li>Custom product pages and buying steps. If shoppers configure a product, that step is theme or app work after the records move.</li>
+       </ul>
+     </section>
+     <section>
+       <h2>How the migration works</h2>
+       <ol>
+         <li>Store audit. Combinations, modules, languages, shops, customer groups, and the URLs that still receive visits.</li>
+         <li>Data mapping. Each combination, feature, category, and price rule gets a Shopify destination or a rebuild note.</li>
+         <li>Shopify setup and development. Theme, languages, collections, and any module job that has to keep working.</li>
+         <li>Test migration. Sample combinations, a customer, an order, and one translated product are compared with PrestaShop.</li>
+         <li>SEO and functionality testing. Old URLs, search titles, checkout, and group prices if the store uses them.</li>
+         <li>Launch and post-migration checks. Redirects go live with the store. Search Console is checked for leftover 404s.</li>
+       </ol>
+     </section>
+     <section>
+       <h2>Common PrestaShop migration challenges</h2>
+       <ul>
+         <li>Combinations that use more than three attribute groups. Shopify’s three-option limit forces a mapping decision.</li>
+         <li>Friendly URLs and ID-based URLs. PrestaShop product and category addresses often include IDs and rewritten slugs. Each old URL that still receives visits needs a 301 to the new Shopify page.</li>
+         <li>Specific prices that depend on a customer group, country, or quantity. Those rules need a Shopify equivalent before launch.</li>
+         <li>A module that changes checkout, mail, or stock. The storefront can look complete while a staff job is missing.</li>
+         <li>A second language or a second shop that was not in the first import. Check those catalogs separately.</li>
+       </ul>
+       <p>The expert note is <a class="inline-link" href="/notes/prestashop-to-shopify/">PrestaShop to Shopify: what transfers and what needs rebuilding</a>. Redirect work also sits with <a class="inline-link" href="/services/shopify-technical-seo/">technical SEO</a>.</p>
+     </section>
+     <section>
+       <h2>Relevant Shopify projects</h2>
+       <p>This site does not publish a PrestaShop case. The published migrations are WooCommerce: Alia Lingerie, where the product customizer had to be rebuilt, and Vector Ebike, where products, customers, and orders moved with the store. Use those cases to see how transferred records and rebuilt storefront work are checked. Use this page for the PrestaShop-specific mapping.</p>
+       <p>Other platform pages: <a class="inline-link" href="/services/woocommerce-to-shopify/">WooCommerce to Shopify</a> and <a class="inline-link" href="/services/bigcommerce-to-shopify/">BigCommerce to Shopify</a>.</p>
+     </section>
+     <section>
+       <h2>Questions about a PrestaShop to Shopify migration</h2>
+       <h3>Do product combinations transfer as Shopify variants?</h3>
+       <p>They can, when each combination maps to a variant with its own reference, price, and stock. Combinations that use more than three attribute groups need a mapping decision first. After a test import, open the same sample products and compare combinations with PrestaShop.</p>
+       <h3>Can customer groups and specific prices stay the same?</h3>
+       <p>Not as PrestaShop stored them. Write down each group, who belongs to it, and which prices they see. Then we choose the Shopify setup that can carry those jobs.</p>
+       <h3>What happens to PrestaShop modules?</h3>
+       <p>They stay on PrestaShop. Each module needs a replacement decision: Shopify, an app, theme code, or a staff process that changes.</p>
+       <h3>What should I send?</h3>
+       <p>The PrestaShop URL, the languages and shops in use, and the records you cannot lose. Add one product with combinations, one customer group if you use groups, and the modules staff cannot work without.</p>
+     </section>
+     {{form}}</div>
+</div></main>

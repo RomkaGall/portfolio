@@ -69,8 +69,12 @@ function renderForm(lang, kind) {
     return fill(tpl("form-home.html"), {
       heading: t.form.heading,
       homeOffer: t.form.homeOffer,
+      afterSend: t.form.afterSend,
       emailLabel: t.form.emailLabel,
+      telegramLabel: t.form.telegramLabel,
       email: site.email,
+      telegram: site.telegram,
+      telegramHandle: "@" + site.telegram.replace(/^https:\/\/t\.me\//, ""),
       formAction: site.formAction,
       storeLabel: t.form.store,
       emailField: t.form.email,
@@ -85,8 +89,12 @@ function renderForm(lang, kind) {
   return fill(tpl("form.html"), {
     heading: form.heading,
     offer: form.offer,
+    afterSend: form.afterSend,
     emailLabel: t.form.emailLabel,
+    telegramLabel: t.form.telegramLabel,
     email: site.email,
+    telegram: site.telegram,
+    telegramHandle: "@" + site.telegram.replace(/^https:\/\/t\.me\//, ""),
     formAction: site.formAction,
     optionalAttr: studio ? " data-optional-store" : "",
     storeLabel: form.store,
@@ -110,6 +118,7 @@ function renderHeader(lang, page) {
     name: t.name,
     openMenu: t.openMenu,
     navAria: t.navAria,
+    services: langPath(lang, "/services/"),
     currentServices: currentAttr(page.nav, "services"),
     navServices: t.nav.services,
     work: langPath(lang, "/work/"),
@@ -217,6 +226,7 @@ function pageRank(page) {
   if (page.id === "about") return "1";
   if (page.id === "work") return "2";
   if (page.id === "studios") return "3";
+  if (page.id === "services") return "3-services";
   if (page.id.startsWith("services-")) return "4-" + page.id;
   if (page.id === "notes") return "5";
   if (page.id.startsWith("notes-")) return "6-" + page.id;

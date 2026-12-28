@@ -2,31 +2,31 @@
   "id": "notes-woocommerce-to-shopify",
   "langs": {
     "de": {
-      "title": "Was wird von WooCommerce nach Shopify übernommen?",
-      "description": "Eine Checkliste für WooCommerce zu Shopify: Produkte, Varianten, Bilder, Kunden, Bestellungen, Passwort-Zurücksetzung, 301-Weiterleitungen, Meta-Tags und eine Search-Console-Prüfung nach dem Launch.",
+      "title": "Checkliste für die Migration von WooCommerce zu Shopify",
+      "description": "Eine Checkliste für WooCommerce zu Shopify: Produkte, Varianten, Bilder, Kunden, Bestellungen, Passwörter, Gutscheine, 301-Weiterleitungen, Meta-Tags und Search Console nach dem Launch.",
       "ogType": "article",
       "ogImage": "https://romangalaniuk.com/images/og.jpg",
       "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
-      "lastmod": "2026-12-24",
-      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Article\",\n    \"headline\": \"Was wird von WooCommerce nach Shopify übernommen?\",\n    \"description\": \"Eine Checkliste für WooCommerce zu Shopify: Produkte, Varianten, Bilder, Kunden, Bestellungen, Passwort-Zurücksetzung, 301-Weiterleitungen, Meta-Tags und eine Search-Console-Prüfung nach dem Launch.\",\n    \"datePublished\": \"2026-12-19\",\n    \"dateModified\": \"2026-12-21\",\n    \"author\": {\n      \"@type\": \"Person\",\n      \"@id\": \"https://romangalaniuk.com/#roman\",\n      \"name\": \"Roman Galaniuk\",\n      \"url\": \"https://romangalaniuk.com/de/about/\"\n    },\n    \"publisher\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n    \"mainEntityOfPage\": \"https://romangalaniuk.com/de/notes/woocommerce-to-shopify/\",\n    \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n    \"inLanguage\": \"de\"\n  }"
+      "lastmod": "2026-12-28",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Article\",\n    \"headline\": \"Checkliste für die Migration von WooCommerce zu Shopify\",\n    \"description\": \"Eine Checkliste für WooCommerce zu Shopify: Produkte, Varianten, Bilder, Kunden, Bestellungen, Passwörter, Gutscheine, 301-Weiterleitungen, Meta-Tags und Search Console nach dem Launch.\",\n    \"datePublished\": \"2026-12-19\",\n    \"dateModified\": \"2026-12-28\",\n    \"author\": {\n      \"@type\": \"Person\",\n      \"@id\": \"https://romangalaniuk.com/#roman\",\n      \"name\": \"Roman Galaniuk\",\n      \"url\": \"https://romangalaniuk.com/de/about/\"\n    },\n    \"publisher\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n    \"mainEntityOfPage\": \"https://romangalaniuk.com/de/notes/woocommerce-to-shopify/\",\n    \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n    \"inLanguage\": \"de\"\n  }"
     },
     "en": {
-      "title": "What Transfers from WooCommerce to Shopify?",
-      "description": "A WooCommerce to Shopify checklist: products, variants, images, customers, orders, password resets, 301 redirects, meta tags, and a Search Console check after launch.",
+      "title": "WooCommerce to Shopify Migration Checklist",
+      "description": "A WooCommerce to Shopify checklist: products, variants, images, customers, orders, passwords, coupons, 301 redirects, meta tags, and a Search Console check after launch.",
       "ogType": "article",
       "ogImage": "https://romangalaniuk.com/images/og.jpg",
       "ogAlt": "Roman Galaniuk, Shopify developer",
-      "lastmod": "2026-12-24",
-      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Article\",\n    \"headline\": \"What transfers from WooCommerce to Shopify?\",\n    \"description\": \"A WooCommerce to Shopify checklist: products, variants, images, customers, orders, password resets, 301 redirects, meta tags, and a Search Console check after launch.\",\n    \"datePublished\": \"2026-12-19\",\n    \"dateModified\": \"2026-12-21\",\n    \"author\": {\n      \"@type\": \"Person\",\n      \"@id\": \"https://romangalaniuk.com/#roman\",\n      \"name\": \"Roman Galaniuk\",\n      \"url\": \"https://romangalaniuk.com/about/\"\n    },\n    \"publisher\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n    \"mainEntityOfPage\": \"https://romangalaniuk.com/notes/woocommerce-to-shopify/\",\n    \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n    \"inLanguage\": \"en\"\n  }"
+      "lastmod": "2026-12-28",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Article\",\n    \"headline\": \"WooCommerce to Shopify Migration Checklist\",\n    \"description\": \"A WooCommerce to Shopify checklist: products, variants, images, customers, orders, passwords, coupons, 301 redirects, meta tags, and a Search Console check after launch.\",\n    \"datePublished\": \"2026-12-19\",\n    \"dateModified\": \"2026-12-28\",\n    \"author\": {\n      \"@type\": \"Person\",\n      \"@id\": \"https://romangalaniuk.com/#roman\",\n      \"name\": \"Roman Galaniuk\",\n      \"url\": \"https://romangalaniuk.com/about/\"\n    },\n    \"publisher\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n    \"mainEntityOfPage\": \"https://romangalaniuk.com/notes/woocommerce-to-shopify/\",\n    \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n    \"inLanguage\": \"en\"\n  }"
     },
     "uk": {
-      "title": "Що переїжджає з WooCommerce на Shopify?",
-      "description": "Чекліст перенесення з WooCommerce на Shopify: товари, варіанти, зображення, клієнти, замовлення, скидання паролів, 301-редиректи, мета-теги і перевірка Search Console після запуску.",
+      "title": "Чекліст міграції з WooCommerce на Shopify",
+      "description": "Чекліст перенесення з WooCommerce на Shopify: товари, варіанти, зображення, клієнти, замовлення, паролі, купони, 301-редиректи, мета-теги і перевірка Search Console після запуску.",
       "ogType": "article",
       "ogImage": "https://romangalaniuk.com/images/og.jpg",
       "ogAlt": "Роман Галанюк, Shopify-розробник",
-      "lastmod": "2026-12-24",
-      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Article\",\n    \"headline\": \"Що переїжджає з WooCommerce на Shopify?\",\n    \"description\": \"Чекліст перенесення з WooCommerce на Shopify: товари, варіанти, зображення, клієнти, замовлення, скидання паролів, 301-редиректи, мета-теги і перевірка Search Console після запуску.\",\n    \"datePublished\": \"2026-12-19\",\n    \"dateModified\": \"2026-12-21\",\n    \"author\": {\n      \"@type\": \"Person\",\n      \"@id\": \"https://romangalaniuk.com/#roman\",\n      \"name\": \"Роман Галанюк\",\n      \"url\": \"https://romangalaniuk.com/uk/about/\"\n    },\n    \"publisher\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n    \"mainEntityOfPage\": \"https://romangalaniuk.com/uk/notes/woocommerce-to-shopify/\",\n    \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n    \"inLanguage\": \"uk\"\n  }"
+      "lastmod": "2026-12-28",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Article\",\n    \"headline\": \"Чекліст міграції з WooCommerce на Shopify\",\n    \"description\": \"Чекліст перенесення з WooCommerce на Shopify: товари, варіанти, зображення, клієнти, замовлення, паролі, купони, 301-редиректи, мета-теги і перевірка Search Console після запуску.\",\n    \"datePublished\": \"2026-12-19\",\n    \"dateModified\": \"2026-12-28\",\n    \"author\": {\n      \"@type\": \"Person\",\n      \"@id\": \"https://romangalaniuk.com/#roman\",\n      \"name\": \"Роман Галанюк\",\n      \"url\": \"https://romangalaniuk.com/uk/about/\"\n    },\n    \"publisher\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n    \"mainEntityOfPage\": \"https://romangalaniuk.com/uk/notes/woocommerce-to-shopify/\",\n    \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n    \"inLanguage\": \"uk\"\n  }"
     }
   },
   "kind": "page",

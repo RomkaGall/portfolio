@@ -1,9 +1,10 @@
 # Roman Galaniuk
 
-> Roman Galaniuk ist freiberuflicher Shopify-Entwickler mit Sitz in der Ukraine. Er baut Themes aus Figma, individuelle Produktkonfiguratoren und Kompatibilitätssuche und arbeitet an laufenden Shopify-Shops. Er zieht Shops von einem anderen CMS auf Shopify um. WooCommerce ist ein Beispiel. Web seit 2018, Shopify seit 2020. 150+ Projekte, einschließlich kleiner Korrekturen. 19 Projekte sind im Portfolio. Englisch, Ukrainisch und Russisch.
+> Roman Galaniuk ist freiberuflicher Shopify-Entwickler mit Sitz in der Ukraine. Er baut Themes aus Figma, individuelle Produktkonfiguratoren und Kompatibilitätssuche und arbeitet an laufenden Shopify-Shops. Er plant und setzt Shopify-Migrationen von WooCommerce, PrestaShop und BigCommerce um. Veröffentlichte WooCommerce-Beispiele sind Alia Lingerie und Vector Ebike. Web seit 2018, Shopify seit 2020. 150+ Projekte, einschließlich kleiner Korrekturen. 19 Projekte sind im Portfolio. Englisch, Ukrainisch und Russisch.
 
 Portfolio: https://romangalaniuk.com/de/
 Alle Arbeiten: https://romangalaniuk.com/de/work/
+Alle Dienstleistungen: https://romangalaniuk.com/de/services/
 Ukrainisch: https://romangalaniuk.com/uk/
 Deutsch: https://romangalaniuk.com/de/
 Über mich: https://romangalaniuk.com/de/about/
@@ -12,16 +13,20 @@ LinkedIn: https://www.linkedin.com/in/roman-galaniuk-0bba70113/
 Telegram: https://t.me/RomkaGall
 Bewertungen: https://freelancehunt.com/freelancer/RomanGalaniuk.html (5.0 aus 30 Bewertungen)
 
-Senden Sie eine Shop-URL, Ihre E-Mail und was sich ändern soll. Er antwortet innerhalb von 24 Stunden mit einer kostenlosen Website-Analyse und einem Angebot.
+Senden Sie eine Shop-URL, Ihre E-Mail und eine kurze Notiz. Er antwortet innerhalb von 24 Stunden mit einem kostenlosen Shopify-Shop-Check und einer Einschätzung für den nächsten Schritt. Er sitzt in der Ukraine: EET (UTC+2) im Winter und EEST (UTC+3) im Sommer. Kontakt per E-Mail oder Telegram, mit Updates zu vereinbarten Meilensteinen.
 
 Studios können einen Figma-Link oder eine Aufgabenliste senden, wenn der Shop noch nicht live ist: https://romangalaniuk.com/de/studios/
 
 ## Dienstleistungen
 
+Vollständige Liste: https://romangalaniuk.com/de/services/
+
 - [Figma zu Shopify](https://romangalaniuk.com/de/services/figma-to-shopify/)
 - [Produktkonfigurator](https://romangalaniuk.com/de/services/shopify-product-configurator/)
 - [Kompatibilitätssuche](https://romangalaniuk.com/de/services/shopify-fitment-search/)
-- [Einen Shop auf Shopify umziehen](https://romangalaniuk.com/de/services/woocommerce-to-shopify/)
+- [WooCommerce-zu-Shopify-Migration](https://romangalaniuk.com/de/services/woocommerce-to-shopify/)
+- [PrestaShop-zu-Shopify-Migration](https://romangalaniuk.com/de/services/prestashop-to-shopify/)
+- [BigCommerce-zu-Shopify-Migration](https://romangalaniuk.com/de/services/bigcommerce-to-shopify/)
 - [Geschwindigkeit](https://romangalaniuk.com/de/services/shopify-speed-optimization/)
 - [Technisches SEO](https://romangalaniuk.com/de/services/shopify-technical-seo/)
 - [Shopify-Katalogarbeit mit KI](https://romangalaniuk.com/de/services/shopify-ai-integration/)
@@ -34,7 +39,7 @@ Vollständige Liste: https://romangalaniuk.com/de/work/
 
 - [Evamats](https://romangalaniuk.com/de/work/evamats/): individuelles Theme und Auto-Matten-Konfigurator im Theme für EVA-Automatten in Polen. Käufer wählen Fahrzeugmodell, Mattentyp, Farbe und Einfassung und sehen die Matte vor dem Warenkorb.
 - [Carvion Auto](https://romangalaniuk.com/de/work/carvion-auto/): live in sechs EU-Märkten. Theme aus Figma, Suche nach Fahrzeugmodell und der Konfigurator im Theme, übernommen von Evamats. Ein Shopify-Markets-Shop bedient .de, .cz, .it, .es, .fr und .lv.
-- [Vector Ebike](https://romangalaniuk.com/de/work/vector-ebike/): elektrische Motorräder, Deutschland, von Grund auf gebaut. Google Search Console für vectorebike.com, Suchtyp Web. Letzte 16 Monate, alle Suchanfragen, Markenname eingeschlossen: 166K Klicks, 6,85M Impressionen, 2,4 % CTR, durchschnittliche Position 7,3. Monatlich, Nov. 2025–Okt. 2026: von 50 auf 1.050 Klicks und von 1.000 auf 35.000 Impressionen pro Monat. Separate 16-Monats-Ansicht ohne die Suchanfrage “Vector”: 69,7K Klicks und 3,37M Impressionen. Andere markenbezogene Suchanfragen können weiterhin enthalten sein. KI hat Produkt-, Collection- und Artikeltexte entworfen; Spezifikationen wurden mit offiziellen Dokumenten abgeglichen, und der Kunde hat die Fakten vor der Veröffentlichung geprüft. Der Shop läuft außerdem auf Englisch, Deutsch und neun weiteren europäischen Sprachen. Separater Search-Console-Bericht, Performance → Generative AI features, Suchtyp Web (text): 11K Klicks, 387K Impressionen, 2,8 % CTR beim 16-Monats-Selektor; das Diagramm beginnt Mitte Mai 2026. Tageswerte: 26. Mai, 28 Klicks und 1.023 Impressionen; 13. Dezember, 81 Klicks und 2.348 Impressionen. Diese Zahlen nicht zu den Web-Suchsummen addieren.
+- [Vector Ebike](https://romangalaniuk.com/de/work/vector-ebike/): elektrische Motorräder, Deutschland, von WooCommerce auf Shopify umgezogen. Produkte, Kunden und Bestellungen übernommen. Google Search Console für vectorebike.com, Suchtyp Web. Letzte 16 Monate, alle Suchanfragen, Markenname eingeschlossen: 166K Klicks, 6,85M Impressionen, 2,4 % CTR, durchschnittliche Position 7,3. Monatlich, Nov. 2025–Okt. 2026: von 50 auf 1.050 Klicks und von 1.000 auf 35.000 Impressionen pro Monat. Separate 16-Monats-Ansicht ohne die Suchanfrage “Vector”: 69,7K Klicks und 3,37M Impressionen. Andere markenbezogene Suchanfragen können weiterhin enthalten sein. KI hat Produkt-, Collection- und Artikeltexte entworfen; Spezifikationen wurden mit offiziellen Dokumenten abgeglichen, und der Kunde hat die Fakten vor der Veröffentlichung geprüft. Der Shop läuft außerdem auf Englisch, Deutsch und neun weiteren europäischen Sprachen. Separater Search-Console-Bericht, Performance → Generative AI features, Suchtyp Web (text): 11K Klicks, 387K Impressionen, 2,8 % CTR beim 16-Monats-Selektor; das Diagramm beginnt Mitte Mai 2026. Tageswerte: 26. Mai, 28 Klicks und 1.023 Impressionen; 13. Dezember, 81 Klicks und 2.348 Impressionen. Diese Zahlen nicht zu den Web-Suchsummen addieren.
 - [UDC Parts](https://romangalaniuk.com/de/work/udc-parts/): von Grund auf aus Figma gebaut. Garten- und Kleinmotorenteile, Suche nach Teilemarke und Modell. Die SEO-Arbeit umfasste JSON-LD, Weiterleitungen und Meta-Vorlagen. B2B ist von der BSS-App auf Shopify B2B umgestiegen. Laborwerte von PageSpeed Insights für die getestete Seite: mobil von 40 auf 90, Desktop von 65 auf 99. Das sind keine Feldwerte der Core Web Vitals.
 - [Alia Lingerie](https://romangalaniuk.com/de/work/alia-lingerie/): von WooCommerce auf Shopify auf einem kostenlosen Theme. Produkte, Kunden und Bestellungen wurden übernommen; der Produktkonfigurator wurde im Theme neu gebaut.
 - [Clixo](https://romangalaniuk.com/de/work/clixo/): Shop-Abschnitte aus Figma im Team.
@@ -59,8 +64,11 @@ Diese drei Projekte wurden nicht auf Shopify gebaut.
 
 ## Notizen
 
+- [Freiberuflicher Shopify-Entwickler oder Agentur: Was passt zu Ihrem Shop?](https://romangalaniuk.com/de/notes/freelance-shopify-developer-vs-agency/)
 - [SEO-Checkliste für die Shopify-Produktseite](https://romangalaniuk.com/de/notes/shopify-technical-seo/)
-- [Was von WooCommerce nach Shopify übernommen wird](https://romangalaniuk.com/de/notes/woocommerce-to-shopify/)
+- [Checkliste für die Migration von WooCommerce zu Shopify](https://romangalaniuk.com/de/notes/woocommerce-to-shopify/)
+- [PrestaShop zu Shopify: Was wird übernommen, was muss neu gebaut werden?](https://romangalaniuk.com/de/notes/prestashop-to-shopify/)
+- [Checkliste für die Migration von BigCommerce zu Shopify](https://romangalaniuk.com/de/notes/bigcommerce-to-shopify/)
 - [Brauchen Sie eine App für einen Shopify-Produktkonfigurator?](https://romangalaniuk.com/de/notes/shopify-product-configurator-app/)
 - [Shopify B2B oder die BSS-App: was sich bei UDC Parts geändert hat](https://romangalaniuk.com/de/notes/shopify-b2b-bss/)
 - [Shopify Markets mit mehreren Domains: Carvion Auto in sechs EU-Ländern](https://romangalaniuk.com/de/notes/shopify-markets-domains/)

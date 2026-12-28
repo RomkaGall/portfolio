@@ -33,7 +33,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=site12">
+  <link rel="stylesheet" href="/css/style.css?v=site23">
   <script type="application/ld+json">
   {
       "@context": "https://schema.org",
@@ -74,7 +74,7 @@
     <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
     <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
       <ul>
-        <li><a href="/de/#services">Dienstleistungen</a></li>
+        <li><a href="/de/services/">Dienstleistungen</a></li>
         <li><a href="/de/work/" aria-current="page">Arbeiten</a></li>
         <li><a href="/de/studios/">Studios</a></li>
         <li><a href="/de/notes/">Notizen</a></li>
@@ -92,9 +92,10 @@
      <section><h2>Zusätzliche Upgrades werden als eigene Produkte hinzugefügt</h2><p>Nachdem der Käufer „Additional upgrades“ ausgewählt hat, werden diese Upgrades als separate Produkte in den Warenkorb gelegt. In diesem Warenkorb ist der Player eine Position mit der gewählten Speichergröße, Click-Wheel-Farbe, Rückseitenfarbe und Personalisierung. „Taptic Engine Upgrade“, „AirTag upgrade“ und „USB C upgrade“ stehen jeweils in einer eigenen Zeile, mit einer Produktnotiz, die den zugehörigen Player benennt.</p><figure class="figure"><img loading="lazy" decoding="async" src="/images/playermods_2.webp" width="1828" height="988" alt="Warenkorb von Player mods mit dem individualisierten iPod und getrennten Zeilen für Taptic Engine Upgrade, AirTag upgrade und USB C upgrade."><figcaption>Der Warenkorb führt den Player und jedes gewählte Upgrade als eigene Produkte.</figcaption></figure></section>
      <section><h2>Was die prüfende Person vor der Veröffentlichung testen konnte</h2><p>Ich habe den neuen Shop auf ein unveröffentlichtes Theme gestellt und für Design-Feedback und QA genutzt. Die visuelle Prüfung konnte beim passenden Figma-Frame beginnen. Die Funktionsprüfung beginnt auf der Produktseite: die iPod-Optionen wählen, ein Upgrade hinzufügen und prüfen, ob das Upgrade als eigenes Produkt im Warenkorb erscheint. Wenn eine der beiden Prüfungen ein Problem zeigte, konnte ich es vor der Freigabe auf der Vorschau beheben.</p><p>Für Shop-Inhaber, die Feedback geben, ist es hilfreich, klar zu benennen, welche Prüfung fehlgeschlagen ist. „Dieser Teil der Seite entspricht nicht dem Design“ ist eine Layout-Aufgabe. „Ich finde die Auswahl, kann sie aber nicht wie vereinbart nutzen“ verweist auf einen anderen Teil der Arbeit. Bei einem neuen Theme gehört beides in die Prüfung.</p></section>
      <section><h2>Wie man Individualisierung in einem neuen Shop brieft</h2><p><a class="inline-link" href="#contact">Senden Sie Ihre Shop-URL</a> oder, falls der Shop noch nicht live ist, den Figma-Link. Verweisen Sie auf ein Produkt und beschreiben Sie, was der Käufer auf dieser Seite ändern können soll. Wenn gewählte Extras als eigene Produkte im Warenkorb erscheinen sollen, schreiben Sie das ins Briefing. So kann ich den Aufbau der Storefront und die Individualisierung als getrennte Bestandteile desselben Briefings einschätzen.</p><p>Verwandt: <a class="inline-link" href="/de/services/figma-to-shopify/">Shopify-Theme-Entwicklung aus Figma</a> und <a class="inline-link" href="/de/services/shopify-product-configurator/">wie man den Umfang eines Produktkonfigurators definiert</a>.</p><p class="live-link"><a class="btn btn-ghost" href="https://player-mods.com/" target="_blank" rel="noopener noreferrer">player-mods.com</a></p></section><section class="cta-box" id="contact">
-  <h2>Senden Sie Ihre Shop-URL</h2>
-  <p class="offer">Ich antworte innerhalb von 24 Stunden mit einer kostenlosen Website-Analyse und einem Angebot.</p>
-  <p class="contact-email">E-Mail: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a></p>
+  <h2>Kostenlosen Shop-Check anfragen</h2>
+  <p class="offer">Ich antworte innerhalb von 24 Stunden mit einem ersten Blick, dem nächsten Schritt und einer vorläufigen Einschätzung.</p>
+  <p class="after-send">Ich schaue mir den Shop an und sende einen ersten Blick und den nächsten Schritt. Danach kommen Updates per E-Mail oder Telegram zu vereinbarten Meilensteinen. Ich sitze in der Ukraine: EET (UTC+2) im Winter, EEST (UTC+3) im Sommer.</p>
+  <p class="contact-email">E-Mail: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a><br>Telegram: <a href="https://t.me/RomkaGall">@RomkaGall</a></p>
   <form class="contact-form" action="https://formspree.io/f/mdezwnko" method="POST">
     <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
     <label>Shop-URL
@@ -103,8 +104,8 @@
     <label>Ihre E-Mail
       <input name="email" type="email" autocomplete="email" required placeholder="you@store.com">
     </label>
-    <label>Was sich ändern soll
-      <textarea name="change" rows="4" required placeholder="Langsame Seiten, eine fehlende Funktion oder eine Theme-Änderung"></textarea>
+    <label>Worauf soll ich schauen
+      <textarea name="change" rows="4" required placeholder="Langsame Seiten, eine fehlende Funktion oder ich bin mir noch unsicher"></textarea>
     </label>
     <button class="btn" type="submit">Senden</button>
     <p class="form-status" role="status" hidden></p>
@@ -122,6 +123,6 @@
   </div>
 </footer>
 <div class="dock"><a class="btn" href="#contact">Senden Sie Ihre Shop-URL</a></div>
-<script src="/js/site.js?v=site4"></script>
+<script src="/js/site.js?v=site9"></script>
 </body>
 </html>

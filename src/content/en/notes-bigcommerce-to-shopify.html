@@ -1,0 +1,59 @@
+<main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/notes/">Notes</a> · Migrations</p>
+  <h1>BigCommerce to Shopify Migration Checklist</h1>
+  <p class="article-meta">By <a href="/about/">Roman Galaniuk</a> · Published <time datetime="2026-12-28">28 December 2026</time></p>
+  <div class="prose">
+     <section>
+       <p>This note is a practical checklist for a BigCommerce to Shopify move. It covers what to write down before the switch, and which problems show up when a product import looks finished. It is not a published BigCommerce case. The published migrations on this site are WooCommerce: <a class="inline-link" href="/work/alia-lingerie/">Alia Lingerie</a> and <a class="inline-link" href="/work/vector-ebike/">Vector Ebike</a>. If you already want the migration scoped, the service page is <a class="inline-link" href="/services/bigcommerce-to-shopify/">BigCommerce to Shopify migration</a>.</p>
+       <p>BigCommerce catalogs often mix variant options, modifiers, custom fields, customer groups, and a Stencil storefront. Shopify splits those jobs across products, variants, metafields, B2B catalogs, apps, and theme code. Check each layer on its own.</p>
+     </section>
+     <section>
+       <h2>Products, variants, and product options</h2>
+       <p>Start with the product record: title, description, SKU, price, inventory, and images. Then open a product that uses options. BigCommerce variant options create purchasable SKUs. Those options can become Shopify variants. Shopify allows up to three options on a product. If a product uses more, decide the mapping before the full import.</p>
+       <p>After a test import, compare the same sample products: SKU, price, stock, option names, and the image a shopper sees for that variant.</p>
+     </section>
+     <section>
+       <h2>Modifiers and custom fields</h2>
+       <p>A modifier is a shopper choice that does not always create a separate SKU: engraving, a gift message, a paid extra. On Shopify that choice often becomes a line-item property, an options app, or theme work. If the modifier changes the price, the order has to keep that amount.</p>
+       <p>Custom fields hold extra product data. Decide whether each field becomes a metafield, visible content, or a field the new store no longer needs. A product import that copies the title does not prove the custom fields arrived.</p>
+     </section>
+     <section>
+       <h2>Categories, brands, customers, and orders</h2>
+       <p>BigCommerce categories need a Shopify collection plan. Brands often become vendors. Menus are rebuilt after the collections exist.</p>
+       <p>Customer records can include a name, email, and addresses. Passwords do not transfer. Order history helps staff answer a question about a past purchase. Check a sample customer and a sample order if those records are in scope.</p>
+     </section>
+     <section>
+       <h2>Customer groups, price lists, and B2B</h2>
+       <p>If business buyers see different prices, list each customer group, who belongs to it, and the price list they use. Shopify B2B catalogs can carry some of that work. The move is finished only when a sample business buyer still sees the right price and can place an order. A retail product import does not prove that.</p>
+       <p>If you are comparing app-based B2B with native Shopify B2B, read <a class="inline-link" href="/notes/shopify-b2b-bss/">what changed on UDC Parts</a>. That note is about a Shopify store, not a BigCommerce migration.</p>
+     </section>
+     <section>
+       <h2>Coupons, promotions, apps, and the Stencil theme</h2>
+       <p>List the coupon codes and promotion rules that must still work on launch day. A BigCommerce promotion does not become a Shopify discount by itself.</p>
+       <p>Inventory the apps: shipping, tax, reviews, search, subscriptions, email. Each app needs a Shopify replacement or a decision to drop it.</p>
+       <p>The Stencil theme and any custom storefront templates stay on BigCommerce. Shopify needs its own theme. Treat data migration and storefront rebuild as separate checks. A complete catalog on a default theme is not the same as the old buying flow.</p>
+     </section>
+     <section>
+       <h2>SEO URLs and redirects</h2>
+       <p>BigCommerce lets you set custom URLs for products and categories. Those addresses often do not use Shopify’s <code>/products/</code> and <code>/collections/</code> paths. Make a redirect list before the switch. Map each old URL that still receives visits to a 301 on the matching new page.</p>
+       <p>Then test a sample old product URL and a sample old category URL. A redirect that sends every old product to the homepage, or that leaves the old URL as a 404, is not finished. After launch, Search Console is where forgotten redirects show up as missing pages.</p>
+     </section>
+     <section>
+       <h2>What to check after a test migration</h2>
+       <ul>
+         <li>A simple product and a product with several variants</li>
+         <li>A product with a modifier that changes the price</li>
+         <li>A custom field staff still use</li>
+         <li>A customer in a special group, if the store uses groups</li>
+         <li>A sample order, if order history is in scope</li>
+         <li>An old product URL and an old category URL</li>
+         <li>The apps staff open every day</li>
+       </ul>
+     </section>
+     <section>
+       <h2>What to send</h2>
+       <p>Send the BigCommerce URL and the records you cannot lose. Add one product with modifiers, one customer group if you use groups, and the apps staff cannot work without.</p>
+       <p><a class="inline-link" href="/services/bigcommerce-to-shopify/">BigCommerce to Shopify migration</a> · <a class="inline-link" href="/notes/woocommerce-to-shopify/">WooCommerce checklist</a> · <a class="inline-link" href="/notes/prestashop-to-shopify/">PrestaShop note</a></p>
+     </section>
+     {{form}}</div>
+</div></main>

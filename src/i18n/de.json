@@ -21,20 +21,23 @@
   "footerAbout": "Über mich",
   "footerNotes": "Notizen",
   "form": {
-    "heading": "Senden Sie Ihre Shop-URL",
-    "offer": "Ich antworte innerhalb von 24 Stunden mit einer kostenlosen Website-Analyse und einem Angebot.",
-    "homeOffer": "Senden Sie Ihre Shop-URL, Ihre E-Mail und was Sie ändern möchten. Ich antworte innerhalb von 24 Stunden mit einer kostenlosen Website-Analyse und einem Angebot.",
+    "heading": "Kostenlosen Shop-Check anfragen",
+    "offer": "Ich antworte innerhalb von 24 Stunden mit einem ersten Blick, dem nächsten Schritt und einer vorläufigen Einschätzung.",
+    "homeOffer": "Senden Sie die Shop-URL, Ihre E-Mail und eine kurze Notiz. Ich antworte innerhalb von 24 Stunden. Sie können auch über Telegram schreiben.",
+    "afterSend": "Ich schaue mir den Shop an und sende einen ersten Blick und den nächsten Schritt. Danach kommen Updates per E-Mail oder Telegram zu vereinbarten Meilensteinen. Ich sitze in der Ukraine: EET (UTC+2) im Winter, EEST (UTC+3) im Sommer.",
     "emailLabel": "E-Mail:",
+    "telegramLabel": "Telegram:",
     "store": "Shop-URL",
     "email": "Ihre E-Mail",
-    "change": "Was sich ändern soll",
-    "changePlaceholder": "Langsame Seiten, eine fehlende Funktion oder eine Theme-Änderung",
+    "change": "Worauf soll ich schauen",
+    "changePlaceholder": "Langsame Seiten, eine fehlende Funktion oder ich bin mir noch unsicher",
     "submit": "Senden",
     "emailPlaceholder": "you@store.com"
   },
   "studioForm": {
     "heading": "Senden Sie ein Briefing",
     "offer": "Ich antworte innerhalb von 24 Stunden mit einer kostenlosen Prüfung des Briefings und einem Angebot.",
+    "afterSend": "Ich prüfe das Briefing und sende den nächsten Schritt und eine Einschätzung. Danach kommen Updates per E-Mail oder Telegram zu vereinbarten Meilensteinen. Ich sitze in der Ukraine: EET (UTC+2) im Winter, EEST (UTC+3) im Sommer.",
     "store": "Shop-URL, falls der Shop live ist",
     "emailPlaceholder": "you@studio.com",
     "change": "Was gebaut werden soll",
@@ -46,9 +49,10 @@
     "failed": "Das Formular wurde nicht gesendet. Schreiben Sie an ",
     "notLive": "Noch nicht live",
     "studioSubject": "Studio-Briefing",
-    "storeSubject": "Anfrage zur Shop-Analyse",
+    "storeSubject": "Anfrage zum Shop-Check",
     "subjectTag": " (DE)",
-    "zoomImage": "Screenshot vergrößern"
+    "zoomImage": "Screenshot vergrößern",
+    "workMenuAll": "Alle Arbeiten"
   },
   "sliderPrev": "Zurück",
   "sliderNext": "Weiter",
@@ -58,9 +62,9 @@
   "redirectText": "Dieser Fall wurde entfernt.",
   "redirectLink": "Zu den Arbeiten",
   "workMenu": [
-    { "slug": "evamats", "name": "Evamats", "text": "Theme und Konfigurator im Theme. Käufer wählen das Auto und sehen die Matte vor dem Warenkorb.", "image": "/images/stores/evamats.webp", "alt": "Evamats Shopify-Storefront-Startseite" },
-    { "slug": "vector-ebike", "name": "Vector Ebike", "text": "Shop von Grund auf für einen deutschen Verkäufer von Elektromotorrädern.", "image": "/images/stores/vector.webp", "alt": "Vector Ebike Shopify-Storefront-Startseite" },
-    { "slug": "udc-parts", "name": "UDC Parts", "text": "Shop aus Figma mit Suche nach Teilemarke und Modell.", "image": "/images/stores/udc.webp", "alt": "UDC Parts Shopify-Storefront-Startseite" },
-    { "slug": "carvion-auto", "name": "Carvion Auto", "text": "Theme aus Figma, Konfigurator und sechs Länderdomains in der EU.", "image": "/images/stores/carvion.webp", "alt": "Carvion Auto Shopify-Storefront-Startseite" }
+    { "slug": "evamats", "name": "Evamats", "text": "Käufer finden das Auto, konfigurieren die Matte und sehen sie vor dem Warenkorb.", "image": "/images/stores/evamats.webp", "alt": "Evamats Shopify-Storefront-Startseite" },
+    { "slug": "vector-ebike", "name": "Vector Ebike", "text": "Shop auf Shopify umgezogen, Katalog strukturiert, Suche gewachsen.", "image": "/images/stores/vector.webp", "alt": "Vector Ebike Shopify-Storefront-Startseite" },
+    { "slug": "udc-parts", "name": "UDC Parts", "text": "Kompletter Shop aus Figma. Käufer finden ein Teil nach Marke und Modell.", "image": "/images/stores/udc.webp", "alt": "UDC Parts Shopify-Storefront-Startseite" },
+    { "slug": "carvion-auto", "name": "Carvion Auto", "text": "Neue Storefront, Konfigurator und sechs EU-Märkte.", "image": "/images/stores/carvion.webp", "alt": "Carvion Auto Shopify-Storefront-Startseite" }
   ]
 }

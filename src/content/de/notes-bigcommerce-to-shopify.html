@@ -1,0 +1,59 @@
+<main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/de/">Roman Galaniuk</a> · <a href="/de/notes/">Notizen</a> · Migrationen</p>
+  <h1>Checkliste für die Migration von BigCommerce zu Shopify</h1>
+  <p class="article-meta">Von <a href="/de/about/">Roman Galaniuk</a> · Veröffentlicht am <time datetime="2026-12-28">28. Dezember 2026</time></p>
+  <div class="prose">
+     <section>
+       <p>Diese Notiz ist eine praktische Checkliste für einen Umzug von BigCommerce zu Shopify. Sie hält fest, was vor dem Wechsel aufgeschrieben werden sollte und welche Probleme auftauchen, wenn ein Produktimport schon fertig aussieht. Es ist kein veröffentlichter BigCommerce-Fall. Die veröffentlichten Migrationen auf dieser Website sind WooCommerce: <a class="inline-link" href="/de/work/alia-lingerie/">Alia Lingerie</a> und <a class="inline-link" href="/de/work/vector-ebike/">Vector Ebike</a>. Wenn Sie die Migration schon einschätzen lassen wollen, ist die Leistungsseite <a class="inline-link" href="/de/services/bigcommerce-to-shopify/">BigCommerce-zu-Shopify-Migration</a>.</p>
+       <p>BigCommerce-Kataloge mischen oft Variantenoptionen, Modifier, Custom Fields, Kundengruppen und eine Stencil-Storefront. Shopify verteilt diese Aufgaben auf Produkte, Varianten, Metafelder, B2B-Kataloge, Apps und Theme-Code. Prüfen Sie jede Schicht für sich.</p>
+     </section>
+     <section>
+       <h2>Produkte, Varianten und Produktoptionen</h2>
+       <p>Beginnen Sie beim Produktdatensatz: Titel, Beschreibung, SKU, Preis, Bestand und Bilder. Öffnen Sie dann ein Produkt, das Optionen nutzt. BigCommerce-Variantenoptionen erzeugen kaufbare SKUs. Diese Optionen können zu Shopify-Varianten werden. Shopify erlaubt bis zu drei Optionen pro Produkt. Wenn ein Produkt mehr nutzt, entscheiden Sie die Zuordnung vor dem vollständigen Import.</p>
+       <p>Vergleichen Sie nach einem Testimport dieselben Beispielprodukte: SKU, Preis, Bestand, Optionsnamen und das Bild, das ein Käufer für diese Variante sieht.</p>
+     </section>
+     <section>
+       <h2>Modifier und Custom Fields</h2>
+       <p>Ein Modifier ist eine Käuferauswahl, die nicht immer eine eigene SKU erzeugt: Gravur, eine Geschenknachricht, ein bezahltes Extra. Auf Shopify wird diese Auswahl oft eine Line-Item-Property, eine Options-App oder Theme-Arbeit. Wenn der Modifier den Preis ändert, muss die Bestellung diesen Betrag behalten.</p>
+       <p>Custom Fields halten zusätzliche Produktdaten. Entscheiden Sie, ob jedes Feld ein Metafeld, sichtbarer Text oder ein Feld wird, das der neue Shop nicht mehr braucht. Ein Produktimport, der den Titel kopiert, beweist nicht, dass die Custom Fields angekommen sind.</p>
+     </section>
+     <section>
+       <h2>Kategorien, Marken, Kunden und Bestellungen</h2>
+       <p>BigCommerce-Kategorien brauchen einen Shopify-Kollektionsplan. Marken werden oft zu Vendors. Menüs werden neu gebaut, nachdem die Kollektionen existieren.</p>
+       <p>Kundendatensätze können Name, E-Mail und Adressen enthalten. Passwörter werden nicht übernommen. Die Bestellhistorie hilft Mitarbeitenden, Fragen zu einem früheren Kauf zu beantworten. Prüfen Sie einen Beispielkunden und eine Beispielbestellung, wenn diese Datensätze im Umfang sind.</p>
+     </section>
+     <section>
+       <h2>Kundengruppen, Preislisten und B2B</h2>
+       <p>Wenn Geschäftskäufer andere Preise sehen, listen Sie jede Kundengruppe auf, wer dazugehört und welche Preisliste sie nutzt. Shopify-B2B-Kataloge können einen Teil dieser Arbeit tragen. Der Umzug ist erst fertig, wenn ein Beispiel-Geschäftskäufer noch den richtigen Preis sieht und eine Bestellung aufgeben kann. Ein Import von Einzelhandelsprodukten beweist das nicht.</p>
+       <p>Wenn Sie App-basiertes B2B mit nativem Shopify B2B vergleichen, lesen Sie <a class="inline-link" href="/de/notes/shopify-b2b-bss/">was sich bei UDC Parts geändert hat</a>. Diese Notiz handelt von einem Shopify-Shop, nicht von einer BigCommerce-Migration.</p>
+     </section>
+     <section>
+       <h2>Gutscheine, Aktionen, Apps und das Stencil-Theme</h2>
+       <p>Listen Sie die Gutscheincodes und Aktionsregeln auf, die am Launch-Tag noch funktionieren müssen. Eine BigCommerce-Aktion wird nicht von selbst zu einem Shopify-Rabatt.</p>
+       <p>Inventarisieren Sie die Apps: Versand, Steuer, Bewertungen, Suche, Abonnements, E-Mail. Jede App braucht einen Shopify-Ersatz oder die Entscheidung, sie wegzulassen.</p>
+       <p>Das Stencil-Theme und eigene Storefront-Templates bleiben auf BigCommerce. Shopify braucht ein eigenes Theme. Behandeln Sie Datenmigration und Storefront-Neuaufbau als getrennte Prüfungen. Ein vollständiger Katalog auf einem Standard-Theme ist nicht dasselbe wie der alte Kaufablauf.</p>
+     </section>
+     <section>
+       <h2>SEO-URLs und Weiterleitungen</h2>
+       <p>BigCommerce lässt Sie eigene URLs für Produkte und Kategorien setzen. Diese Adressen nutzen oft nicht die Shopify-Pfade <code>/products/</code> und <code>/collections/</code>. Erstellen Sie vor dem Wechsel eine Weiterleitungsliste. Ordnen Sie jede alte URL, die weiterhin Besuche erhält, einer 301 auf der passenden neuen Seite zu.</p>
+       <p>Testen Sie dann eine alte Produkt-URL und eine alte Kategorie-URL. Eine Weiterleitung, die jedes alte Produkt auf die Startseite schickt oder die alte URL als 404 stehen lässt, ist nicht fertig. Nach dem Launch zeigt Search Console vergessene Weiterleitungen als fehlende Seiten.</p>
+     </section>
+     <section>
+       <h2>Was nach einer Testmigration zu prüfen ist</h2>
+       <ul>
+         <li>Ein einfaches Produkt und ein Produkt mit mehreren Varianten</li>
+         <li>Ein Produkt mit einem Modifier, der den Preis ändert</li>
+         <li>Ein Custom Field, das Mitarbeitende noch nutzen</li>
+         <li>Ein Kunde in einer besonderen Gruppe, wenn der Shop Gruppen nutzt</li>
+         <li>Eine Beispielbestellung, wenn die Bestellhistorie im Umfang ist</li>
+         <li>Eine alte Produkt-URL und eine alte Kategorie-URL</li>
+         <li>Die Apps, die Mitarbeitende jeden Tag öffnen</li>
+       </ul>
+     </section>
+     <section>
+       <h2>Was Sie senden können</h2>
+       <p>Senden Sie die BigCommerce-URL und die Datensätze, die Sie nicht verlieren dürfen. Fügen Sie ein Produkt mit Modifiern hinzu, eine Kundengruppe, wenn Sie Gruppen nutzen, und die Apps, ohne die Mitarbeitende nicht arbeiten können.</p>
+       <p><a class="inline-link" href="/de/services/bigcommerce-to-shopify/">BigCommerce-zu-Shopify-Migration</a> · <a class="inline-link" href="/de/notes/woocommerce-to-shopify/">WooCommerce-Checkliste</a> · <a class="inline-link" href="/de/notes/prestashop-to-shopify/">PrestaShop-Notiz</a></p>
+     </section>
+     {{form}}</div>
+</div></main>

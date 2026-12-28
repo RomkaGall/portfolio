@@ -21,21 +21,24 @@
   "footerAbout": "Про мене",
   "footerNotes": "Нотатки",
   "form": {
-    "heading": "Надішліть посилання на магазин",
-    "offer": "Відповім протягом 24 годин безкоштовним розбором сайту й оцінкою.",
-    "homeOffer": "Надішліть посилання на магазин, свою пошту і що хочете змінити. Відповім протягом 24 годин безкоштовним розбором сайту й оцінкою.",
+    "heading": "Замовте безкоштовний розбір магазину",
+    "offer": "Відповім протягом 24 годин першим розбором, наступним кроком і попередньою оцінкою.",
+    "homeOffer": "Надішліть посилання на магазин, свою пошту і коротку примітку. Відповім протягом 24 годин. Можна також написати в Telegram.",
+    "afterSend": "Подивлюсь магазин і надішлю перший розбір і наступний крок. Далі оновлення йдуть поштою або в Telegram на узгоджених етапах. Я в Україні: EET (UTC+2) взимку, EEST (UTC+3) влітку.",
     "emailLabel": "Пошта:",
+    "telegramLabel": "Telegram:",
     "store": "Посилання на магазин",
     "email": "Ваша пошта",
-    "change": "Що треба змінити",
-    "changePlaceholder": "Повільні сторінки, бракує функції або треба змінити тему",
+    "change": "На що подивитись",
+    "changePlaceholder": "Повільна сторінка, бракує функції або ще не знаю, з чого почати",
     "submit": "Надіслати",
     "emailPlaceholder": "you@store.com"
   },
   "studioForm": {
     "heading": "Надішліть бриф",
     "offer": "Відповім протягом 24 годин безкоштовним розбором брифа й оцінкою.",
-    "store": "Посилання на магазин, якщо він уже в ефірі",
+    "afterSend": "Розберу бриф і надішлю наступний крок та оцінку. Далі оновлення йдуть поштою або в Telegram на узгоджених етапах. Я в Україні: EET (UTC+2) взимку, EEST (UTC+3) влітку.",
+    "store": "Посилання на магазин, якщо він уже працює",
     "emailPlaceholder": "you@studio.com",
     "change": "Що зібрати",
     "changePlaceholder": "Посилання на Figma, секції для збірки або зміни теми"
@@ -48,7 +51,8 @@
     "studioSubject": "Бриф від студії",
     "storeSubject": "Запит на розбір магазину",
     "subjectTag": " (UK)",
-    "zoomImage": "Збільшити знімок"
+    "zoomImage": "Збільшити знімок",
+    "workMenuAll": "Усі роботи"
   },
   "sliderPrev": "Назад",
   "sliderNext": "Далі",
@@ -58,9 +62,9 @@
   "redirectText": "Цей кейс прибрано з сайту.",
   "redirectLink": "Дивитися роботи",
   "workMenu": [
-    { "slug": "evamats", "name": "Evamats", "text": "Тема і конфігуратор у ній. Покупець обирає авто і бачить килимок до кошика.", "image": "/images/stores/evamats.webp", "alt": "Головна вітрини Evamats на Shopify" },
-    { "slug": "vector-ebike", "name": "Vector Ebike", "text": "Магазин з нуля для німецького продавця електромотоциклів.", "image": "/images/stores/vector.webp", "alt": "Головна вітрини Vector Ebike на Shopify" },
-    { "slug": "udc-parts", "name": "UDC Parts", "text": "Магазин за Figma з пошуком за брендом і моделлю деталі.", "image": "/images/stores/udc.webp", "alt": "Головна вітрини UDC Parts на Shopify" },
-    { "slug": "carvion-auto", "name": "Carvion Auto", "text": "Тема з Figma, конфігуратор і шість доменів країн ЄС.", "image": "/images/stores/carvion.webp", "alt": "Головна вітрини Carvion Auto на Shopify" }
+    { "slug": "evamats", "name": "Evamats", "text": "Покупець знаходить авто, збирає килимок і бачить його до кошика.", "image": "/images/stores/evamats.webp", "alt": "Головна вітрини Evamats на Shopify" },
+    { "slug": "vector-ebike", "name": "Vector Ebike", "text": "Магазин переїхав на Shopify, каталог зібрано, пошук виріс.", "image": "/images/stores/vector.webp", "alt": "Головна вітрини Vector Ebike на Shopify" },
+    { "slug": "udc-parts", "name": "UDC Parts", "text": "Повний магазин з Figma. Покупець знаходить деталь за брендом і моделлю.", "image": "/images/stores/udc.webp", "alt": "Головна вітрини UDC Parts на Shopify" },
+    { "slug": "carvion-auto", "name": "Carvion Auto", "text": "Нова вітрина, конфігуратор і шість ринків ЄС.", "image": "/images/stores/carvion.webp", "alt": "Головна вітрини Carvion Auto на Shopify" }
   ]
 }

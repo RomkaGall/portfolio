@@ -15,9 +15,10 @@
             "failed": "The form did not send. Write to ",
             "notLive": "Not live yet",
             "studioSubject": "Studio brief",
-            "storeSubject": "Store analysis request",
+            "storeSubject": "Store review request",
             "subjectTag": " (EN)",
             "zoomImage": "Enlarge screenshot",
+            "workMenuAll": "All work",
             "openMenu": "Open menu",
             "closeMenu": "Close menu"
         },
@@ -30,6 +31,7 @@
             "storeSubject": "Запит на розбір магазину",
             "subjectTag": " (UK)",
             "zoomImage": "Збільшити знімок",
+            "workMenuAll": "Усі роботи",
             "openMenu": "Відкрити меню",
             "closeMenu": "Закрити меню"
         },
@@ -39,9 +41,10 @@
             "failed": "Das Formular wurde nicht gesendet. Schreiben Sie an ",
             "notLive": "Noch nicht live",
             "studioSubject": "Studio-Briefing",
-            "storeSubject": "Anfrage zur Shop-Analyse",
+            "storeSubject": "Anfrage zum Shop-Check",
             "subjectTag": " (DE)",
             "zoomImage": "Screenshot vergrößern",
+            "workMenuAll": "Alle Arbeiten",
             "openMenu": "Menü öffnen",
             "closeMenu": "Menü schließen"
         }
@@ -153,28 +156,28 @@
             {
                 "slug": "evamats",
                 "name": "Evamats",
-                "text": "Theme and in-theme configurator. Buyers choose the car and see the mat before the cart.",
+                "text": "Buyers find the car, configure the mat, and see it before the cart.",
                 "image": "/images/stores/evamats.webp",
                 "alt": "Evamats Shopify storefront homepage"
             },
             {
                 "slug": "vector-ebike",
                 "name": "Vector Ebike",
-                "text": "Store built from scratch for a German electric motorcycle seller.",
+                "text": "Store moved to Shopify, catalog structured, search growth.",
                 "image": "/images/stores/vector.webp",
                 "alt": "Vector Ebike Shopify storefront homepage"
             },
             {
                 "slug": "udc-parts",
                 "name": "UDC Parts",
-                "text": "Store from Figma, with search by part brand and model.",
+                "text": "Complete store from Figma. Buyers find a part by brand and model.",
                 "image": "/images/stores/udc.webp",
                 "alt": "UDC Parts Shopify storefront homepage"
             },
             {
                 "slug": "carvion-auto",
                 "name": "Carvion Auto",
-                "text": "Theme from Figma, configurator, and six EU country domains.",
+                "text": "New storefront, configurator, and six EU markets.",
                 "image": "/images/stores/carvion.webp",
                 "alt": "Carvion Auto Shopify storefront homepage"
             }
@@ -183,28 +186,28 @@
             {
                 "slug": "evamats",
                 "name": "Evamats",
-                "text": "Тема і конфігуратор у ній. Покупець обирає авто і бачить килимок до кошика.",
+                "text": "Покупець знаходить авто, збирає килимок і бачить його до кошика.",
                 "image": "/images/stores/evamats.webp",
                 "alt": "Головна вітрини Evamats на Shopify"
             },
             {
                 "slug": "vector-ebike",
                 "name": "Vector Ebike",
-                "text": "Магазин з нуля для німецького продавця електромотоциклів.",
+                "text": "Магазин переїхав на Shopify, каталог зібрано, пошук виріс.",
                 "image": "/images/stores/vector.webp",
                 "alt": "Головна вітрини Vector Ebike на Shopify"
             },
             {
                 "slug": "udc-parts",
                 "name": "UDC Parts",
-                "text": "Магазин за Figma з пошуком за брендом і моделлю деталі.",
+                "text": "Повний магазин з Figma. Покупець знаходить деталь за брендом і моделлю.",
                 "image": "/images/stores/udc.webp",
                 "alt": "Головна вітрини UDC Parts на Shopify"
             },
             {
                 "slug": "carvion-auto",
                 "name": "Carvion Auto",
-                "text": "Тема з Figma, конфігуратор і шість доменів країн ЄС.",
+                "text": "Нова вітрина, конфігуратор і шість ринків ЄС.",
                 "image": "/images/stores/carvion.webp",
                 "alt": "Головна вітрини Carvion Auto на Shopify"
             }
@@ -213,28 +216,28 @@
             {
                 "slug": "evamats",
                 "name": "Evamats",
-                "text": "Theme und Konfigurator im Theme. Käufer wählen das Auto und sehen die Matte vor dem Warenkorb.",
+                "text": "Käufer finden das Auto, konfigurieren die Matte und sehen sie vor dem Warenkorb.",
                 "image": "/images/stores/evamats.webp",
                 "alt": "Evamats Shopify-Storefront-Startseite"
             },
             {
                 "slug": "vector-ebike",
                 "name": "Vector Ebike",
-                "text": "Shop von Grund auf für einen deutschen Verkäufer von Elektromotorrädern.",
+                "text": "Shop auf Shopify umgezogen, Katalog strukturiert, Suche gewachsen.",
                 "image": "/images/stores/vector.webp",
                 "alt": "Vector Ebike Shopify-Storefront-Startseite"
             },
             {
                 "slug": "udc-parts",
                 "name": "UDC Parts",
-                "text": "Shop aus Figma mit Suche nach Teilemarke und Modell.",
+                "text": "Kompletter Shop aus Figma. Käufer finden ein Teil nach Marke und Modell.",
                 "image": "/images/stores/udc.webp",
                 "alt": "UDC Parts Shopify-Storefront-Startseite"
             },
             {
                 "slug": "carvion-auto",
                 "name": "Carvion Auto",
-                "text": "Theme aus Figma, Konfigurator und sechs Länderdomains in der EU.",
+                "text": "Neue Storefront, Konfigurator und sechs EU-Märkte.",
                 "image": "/images/stores/carvion.webp",
                 "alt": "Carvion Auto Shopify-Storefront-Startseite"
             }
@@ -258,6 +261,11 @@
             link.setAttribute("aria-label", card.name + ". " + card.text);
             menu.appendChild(link);
         });
+        var allLink = document.createElement("a");
+        allLink.className = "work-menu-all";
+        allLink.href = prefix + "/work/";
+        allLink.textContent = copy.workMenuAll;
+        menu.appendChild(allLink);
         item.classList.add("nav-work");
         item.appendChild(menu);
         workLink.setAttribute("aria-haspopup", "true");
@@ -528,6 +536,9 @@
         ".proof",
         ".case",
         ".steps li",
+        ".together li",
+        ".review-band",
+        ".review-points li",
         ".studio-band",
         ".quote",
         ".faq details",

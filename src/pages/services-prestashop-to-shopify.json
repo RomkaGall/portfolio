@@ -1,0 +1,39 @@
+{
+  "id": "services-prestashop-to-shopify",
+  "langs": {
+    "de": {
+      "title": "PrestaShop-zu-Shopify-Migration beauftragen | Roman Galaniuk",
+      "description": "Planung und Umsetzung einer Migration von PrestaShop zu Shopify: Kombinationen, Kunden, Bestellungen, Module, Sprachen und 301-Weiterleitungen. Senden Sie die Shop-URL für einen ersten Blick.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/migration.jpg",
+      "ogAlt": "PrestaShop-zu-Shopify-Migration",
+      "lastmod": "2026-12-28",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n        {\n            \"@type\": \"BreadcrumbList\",\n            \"@id\": \"https://romangalaniuk.com/de/services/prestashop-to-shopify/#breadcrumb\",\n            \"itemListElement\": [\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 1,\n                    \"name\": \"Roman Galaniuk\",\n                    \"item\": \"https://romangalaniuk.com/de/\"\n                },\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 2,\n                    \"name\": \"Dienstleistungen\",\n                    \"item\": \"https://romangalaniuk.com/de/services/\"\n                },\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 3,\n                    \"name\": \"PrestaShop zu Shopify\",\n                    \"item\": \"https://romangalaniuk.com/de/services/prestashop-to-shopify/\"\n                }\n            ]\n        },\n        {\n            \"@type\": \"Service\",\n            \"@id\": \"https://romangalaniuk.com/de/services/prestashop-to-shopify/#service\",\n            \"name\": \"PrestaShop-zu-Shopify-Migration\",\n            \"serviceType\": \"PrestaShop-zu-Shopify-Migration\",\n            \"description\": \"Planung und Umsetzung einer Migration von PrestaShop zu Shopify: Kombinationen, Kunden, Bestellungen, Module, Sprachen und 301-Weiterleitungen.\",\n            \"url\": \"https://romangalaniuk.com/de/services/prestashop-to-shopify/\",\n            \"provider\": {\n                \"@id\": \"https://romangalaniuk.com/#roman\"\n            },\n            \"areaServed\": \"EU und USA\"\n        }\n    ]\n}"
+    },
+    "en": {
+      "title": "Hire a Developer for PrestaShop to Shopify Migration | Roman Galaniuk",
+      "description": "Plan and implement a PrestaShop to Shopify migration: combinations, customers, orders, modules, languages, and 301 redirects. Send the store URL for a first look.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/migration.jpg",
+      "ogAlt": "PrestaShop to Shopify migration",
+      "lastmod": "2026-12-28",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n        {\n            \"@type\": \"BreadcrumbList\",\n            \"@id\": \"https://romangalaniuk.com/services/prestashop-to-shopify/#breadcrumb\",\n            \"itemListElement\": [\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 1,\n                    \"name\": \"Roman Galaniuk\",\n                    \"item\": \"https://romangalaniuk.com/\"\n                },\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 2,\n                    \"name\": \"Services\",\n                    \"item\": \"https://romangalaniuk.com/services/\"\n                },\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 3,\n                    \"name\": \"PrestaShop to Shopify\",\n                    \"item\": \"https://romangalaniuk.com/services/prestashop-to-shopify/\"\n                }\n            ]\n        },\n        {\n            \"@type\": \"Service\",\n            \"@id\": \"https://romangalaniuk.com/services/prestashop-to-shopify/#service\",\n            \"name\": \"PrestaShop to Shopify Migration\",\n            \"serviceType\": \"PrestaShop to Shopify Migration\",\n            \"description\": \"Plan and implement a PrestaShop to Shopify migration: combinations, customers, orders, modules, languages, and 301 redirects.\",\n            \"url\": \"https://romangalaniuk.com/services/prestashop-to-shopify/\",\n            \"provider\": {\n                \"@id\": \"https://romangalaniuk.com/#roman\"\n            },\n            \"areaServed\": \"EU and US\"\n        }\n    ]\n}"
+    },
+    "uk": {
+      "title": "Розробник для міграції з PrestaShop на Shopify | Роман Галанюк",
+      "description": "Планування і виконання міграції з PrestaShop на Shopify: комбінації, клієнти, замовлення, модулі, мови і 301-редиректи. Надішліть URL магазину для першого розбору.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/migration.jpg",
+      "ogAlt": "Міграція з PrestaShop на Shopify",
+      "lastmod": "2026-12-28",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n        {\n            \"@type\": \"BreadcrumbList\",\n            \"@id\": \"https://romangalaniuk.com/uk/services/prestashop-to-shopify/#breadcrumb\",\n            \"itemListElement\": [\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 1,\n                    \"name\": \"Роман Галанюк\",\n                    \"item\": \"https://romangalaniuk.com/uk/\"\n                },\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 2,\n                    \"name\": \"Послуги\",\n                    \"item\": \"https://romangalaniuk.com/uk/services/\"\n                },\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 3,\n                    \"name\": \"PrestaShop на Shopify\",\n                    \"item\": \"https://romangalaniuk.com/uk/services/prestashop-to-shopify/\"\n                }\n            ]\n        },\n        {\n            \"@type\": \"Service\",\n            \"@id\": \"https://romangalaniuk.com/uk/services/prestashop-to-shopify/#service\",\n            \"name\": \"Міграція з PrestaShop на Shopify\",\n            \"serviceType\": \"Міграція з PrestaShop на Shopify\",\n            \"description\": \"Планування і виконання міграції з PrestaShop на Shopify: комбінації, клієнти, замовлення, модулі, мови і 301-редиректи.\",\n            \"url\": \"https://romangalaniuk.com/uk/services/prestashop-to-shopify/\",\n            \"provider\": {\n                \"@id\": \"https://romangalaniuk.com/#roman\"\n            },\n            \"areaServed\": \"EU and US\"\n        }\n    ]\n}"
+    }
+  },
+  "kind": "page",
+  "path": "/services/prestashop-to-shopify/",
+  "nav": "services",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

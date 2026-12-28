@@ -3,29 +3,29 @@
   "langs": {
     "de": {
       "title": "Artikel zur Shopify-Entwicklung | Roman Galaniuk",
-      "description": "Notizen aus Shopify-Projekten: Produktseiten-SEO, WooCommerce-Migration, Konfiguratoren, Kompatibilitätssuche, Geschwindigkeitsprüfungen, laufende Themes, B2B und Markets-Domains.",
+      "description": "Notizen aus Shopify-Projekten: Freelancer oder Agentur, Produktseiten-SEO, Migrationen von WooCommerce, PrestaShop und BigCommerce, Konfiguratoren, Kompatibilitätssuche, Geschwindigkeitsprüfungen, laufende Themes, B2B und Markets-Domains.",
       "ogType": "website",
       "ogImage": "https://romangalaniuk.com/images/og.jpg",
       "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
-      "lastmod": "2026-12-24",
+      "lastmod": "2026-12-28",
       "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Notizen\",\n        \"item\": \"https://romangalaniuk.com/de/notes/\"\n      }\n    ]\n  }"
     },
     "en": {
       "title": "Shopify Development Articles | Roman Galaniuk",
-      "description": "Notes from Shopify projects: product page SEO, WooCommerce migration, configurators, fitment search, speed checks, live themes, B2B, and Markets domains.",
+      "description": "Notes from Shopify projects: freelancer vs agency, product page SEO, WooCommerce, PrestaShop, and BigCommerce migrations, configurators, fitment search, speed checks, live themes, B2B, and Markets domains.",
       "ogType": "website",
       "ogImage": "https://romangalaniuk.com/images/og.jpg",
       "ogAlt": "Roman Galaniuk, Shopify developer",
-      "lastmod": "2026-12-24",
+      "lastmod": "2026-12-28",
       "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Notes\",\n        \"item\": \"https://romangalaniuk.com/notes/\"\n      }\n    ]\n  }"
     },
     "uk": {
       "title": "Статті про розробку Shopify | Роман Галанюк",
-      "description": "Нотатки з Shopify-проєктів: SEO сторінки товару, міграція з WooCommerce, конфігуратори, пошук за сумісністю, перевірки швидкості, живі теми, B2B і домени Markets.",
+      "description": "Нотатки з Shopify-проєктів: фрилансер чи агенція, SEO сторінки товару, міграції з WooCommerce, PrestaShop і BigCommerce, конфігуратори, пошук за сумісністю, перевірки швидкості, живі теми, B2B і домени Markets.",
       "ogType": "website",
       "ogImage": "https://romangalaniuk.com/images/og.jpg",
       "ogAlt": "Роман Галанюк, Shopify-розробник",
-      "lastmod": "2026-12-24",
+      "lastmod": "2026-12-28",
       "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Нотатки\",\n        \"item\": \"https://romangalaniuk.com/uk/notes/\"\n      }\n    ]\n  }"
     }
   },

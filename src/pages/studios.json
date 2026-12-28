@@ -7,7 +7,7 @@
       "ogType": "website",
       "ogImage": "https://romangalaniuk.com/images/og.jpg",
       "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
-      "lastmod": "2026-12-24",
+      "lastmod": "2026-12-28",
       "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"BreadcrumbList\",\n        \"@id\": \"https://romangalaniuk.com/de/studios/#breadcrumb\",\n        \"itemListElement\": [\n          { \"@type\": \"ListItem\", \"position\": 1, \"name\": \"Roman Galaniuk\", \"item\": \"https://romangalaniuk.com/de/\" },\n          { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"Studios\", \"item\": \"https://romangalaniuk.com/de/studios/\" }\n        ]\n      },\n      {\n        \"@type\": \"Service\",\n        \"@id\": \"https://romangalaniuk.com/de/studios/#service\",\n        \"name\": \"Shopify-Entwicklung für E-Commerce-Studios\",\n        \"serviceType\": \"Shopify-Entwicklung für E-Commerce-Studios\",\n        \"description\": \"Senden Sie einen Figma-Link oder eine Shopify-Aufgabenliste. Roman Galaniuk baut Themes oder übernimmt zugewiesene Abschnitte zur Prüfung an einem unveröffentlichten Theme.\",\n        \"url\": \"https://romangalaniuk.com/de/studios/\",\n        \"provider\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n        \"areaServed\": \"EU und USA\"\n      }\n    ]\n  }"
     },
     "en": {
@@ -16,7 +16,7 @@
       "ogType": "website",
       "ogImage": "https://romangalaniuk.com/images/og.jpg",
       "ogAlt": "Roman Galaniuk, Shopify developer",
-      "lastmod": "2026-12-24",
+      "lastmod": "2026-12-28",
       "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"BreadcrumbList\",\n        \"@id\": \"https://romangalaniuk.com/studios/#breadcrumb\",\n        \"itemListElement\": [\n          { \"@type\": \"ListItem\", \"position\": 1, \"name\": \"Roman Galaniuk\", \"item\": \"https://romangalaniuk.com/\" },\n          { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"Studios\", \"item\": \"https://romangalaniuk.com/studios/\" }\n        ]\n      },\n      {\n        \"@type\": \"Service\",\n        \"@id\": \"https://romangalaniuk.com/studios/#service\",\n        \"name\": \"Shopify development for ecommerce studios\",\n        \"serviceType\": \"Shopify development for ecommerce studios\",\n        \"description\": \"Send a Figma link or Shopify task list. Roman Galaniuk builds themes or takes on assigned sections for review on an unpublished theme.\",\n        \"url\": \"https://romangalaniuk.com/studios/\",\n        \"provider\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n        \"areaServed\": \"EU and US\"\n      }\n    ]\n  }"
     },
     "uk": {
@@ -25,7 +25,7 @@
       "ogType": "website",
       "ogImage": "https://romangalaniuk.com/images/og.jpg",
       "ogAlt": "Роман Галанюк, Shopify-розробник",
-      "lastmod": "2026-12-24",
+      "lastmod": "2026-12-28",
       "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"BreadcrumbList\",\n        \"@id\": \"https://romangalaniuk.com/uk/studios/#breadcrumb\",\n        \"itemListElement\": [\n          { \"@type\": \"ListItem\", \"position\": 1, \"name\": \"Роман Галанюк\", \"item\": \"https://romangalaniuk.com/uk/\" },\n          { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"Студіям\", \"item\": \"https://romangalaniuk.com/uk/studios/\" }\n        ]\n      },\n      {\n        \"@type\": \"Service\",\n        \"@id\": \"https://romangalaniuk.com/uk/studios/#service\",\n        \"name\": \"Shopify-розробка для ecommerce-студій\",\n        \"serviceType\": \"Shopify-розробка для ecommerce-студій\",\n        \"description\": \"Надішліть посилання на Figma або список задач у Shopify. Роман Галанюк збирає теми або бере призначені секції на перевірку в неопублікованій темі.\",\n        \"url\": \"https://romangalaniuk.com/uk/studios/\",\n        \"provider\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n        \"areaServed\": \"ЄС і США\"\n      }\n    ]\n  }"
     }
   },

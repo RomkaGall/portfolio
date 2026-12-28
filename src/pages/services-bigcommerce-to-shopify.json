@@ -1,0 +1,39 @@
+{
+  "id": "services-bigcommerce-to-shopify",
+  "langs": {
+    "de": {
+      "title": "BigCommerce-zu-Shopify-Migration beauftragen | Roman Galaniuk",
+      "description": "Planung und Umsetzung einer Migration von BigCommerce zu Shopify: Varianten, Modifier, Kundengruppen, B2B, Apps, Stencil-Theme und 301-Weiterleitungen. Senden Sie die Shop-URL für einen ersten Blick.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/migration.jpg",
+      "ogAlt": "BigCommerce-zu-Shopify-Migration",
+      "lastmod": "2026-12-28",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n        {\n            \"@type\": \"BreadcrumbList\",\n            \"@id\": \"https://romangalaniuk.com/de/services/bigcommerce-to-shopify/#breadcrumb\",\n            \"itemListElement\": [\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 1,\n                    \"name\": \"Roman Galaniuk\",\n                    \"item\": \"https://romangalaniuk.com/de/\"\n                },\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 2,\n                    \"name\": \"Dienstleistungen\",\n                    \"item\": \"https://romangalaniuk.com/de/services/\"\n                },\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 3,\n                    \"name\": \"BigCommerce zu Shopify\",\n                    \"item\": \"https://romangalaniuk.com/de/services/bigcommerce-to-shopify/\"\n                }\n            ]\n        },\n        {\n            \"@type\": \"Service\",\n            \"@id\": \"https://romangalaniuk.com/de/services/bigcommerce-to-shopify/#service\",\n            \"name\": \"BigCommerce-zu-Shopify-Migration\",\n            \"serviceType\": \"BigCommerce-zu-Shopify-Migration\",\n            \"description\": \"Planung und Umsetzung einer Migration von BigCommerce zu Shopify: Varianten, Modifier, Kundengruppen, B2B, Apps, Stencil-Theme und 301-Weiterleitungen.\",\n            \"url\": \"https://romangalaniuk.com/de/services/bigcommerce-to-shopify/\",\n            \"provider\": {\n                \"@id\": \"https://romangalaniuk.com/#roman\"\n            },\n            \"areaServed\": \"EU und USA\"\n        }\n    ]\n}"
+    },
+    "en": {
+      "title": "Hire a Developer for BigCommerce to Shopify Migration | Roman Galaniuk",
+      "description": "Plan and implement a BigCommerce to Shopify migration: variants, modifiers, customer groups, B2B, apps, the Stencil theme, and 301 redirects. Send the store URL for a first look.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/migration.jpg",
+      "ogAlt": "BigCommerce to Shopify migration",
+      "lastmod": "2026-12-28",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n        {\n            \"@type\": \"BreadcrumbList\",\n            \"@id\": \"https://romangalaniuk.com/services/bigcommerce-to-shopify/#breadcrumb\",\n            \"itemListElement\": [\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 1,\n                    \"name\": \"Roman Galaniuk\",\n                    \"item\": \"https://romangalaniuk.com/\"\n                },\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 2,\n                    \"name\": \"Services\",\n                    \"item\": \"https://romangalaniuk.com/services/\"\n                },\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 3,\n                    \"name\": \"BigCommerce to Shopify\",\n                    \"item\": \"https://romangalaniuk.com/services/bigcommerce-to-shopify/\"\n                }\n            ]\n        },\n        {\n            \"@type\": \"Service\",\n            \"@id\": \"https://romangalaniuk.com/services/bigcommerce-to-shopify/#service\",\n            \"name\": \"BigCommerce to Shopify Migration\",\n            \"serviceType\": \"BigCommerce to Shopify Migration\",\n            \"description\": \"Plan and implement a BigCommerce to Shopify migration: variants, modifiers, customer groups, B2B, apps, the Stencil theme, and 301 redirects.\",\n            \"url\": \"https://romangalaniuk.com/services/bigcommerce-to-shopify/\",\n            \"provider\": {\n                \"@id\": \"https://romangalaniuk.com/#roman\"\n            },\n            \"areaServed\": \"EU and US\"\n        }\n    ]\n}"
+    },
+    "uk": {
+      "title": "Розробник для міграції з BigCommerce на Shopify | Роман Галанюк",
+      "description": "Планування і виконання міграції з BigCommerce на Shopify: варіанти, модифікатори, групи клієнтів, B2B, застосунки, тема Stencil і 301-редиректи. Надішліть URL магазину для першого розбору.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og/migration.jpg",
+      "ogAlt": "Міграція з BigCommerce на Shopify",
+      "lastmod": "2026-12-28",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n        {\n            \"@type\": \"BreadcrumbList\",\n            \"@id\": \"https://romangalaniuk.com/uk/services/bigcommerce-to-shopify/#breadcrumb\",\n            \"itemListElement\": [\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 1,\n                    \"name\": \"Роман Галанюк\",\n                    \"item\": \"https://romangalaniuk.com/uk/\"\n                },\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 2,\n                    \"name\": \"Послуги\",\n                    \"item\": \"https://romangalaniuk.com/uk/services/\"\n                },\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 3,\n                    \"name\": \"BigCommerce на Shopify\",\n                    \"item\": \"https://romangalaniuk.com/uk/services/bigcommerce-to-shopify/\"\n                }\n            ]\n        },\n        {\n            \"@type\": \"Service\",\n            \"@id\": \"https://romangalaniuk.com/uk/services/bigcommerce-to-shopify/#service\",\n            \"name\": \"Міграція з BigCommerce на Shopify\",\n            \"serviceType\": \"Міграція з BigCommerce на Shopify\",\n            \"description\": \"Планування і виконання міграції з BigCommerce на Shopify: варіанти, модифікатори, групи клієнтів, B2B, застосунки, тема Stencil і 301-редиректи.\",\n            \"url\": \"https://romangalaniuk.com/uk/services/bigcommerce-to-shopify/\",\n            \"provider\": {\n                \"@id\": \"https://romangalaniuk.com/#roman\"\n            },\n            \"areaServed\": \"EU and US\"\n        }\n    ]\n}"
+    }
+  },
+  "kind": "page",
+  "path": "/services/bigcommerce-to-shopify/",
+  "nav": "services",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

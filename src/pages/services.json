@@ -1,0 +1,39 @@
+{
+  "id": "services",
+  "langs": {
+    "de": {
+      "title": "Shopify-Dienstleistungen | Roman Galaniuk",
+      "description": "Shopify-Dienstleistungen von Roman Galaniuk: Theme-Entwicklung aus Figma, Produktkonfiguratoren, Kompatibilitätssuche, Migrationen von WooCommerce, PrestaShop und BigCommerce, Geschwindigkeit, technisches SEO, Katalogarbeit mit KI und Theme-Anpassungen.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
+      "lastmod": "2026-12-28",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Dienstleistungen\",\n        \"item\": \"https://romangalaniuk.com/de/services/\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "Послуги Shopify | Роман Галанюк",
+      "description": "Послуги Shopify від Романа Галанюка: розробка теми з Figma, конфігуратори товарів, пошук за сумісністю, міграції з WooCommerce, PrestaShop і BigCommerce, швидкість, технічне SEO, робота з каталогом за допомогою ШІ і доопрацювання теми.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Роман Галанюк, Shopify-розробник",
+      "lastmod": "2026-12-28",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Послуги\",\n        \"item\": \"https://romangalaniuk.com/uk/services/\"\n      }\n    ]\n  }"
+    },
+    "en": {
+      "title": "Shopify Services | Roman Galaniuk",
+      "description": "Shopify services by Roman Galaniuk: Figma theme development, product configurators, fitment search, WooCommerce, PrestaShop, and BigCommerce migrations, speed, technical SEO, AI catalog work, and theme customization.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify developer",
+      "lastmod": "2026-12-28",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Services\",\n        \"item\": \"https://romangalaniuk.com/services/\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/services/",
+  "nav": "services",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

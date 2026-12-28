@@ -33,31 +33,49 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=site12">
+  <link rel="stylesheet" href="/css/style.css?v=site23">
   <script type="application/ld+json">
   {
       "@context": "https://schema.org",
       "@graph": [
-        {
-          "@type": "BreadcrumbList",
-          "@id": "https://romangalaniuk.com/services/shopify-speed-optimization/#breadcrumb",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Roman Galaniuk", "item": "https://romangalaniuk.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Speed", "item": "https://romangalaniuk.com/services/shopify-speed-optimization/" }
-          ]
-        },
-        {
-          "@type": "Service",
-          "@id": "https://romangalaniuk.com/services/shopify-speed-optimization/#service",
-          "name": "Shopify speed optimization",
-          "serviceType": "Shopify speed optimization",
-          "description": "Hire a Shopify developer to speed up a live store. We agree which pages to test and what still has to work. No promised PageSpeed score.",
-          "url": "https://romangalaniuk.com/services/shopify-speed-optimization/",
-          "provider": { "@id": "https://romangalaniuk.com/#roman" },
-          "areaServed": "EU and US"
-        }
+          {
+              "@type": "BreadcrumbList",
+              "@id": "https://romangalaniuk.com/services/shopify-speed-optimization/#breadcrumb",
+              "itemListElement": [
+                  {
+                      "@type": "ListItem",
+                      "position": 1,
+                      "name": "Roman Galaniuk",
+                      "item": "https://romangalaniuk.com/"
+                  },
+                  {
+                      "@type": "ListItem",
+                      "position": 2,
+                      "name": "Services",
+                      "item": "https://romangalaniuk.com/services/"
+                  },
+                  {
+                      "@type": "ListItem",
+                      "position": 3,
+                      "name": "Speed",
+                      "item": "https://romangalaniuk.com/services/shopify-speed-optimization/"
+                  }
+              ]
+          },
+          {
+              "@type": "Service",
+              "@id": "https://romangalaniuk.com/services/shopify-speed-optimization/#service",
+              "name": "Shopify speed optimization",
+              "serviceType": "Shopify speed optimization",
+              "description": "Hire a Shopify developer to speed up a live store. We agree which pages to test and what still has to work. No promised PageSpeed score.",
+              "url": "https://romangalaniuk.com/services/shopify-speed-optimization/",
+              "provider": {
+                  "@id": "https://romangalaniuk.com/#roman"
+              },
+              "areaServed": "EU and US"
+          }
       ]
-    }
+  }
   </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-R40ZEQTCLN"></script>
   <script>
@@ -73,7 +91,7 @@
     <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <ul>
-        <li><a href="/#services" aria-current="page">Services</a></li>
+        <li><a href="/services/" aria-current="page">Services</a></li>
         <li><a href="/work/">Work</a></li>
         <li><a href="/studios/">Studios</a></li>
         <li><a href="/notes/">Notes</a></li>
@@ -83,11 +101,11 @@
     </nav>
   </div>
 </header><main class="doc"><div class="wrap">
-  <p class="crumb"><a href="/">Roman Galaniuk</a> · Speed</p>
+  <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/services/">Services</a> · Speed</p>
   <h1>Shopify speed optimization for live stores</h1>
   <div class="prose">
      <section>
-       <p>This work is for a store whose pages feel slow, especially on a phone. I look at what the page loads, agree which URLs to test, and keep the buying steps the store still needs. Send the store URL and I’ll reply within 24 hours with a free site analysis and an estimate.</p>
+       <p>This work is for a store whose pages feel slow, especially on a phone. I look at what the page loads, agree which URLs to test, and keep the buying steps the store still needs. Send the store URL and I’ll reply within 24 hours with a free Shopify store review and an estimate.</p>
      </section>
      <section>
        <h2>Who this is for</h2>
@@ -117,9 +135,10 @@
        <p>Yes. We keep the changes on a preview, and we keep the buying steps you list in the brief.</p>
      </section>
      <section class="cta-box" id="contact">
-  <h2>Send your store URL</h2>
-  <p class="offer">I’ll reply within 24 hours with a free site analysis and an estimate.</p>
-  <p class="contact-email">Email: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a></p>
+  <h2>Request a free store review</h2>
+  <p class="offer">I’ll reply within 24 hours with a first look, the next step, and a preliminary estimate.</p>
+  <p class="after-send">I’ll look at the store, then send a first look and the next step. After that, updates go by email or Telegram at agreed milestones. I’m in Ukraine: EET (UTC+2) in winter, EEST (UTC+3) in summer.</p>
+  <p class="contact-email">Email: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a><br>Telegram: <a href="https://t.me/RomkaGall">@RomkaGall</a></p>
   <form class="contact-form" action="https://formspree.io/f/mdezwnko" method="POST">
     <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
     <label>Store URL
@@ -128,8 +147,8 @@
     <label>Your email
       <input name="email" type="email" autocomplete="email" required placeholder="you@store.com">
     </label>
-    <label>What needs to change
-      <textarea name="change" rows="4" required placeholder="Slow pages, a missing feature, or a theme change"></textarea>
+    <label>What should I look at
+      <textarea name="change" rows="4" required placeholder="A slow page, a missing feature, or I’m not sure yet"></textarea>
     </label>
     <button class="btn" type="submit">Send</button>
     <p class="form-status" role="status" hidden></p>
@@ -147,6 +166,6 @@
   </div>
 </footer>
 <div class="dock"><a class="btn" href="#contact">Send your store URL</a></div>
-<script src="/js/site.js?v=site4"></script>
+<script src="/js/site.js?v=site9"></script>
 </body>
 </html>

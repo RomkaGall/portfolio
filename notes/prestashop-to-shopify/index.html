@@ -1,0 +1,167 @@
+<!-- generated from src; edit src and run node src/build.js -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PrestaShop to Shopify: What Transfers and What Needs Rebuilding?</title>
+  <meta name="description" content="What can transfer from PrestaShop to Shopify, and what needs rebuilding: combinations, customer groups, specific prices, modules, multistore, and languages.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://romangalaniuk.com/notes/prestashop-to-shopify/">
+  <link rel="alternate" hreflang="en" href="https://romangalaniuk.com/notes/prestashop-to-shopify/">
+  <link rel="alternate" hreflang="uk" href="https://romangalaniuk.com/uk/notes/prestashop-to-shopify/">
+  <link rel="alternate" hreflang="de" href="https://romangalaniuk.com/de/notes/prestashop-to-shopify/">
+  <link rel="alternate" hreflang="x-default" href="https://romangalaniuk.com/notes/prestashop-to-shopify/">
+  <meta property="og:locale:alternate" content="uk_UA">
+  <meta property="og:locale:alternate" content="de_DE">
+  <link rel="icon" href="/images/favicon.ico?v=r3" sizes="any">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png?v=r3">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Roman Galaniuk">
+  <meta property="og:title" content="PrestaShop to Shopify: What Transfers and What Needs Rebuilding?">
+  <meta property="og:description" content="What can transfer from PrestaShop to Shopify, and what needs rebuilding: combinations, customer groups, specific prices, modules, multistore, and languages.">
+  <meta property="og:url" content="https://romangalaniuk.com/notes/prestashop-to-shopify/">
+  <meta property="og:image" content="https://romangalaniuk.com/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Roman Galaniuk, Shopify developer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PrestaShop to Shopify: What Transfers and What Needs Rebuilding?">
+  <meta name="twitter:description" content="What can transfer from PrestaShop to Shopify, and what needs rebuilding: combinations, customer groups, specific prices, modules, multistore, and languages.">
+  <meta name="twitter:image" content="https://romangalaniuk.com/images/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css?v=site23">
+  <script type="application/ld+json">
+  {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "PrestaShop to Shopify: What Transfers and What Needs Rebuilding?",
+      "description": "What can transfer from PrestaShop to Shopify, and what needs rebuilding: combinations, customer groups, specific prices, modules, multistore, and languages.",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "author": {
+        "@type": "Person",
+        "@id": "https://romangalaniuk.com/#roman",
+        "name": "Roman Galaniuk",
+        "url": "https://romangalaniuk.com/about/"
+      },
+      "publisher": { "@id": "https://romangalaniuk.com/#roman" },
+      "mainEntityOfPage": "https://romangalaniuk.com/notes/prestashop-to-shopify/",
+      "image": "https://romangalaniuk.com/images/og.jpg",
+      "inLanguage": "en"
+    }
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-R40ZEQTCLN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-R40ZEQTCLN');
+  </script>
+</head>
+<body><header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">Roman Galaniuk</a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/work/">Work</a></li>
+        <li><a href="/studios/">Studios</a></li>
+        <li><a href="/notes/" aria-current="page">Notes</a></li>
+        <li class="lang-switch"><a href="/notes/prestashop-to-shopify/" hreflang="en" lang="en" aria-current="page">EN</a><span aria-hidden="true">/</span><a href="/uk/notes/prestashop-to-shopify/" hreflang="uk" lang="uk">UA</a><span aria-hidden="true">/</span><a href="/de/notes/prestashop-to-shopify/" hreflang="de" lang="de">DE</a></li>
+        <li><a href="#contact" class="nav-cta">Send your store URL</a></li>
+      </ul>
+    </nav>
+  </div>
+</header><main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/notes/">Notes</a> · Migrations</p>
+  <h1>PrestaShop to Shopify: What Transfers and What Needs Rebuilding?</h1>
+  <p class="article-meta">By <a href="/about/">Roman Galaniuk</a> · Published <time datetime="2026-12-28">28 December 2026</time></p>
+  <div class="prose">
+     <section>
+       <p>This note is for a store that still runs on PrestaShop and needs to know what a Shopify move actually changes. It is a planning article, not a published PrestaShop case. The published migrations on this site are WooCommerce: <a class="inline-link" href="/work/alia-lingerie/">Alia Lingerie</a> and <a class="inline-link" href="/work/vector-ebike/">Vector Ebike</a>. If you already want the migration scoped, the service page is <a class="inline-link" href="/services/prestashop-to-shopify/">PrestaShop to Shopify migration</a>.</p>
+       <p>PrestaShop stores catalog data in products, combinations, attributes, features, categories, and often in several languages or shops. Shopify stores a product with options and variants, collections, metafields, and Markets or extra stores when the business needs more than one catalog. The useful question is which PrestaShop records can move, and which jobs have to be rebuilt.</p>
+     </section>
+     <section>
+       <h2>Products, combinations, attributes, and features</h2>
+       <p>A PrestaShop product can be sold as combinations. Each combination can have its own reference, EAN, price impact, stock, and image. On Shopify those combinations become variants. After a test import, open the same sample products and compare reference, price, stock, and the image a shopper sees for that combination.</p>
+       <p>Attributes are the choices that create combinations: size, color, material. Features describe the product: weight, composition, a technical spec. Attributes that shoppers buy usually become Shopify options. Features often become metafields, or filters if the theme uses them. Shopify allows up to three options on a product. If combinations use more attribute groups, decide which groups become options before the full import.</p>
+     </section>
+     <section>
+       <h2>Categories, CMS pages, and URLs</h2>
+       <p>PrestaShop categories are often nested. Shopify collections are a flatter browse structure, with menus on top. Write down which categories shoppers actually use, then decide the collection list. Do not assume the old tree should be copied as-is.</p>
+       <p>CMS pages, manufacturer pages, and category pages can still receive visits. Keep a URL list before the switch. PrestaShop addresses often include IDs and rewritten slugs. Shopify product URLs look like <code>/products/product-name</code>. Map each old URL you still need to a 301 on the matching new page. A redirect that sends every old product to the homepage is not finished.</p>
+     </section>
+     <section>
+       <h2>Customers, groups, and specific prices</h2>
+       <p>Customer records can include a name, email, and addresses. Passwords do not transfer. Plan the Shopify sign-in flow before launch. With <a class="inline-link" href="https://help.shopify.com/en/manual/customers/customer-accounts">Shopify customer accounts</a>, the default email sign-in sends a one-time code.</p>
+       <p>Customer groups and specific prices are a separate problem. A group can change the price a buyer sees, the tax display, or which catalog they can order from. Specific prices can depend on the group, the country, the quantity, or a date range. Write those rules down. Then decide whether Shopify B2B catalogs, customer tags, automatic discounts, or another setup can carry them. A product import does not prove that a wholesale buyer still sees the old price.</p>
+     </section>
+     <section>
+       <h2>Orders, cart rules, and vouchers</h2>
+       <p>Order history helps staff answer a question about a past purchase. If orders move, import them after products and customers, and check a sample order: who bought, what they bought, and whether the status is usable.</p>
+       <p>Cart rules and vouchers are not the same as a product record. List the codes and conditions that must still work on launch day. Complex combinations of rules often need a rebuild as Shopify discounts, not a blind import.</p>
+     </section>
+     <section>
+       <h2>Modules, overrides, multistore, and languages</h2>
+       <p>A PrestaShop module can change checkout, mail, stock, SEO, or the back office. Overrides change core behavior. None of that becomes Shopify code by export. Inventory the modules, mark the ones staff still use, and give each one a replacement path.</p>
+       <p>Multistore can mean several domains, catalogs, or languages in one PrestaShop install. Shopify can serve several markets from one store, or use separate stores when catalogs or teams must stay apart. Decide that before mapping products.</p>
+       <p>A multilingual catalog needs translations for products, collections, and pages. Importing only the default language leaves the other storefronts empty even if the default catalog looks complete.</p>
+     </section>
+     <section>
+       <h2>What to check after a test migration</h2>
+       <ul>
+         <li>A simple product and a product with several combinations</li>
+         <li>A category shoppers actually browse, and the matching collection</li>
+         <li>A customer in a special group, if the store uses groups</li>
+         <li>A sample order, if order history is in scope</li>
+         <li>One product in a second language, if the store is multilingual</li>
+         <li>An old product URL, an old category URL, and a CMS URL</li>
+         <li>The modules staff open every day</li>
+       </ul>
+       <p>After launch, Search Console is where forgotten redirects show up as missing pages. Keep the launch date with any later search report.</p>
+     </section>
+     <section>
+       <h2>What to send</h2>
+       <p>Send the PrestaShop URL, the languages and shops in use, and the records you cannot lose. Add one product with combinations and the modules staff cannot work without.</p>
+       <p><a class="inline-link" href="/services/prestashop-to-shopify/">PrestaShop to Shopify migration</a> · <a class="inline-link" href="/notes/woocommerce-to-shopify/">WooCommerce checklist</a> · <a class="inline-link" href="/notes/bigcommerce-to-shopify/">BigCommerce checklist</a></p>
+     </section>
+     <section class="cta-box" id="contact">
+  <h2>Request a free store review</h2>
+  <p class="offer">I’ll reply within 24 hours with a first look, the next step, and a preliminary estimate.</p>
+  <p class="after-send">I’ll look at the store, then send a first look and the next step. After that, updates go by email or Telegram at agreed milestones. I’m in Ukraine: EET (UTC+2) in winter, EEST (UTC+3) in summer.</p>
+  <p class="contact-email">Email: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a><br>Telegram: <a href="https://t.me/RomkaGall">@RomkaGall</a></p>
+  <form class="contact-form" action="https://formspree.io/f/mdezwnko" method="POST">
+    <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label>Store URL
+      <input name="store" type="text" inputmode="url" autocomplete="url" required placeholder="https://yourstore.com">
+    </label>
+    <label>Your email
+      <input name="email" type="email" autocomplete="email" required placeholder="you@store.com">
+    </label>
+    <label>What should I look at
+      <textarea name="change" rows="4" required placeholder="A slow page, a missing feature, or I’m not sure yet"></textarea>
+    </label>
+    <button class="btn" type="submit">Send</button>
+    <p class="form-status" role="status" hidden></p>
+  </form>
+</section></div>
+</div></main><footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>Roman Galaniuk</span>
+    <span>Shopify developer in Ukraine</span>
+    <a href="/about/">About</a>
+    <a href="/notes/">Notes</a>
+    <a href="https://t.me/RomkaGall">Telegram</a>
+    <a href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/">LinkedIn</a>
+    <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
+  </div>
+</footer>
+<div class="dock"><a class="btn" href="#contact">Send your store URL</a></div>
+<script src="/js/site.js?v=site9"></script>
+</body>
+</html>

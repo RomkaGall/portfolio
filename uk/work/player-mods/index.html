@@ -33,7 +33,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=site12">
+  <link rel="stylesheet" href="/css/style.css?v=site23">
   <script type="application/ld+json">
   {
       "@context": "https://schema.org",
@@ -74,7 +74,7 @@
     <button class="nav-toggle" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
     <nav class="site-nav" id="site-nav" aria-label="Головне">
       <ul>
-        <li><a href="/uk/#services">Послуги</a></li>
+        <li><a href="/uk/services/">Послуги</a></li>
         <li><a href="/uk/work/" aria-current="page">Роботи</a></li>
         <li><a href="/uk/studios/">Студіям</a></li>
         <li><a href="/uk/notes/">Нотатки</a></li>
@@ -92,9 +92,10 @@
      <section><h2>Додаткові апгрейди додаються як окремі товари</h2><p>Після того як покупець обирає Additional upgrades, ці апгрейди потрапляють у кошик як окремі товари. У цьому кошику плеєр — один рядок з обраним обсягом, кольором click wheel, кольором задньої панелі і персоналізацією. Taptic Engine Upgrade, AirTag upgrade і USB C upgrade стоять кожен у своєму рядку, з Product note, який називає плеєр, до якого вони належать.</p><figure class="figure"><img loading="lazy" decoding="async" src="/images/playermods_2.webp" width="1828" height="988" alt="Кошик Player mods з кастомізованим iPod і окремими рядками для Taptic Engine Upgrade, AirTag upgrade і USB C upgrade."><figcaption>Кошик лишає плеєр і кожен обраний апгрейд окремими товарами.</figcaption></figure></section>
      <section><h2>Що рев’юер міг спробувати до публікації</h2><p>Новий магазин я поставив на неопубліковану тему і користувався нею для відгуків по дизайну і QA. Візуальна перевірка могла починатися з відповідного кадру Figma. Функціональна перевірка починається зі сторінки товару: обрати опції iPod, додати апгрейд і підтвердити, що апгрейд з’являється в кошику як окремий товар. Якщо будь-яка з перевірок показувала проблему, я міг виправити її на прев’ю до схвалення.</p><p>Власникові, який дає відгук, корисно точно сказати, яка перевірка не пройшла. «Ця частина сторінки не збігається з дизайном» — задача верстки. «Я знаходжу вибір, але не можу скористатися ним так, як домовились» вказує на іншу частину роботи. На новій темі обидві перевірки належать до рев’ю.</p></section>
      <section><h2>Як брифувати кастомізацію в новому магазині</h2><p><a class="inline-link" href="#contact">Надішліть посилання на магазин</a> або, якщо магазин ще не запущений, додайте посилання на Figma. Вкажіть один товар і опишіть, що покупець має змінювати на цій сторінці. Якщо обрані додатки мають з’являтися в кошику як окремі товари, напишіть це в брифі. Так я зможу оцінити збірку вітрини і кастомізацію як окремі частини одного брифу.</p><p>Дотично: <a class="inline-link" href="/uk/services/figma-to-shopify/">розробка теми Shopify з Figma</a> і <a class="inline-link" href="/uk/services/shopify-product-configurator/">як визначити обсяг конфігуратора товару</a>.</p><p class="live-link"><a class="btn btn-ghost" href="https://player-mods.com/" target="_blank" rel="noopener noreferrer">player-mods.com</a></p></section><section class="cta-box" id="contact">
-  <h2>Надішліть посилання на магазин</h2>
-  <p class="offer">Відповім протягом 24 годин безкоштовним розбором сайту й оцінкою.</p>
-  <p class="contact-email">Пошта: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a></p>
+  <h2>Замовте безкоштовний розбір магазину</h2>
+  <p class="offer">Відповім протягом 24 годин першим розбором, наступним кроком і попередньою оцінкою.</p>
+  <p class="after-send">Подивлюсь магазин і надішлю перший розбір і наступний крок. Далі оновлення йдуть поштою або в Telegram на узгоджених етапах. Я в Україні: EET (UTC+2) взимку, EEST (UTC+3) влітку.</p>
+  <p class="contact-email">Пошта: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a><br>Telegram: <a href="https://t.me/RomkaGall">@RomkaGall</a></p>
   <form class="contact-form" action="https://formspree.io/f/mdezwnko" method="POST">
     <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
     <label>Посилання на магазин
@@ -103,8 +104,8 @@
     <label>Ваша пошта
       <input name="email" type="email" autocomplete="email" required placeholder="you@store.com">
     </label>
-    <label>Що треба змінити
-      <textarea name="change" rows="4" required placeholder="Повільні сторінки, бракує функції або треба змінити тему"></textarea>
+    <label>На що подивитись
+      <textarea name="change" rows="4" required placeholder="Повільна сторінка, бракує функції або ще не знаю, з чого почати"></textarea>
     </label>
     <button class="btn" type="submit">Надіслати</button>
     <p class="form-status" role="status" hidden></p>
@@ -122,6 +123,6 @@
   </div>
 </footer>
 <div class="dock"><a class="btn" href="#contact">Надішліть посилання на магазин</a></div>
-<script src="/js/site.js?v=site4"></script>
+<script src="/js/site.js?v=site9"></script>
 </body>
 </html>

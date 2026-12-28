@@ -21,20 +21,23 @@
   "footerAbout": "About",
   "footerNotes": "Notes",
   "form": {
-    "heading": "Send your store URL",
-    "offer": "I’ll reply within 24 hours with a free site analysis and an estimate.",
-    "homeOffer": "Send your store URL, your email, and what you want to change. I’ll reply within 24 hours with a free site analysis and an estimate.",
+    "heading": "Request a free store review",
+    "offer": "I’ll reply within 24 hours with a first look, the next step, and a preliminary estimate.",
+    "homeOffer": "Send the store URL, your email, and a short note. I’ll reply within 24 hours. You can also write on Telegram.",
+    "afterSend": "I’ll look at the store, then send a first look and the next step. After that, updates go by email or Telegram at agreed milestones. I’m in Ukraine: EET (UTC+2) in winter, EEST (UTC+3) in summer.",
     "emailLabel": "Email:",
+    "telegramLabel": "Telegram:",
     "store": "Store URL",
     "email": "Your email",
-    "change": "What needs to change",
-    "changePlaceholder": "Slow pages, a missing feature, or a theme change",
+    "change": "What should I look at",
+    "changePlaceholder": "A slow page, a missing feature, or I’m not sure yet",
     "submit": "Send",
     "emailPlaceholder": "you@store.com"
   },
   "studioForm": {
     "heading": "Send a brief",
     "offer": "I’ll reply within 24 hours with a free review of the brief and an estimate.",
+    "afterSend": "I’ll review the brief, then send the next step and an estimate. After that, updates go by email or Telegram at agreed milestones. I’m in Ukraine: EET (UTC+2) in winter, EEST (UTC+3) in summer.",
     "store": "Store URL, if it’s live",
     "emailPlaceholder": "you@studio.com",
     "change": "What to build",
@@ -46,9 +49,10 @@
     "failed": "The form did not send. Write to ",
     "notLive": "Not live yet",
     "studioSubject": "Studio brief",
-    "storeSubject": "Store analysis request",
+    "storeSubject": "Store review request",
     "subjectTag": " (EN)",
-    "zoomImage": "Enlarge screenshot"
+    "zoomImage": "Enlarge screenshot",
+    "workMenuAll": "All work"
   },
   "sliderPrev": "Previous",
   "sliderNext": "Next",
@@ -58,9 +62,9 @@
   "redirectText": "This case has been removed.",
   "redirectLink": "See the work",
   "workMenu": [
-    { "slug": "evamats", "name": "Evamats", "text": "Theme and in-theme configurator. Buyers choose the car and see the mat before the cart.", "image": "/images/stores/evamats.webp", "alt": "Evamats Shopify storefront homepage" },
-    { "slug": "vector-ebike", "name": "Vector Ebike", "text": "Store built from scratch for a German electric motorcycle seller.", "image": "/images/stores/vector.webp", "alt": "Vector Ebike Shopify storefront homepage" },
-    { "slug": "udc-parts", "name": "UDC Parts", "text": "Store from Figma, with search by part brand and model.", "image": "/images/stores/udc.webp", "alt": "UDC Parts Shopify storefront homepage" },
-    { "slug": "carvion-auto", "name": "Carvion Auto", "text": "Theme from Figma, configurator, and six EU country domains.", "image": "/images/stores/carvion.webp", "alt": "Carvion Auto Shopify storefront homepage" }
+    { "slug": "evamats", "name": "Evamats", "text": "Buyers find the car, configure the mat, and see it before the cart.", "image": "/images/stores/evamats.webp", "alt": "Evamats Shopify storefront homepage" },
+    { "slug": "vector-ebike", "name": "Vector Ebike", "text": "Store moved to Shopify, catalog structured, search growth.", "image": "/images/stores/vector.webp", "alt": "Vector Ebike Shopify storefront homepage" },
+    { "slug": "udc-parts", "name": "UDC Parts", "text": "Complete store from Figma. Buyers find a part by brand and model.", "image": "/images/stores/udc.webp", "alt": "UDC Parts Shopify storefront homepage" },
+    { "slug": "carvion-auto", "name": "Carvion Auto", "text": "New storefront, configurator, and six EU markets.", "image": "/images/stores/carvion.webp", "alt": "Carvion Auto Shopify storefront homepage" }
   ]
 }

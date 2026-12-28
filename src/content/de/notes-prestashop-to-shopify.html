@@ -1,0 +1,55 @@
+<main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/de/">Roman Galaniuk</a> · <a href="/de/notes/">Notizen</a> · Migrationen</p>
+  <h1>PrestaShop zu Shopify: Was wird übernommen, was muss neu gebaut werden?</h1>
+  <p class="article-meta">Von <a href="/de/about/">Roman Galaniuk</a> · Veröffentlicht am <time datetime="2026-12-28">28. Dezember 2026</time></p>
+  <div class="prose">
+     <section>
+       <p>Diese Notiz ist für einen Shop, der noch auf PrestaShop läuft und wissen muss, was ein Wechsel zu Shopify tatsächlich ändert. Es ist ein Planungstext, kein veröffentlichter PrestaShop-Fall. Die veröffentlichten Migrationen auf dieser Website sind WooCommerce: <a class="inline-link" href="/de/work/alia-lingerie/">Alia Lingerie</a> und <a class="inline-link" href="/de/work/vector-ebike/">Vector Ebike</a>. Wenn Sie die Migration schon einschätzen lassen wollen, ist die Leistungsseite <a class="inline-link" href="/de/services/prestashop-to-shopify/">PrestaShop-zu-Shopify-Migration</a>.</p>
+       <p>PrestaShop speichert Katalogdaten in Produkten, Kombinationen, Attributen, Merkmalen, Kategorien und oft in mehreren Sprachen oder Shops. Shopify speichert ein Produkt mit Optionen und Varianten, Kollektionen, Metafeldern sowie Markets oder zusätzlichen Shops, wenn das Geschäft mehr als einen Katalog braucht. Die nützliche Frage ist, welche PrestaShop-Datensätze umziehen können und welche Aufgaben neu gebaut werden müssen.</p>
+     </section>
+     <section>
+       <h2>Produkte, Kombinationen, Attribute und Merkmale</h2>
+       <p>Ein PrestaShop-Produkt kann als Kombinationen verkauft werden. Jede Kombination kann eine eigene Referenz, EAN, Preiswirkung, Bestand und Bild haben. Auf Shopify werden diese Kombinationen zu Varianten. Öffnen Sie nach einem Testimport dieselben Beispielprodukte und vergleichen Sie Referenz, Preis, Bestand und das Bild, das ein Käufer für diese Kombination sieht.</p>
+       <p>Attribute sind die Auswahlmöglichkeiten, die Kombinationen erzeugen: Größe, Farbe, Material. Merkmale beschreiben das Produkt: Gewicht, Zusammensetzung, eine technische Angabe. Attribute, die Käufer kaufen, werden meist Shopify-Optionen. Merkmale werden oft Metafelder oder Filter, wenn das Theme sie nutzt. Shopify erlaubt bis zu drei Optionen pro Produkt. Wenn Kombinationen mehr Attributgruppen nutzen, entscheiden Sie vor dem vollständigen Import, welche Gruppen zu Optionen werden.</p>
+     </section>
+     <section>
+       <h2>Kategorien, CMS-Seiten und URLs</h2>
+       <p>PrestaShop-Kategorien sind oft verschachtelt. Shopify-Kollektionen sind eine flachere Browse-Struktur, mit Menüs darüber. Halten Sie fest, welche Kategorien Käufer wirklich nutzen, und entscheiden Sie dann die Kollektionsliste. Gehen Sie nicht davon aus, dass der alte Baum unverändert kopiert werden soll.</p>
+       <p>CMS-Seiten, Herstellerseiten und Kategorieseiten können weiterhin Besuche erhalten. Halten Sie vor dem Wechsel eine URL-Liste bereit. PrestaShop-Adressen enthalten oft IDs und umgeschriebene Slugs. Shopify-Produkt-URLs sehen wie <code>/products/product-name</code> aus. Ordnen Sie jede alte URL, die Sie noch brauchen, einer 301 auf der passenden neuen Seite zu. Eine Weiterleitung, die jedes alte Produkt auf die Startseite schickt, ist nicht fertig.</p>
+     </section>
+     <section>
+       <h2>Kunden, Gruppen und spezifische Preise</h2>
+       <p>Kundendatensätze können Name, E-Mail und Adressen enthalten. Passwörter werden nicht übernommen. Planen Sie den Shopify-Anmeldeablauf vor dem Launch. Bei <a class="inline-link" href="https://help.shopify.com/en/manual/customers/customer-accounts">Shopify-Kundenkonten</a> sendet die Standardanmeldung per E-Mail einen Einmalcode.</p>
+       <p>Kundengruppen und spezifische Preise sind ein eigenes Problem. Eine Gruppe kann den Preis ändern, den ein Käufer sieht, die Steueranzeige oder den Katalog, aus dem bestellt werden kann. Spezifische Preise können von Gruppe, Land, Menge oder einem Datumsbereich abhängen. Halten Sie diese Regeln fest. Entscheiden Sie dann, ob Shopify-B2B-Kataloge, Kunden-Tags, automatische Rabatte oder ein anderer Aufbau sie tragen können. Ein Produktimport beweist nicht, dass ein Großhandelskäufer noch den alten Preis sieht.</p>
+     </section>
+     <section>
+       <h2>Bestellungen, Warenkorbregeln und Gutscheine</h2>
+       <p>Die Bestellhistorie hilft Mitarbeitenden, Fragen zu einem früheren Kauf zu beantworten. Wenn Bestellungen umziehen, importieren Sie sie nach Produkten und Kunden und prüfen Sie eine Beispielbestellung: wer gekauft hat, was gekauft wurde und ob der Status nutzbar ist.</p>
+       <p>Warenkorbregeln und Gutscheine sind nicht dasselbe wie ein Produktdatensatz. Listen Sie die Codes und Bedingungen auf, die am Launch-Tag noch funktionieren müssen. Komplexe Regelkombinationen brauchen oft einen Neuaufbau als Shopify-Rabatte, keinen blinden Import.</p>
+     </section>
+     <section>
+       <h2>Module, Overrides, Multistore und Sprachen</h2>
+       <p>Ein PrestaShop-Modul kann Checkout, E-Mail, Bestand, SEO oder das Backoffice ändern. Overrides ändern das Kernverhalten. Nichts davon wird durch einen Export zu Shopify-Code. Inventarisieren Sie die Module, markieren Sie die, die Mitarbeitende noch nutzen, und geben Sie jedem einen Ersatzweg.</p>
+       <p>Multistore kann mehrere Domains, Kataloge oder Sprachen in einer PrestaShop-Installation bedeuten. Shopify kann mehrere Märkte aus einem Shop bedienen oder getrennte Shops nutzen, wenn Kataloge oder Teams getrennt bleiben müssen. Entscheiden Sie das, bevor Sie Produkte zuordnen.</p>
+       <p>Ein mehrsprachiger Katalog braucht Übersetzungen für Produkte, Kollektionen und Seiten. Ein Import nur der Standardsprache lässt die anderen Storefronts leer, auch wenn der Standardkatalog vollständig aussieht.</p>
+     </section>
+     <section>
+       <h2>Was nach einer Testmigration zu prüfen ist</h2>
+       <ul>
+         <li>Ein einfaches Produkt und ein Produkt mit mehreren Kombinationen</li>
+         <li>Eine Kategorie, die Käufer wirklich durchsuchen, und die passende Kollektion</li>
+         <li>Ein Kunde in einer besonderen Gruppe, wenn der Shop Gruppen nutzt</li>
+         <li>Eine Beispielbestellung, wenn die Bestellhistorie im Umfang ist</li>
+         <li>Ein Produkt in einer zweiten Sprache, wenn der Shop mehrsprachig ist</li>
+         <li>Eine alte Produkt-URL, eine alte Kategorie-URL und eine CMS-URL</li>
+         <li>Die Module, die Mitarbeitende jeden Tag öffnen</li>
+       </ul>
+       <p>Nach dem Launch zeigt Search Console vergessene Weiterleitungen als fehlende Seiten. Bewahren Sie das Launch-Datum bei jedem späteren Suchbericht auf.</p>
+     </section>
+     <section>
+       <h2>Was Sie senden können</h2>
+       <p>Senden Sie die PrestaShop-URL, die genutzten Sprachen und Shops sowie die Datensätze, die Sie nicht verlieren dürfen. Fügen Sie ein Produkt mit Kombinationen und die Module hinzu, ohne die Mitarbeitende nicht arbeiten können.</p>
+       <p><a class="inline-link" href="/de/services/prestashop-to-shopify/">PrestaShop-zu-Shopify-Migration</a> · <a class="inline-link" href="/de/notes/woocommerce-to-shopify/">WooCommerce-Checkliste</a> · <a class="inline-link" href="/de/notes/bigcommerce-to-shopify/">BigCommerce-Checkliste</a></p>
+     </section>
+     {{form}}</div>
+</div></main>
