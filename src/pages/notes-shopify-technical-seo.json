@@ -16,8 +16,8 @@
       "ogType": "article",
       "ogImage": "https://romangalaniuk.com/images/og.jpg",
       "ogAlt": "Roman Galaniuk, Shopify developer",
-      "lastmod": "2026-12-24",
-      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Article\",\n    \"headline\": \"Shopify product page SEO checklist\",\n    \"description\": \"Check a Shopify product page for duplicate collection URLs, canonical tags on filters and variants, Product and Offer JSON-LD, hreflang, alt text, and 404s.\",\n    \"datePublished\": \"2026-12-19\",\n    \"dateModified\": \"2026-12-22\",\n    \"author\": {\n      \"@type\": \"Person\",\n      \"@id\": \"https://romangalaniuk.com/#roman\",\n      \"name\": \"Roman Galaniuk\",\n      \"url\": \"https://romangalaniuk.com/about/\"\n    },\n    \"publisher\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n    \"mainEntityOfPage\": \"https://romangalaniuk.com/notes/shopify-technical-seo/\",\n    \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n    \"inLanguage\": \"en\"\n  }"
+      "lastmod": "2026-12-31",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Article\",\n    \"headline\": \"Shopify product page SEO checklist\",\n    \"description\": \"Check a Shopify product page for duplicate collection URLs, canonical tags on filters and variants, Product and Offer JSON-LD, hreflang, alt text, and 404s.\",\n    \"datePublished\": \"2026-12-19\",\n    \"dateModified\": \"2026-12-31\",\n    \"author\": {\n      \"@type\": \"Person\",\n      \"@id\": \"https://romangalaniuk.com/#roman\",\n      \"name\": \"Roman Galaniuk\",\n      \"url\": \"https://romangalaniuk.com/about/\"\n    },\n    \"publisher\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n    \"mainEntityOfPage\": \"https://romangalaniuk.com/notes/shopify-technical-seo/\",\n    \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n    \"inLanguage\": \"en\"\n  }"
     },
     "uk": {
       "title": "Чекліст SEO сторінки товару Shopify | Роман Галанюк",

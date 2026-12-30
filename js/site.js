@@ -91,12 +91,126 @@
         }
     });
 
+    var attributionKeys = [
+        "current_page_url",
+        "landing_page_url",
+        "landing_referrer_host",
+        "utm_source",
+        "utm_medium",
+        "utm_campaign"
+    ];
+
+    function clipText(value, max) {
+        var text = String(value == null ? "" : value).trim();
+        if (!text) return "";
+        return text.length > max ? text.slice(0, max) : text;
+    }
+
+    function currentPageUrl() {
+        return location.origin + location.pathname;
+    }
+
+    function referrerHost() {
+        if (!document.referrer) return "";
+        try {
+            return new URL(document.referrer).hostname.toLowerCase();
+        } catch (error) {
+            return "";
+        }
+    }
+
+    function isInternalReferrer() {
+        var host = referrerHost();
+        return !!host && host === location.hostname.toLowerCase();
+    }
+
+    function cleanUtm(value) {
+        var text = clipText(value, 100);
+        if (!text) return "";
+        if (!/^[A-Za-z0-9][A-Za-z0-9._~%+\- ]{0,99}$/.test(text)) return "";
+        return text;
+    }
+
+    function readUtm(params, key) {
+        if (!params.has(key)) return "";
+        return cleanUtm(params.get(key));
+    }
+
+    function collectAttribution() {
+        var fields = {
+            current_page_url: currentPageUrl(),
+            landing_page_url: "",
+            landing_referrer_host: "",
+            utm_source: "",
+            utm_medium: "",
+            utm_campaign: ""
+        };
+        if (lang !== "en") return fields;
+        if (isInternalReferrer()) return fields;
+
+        fields.landing_page_url = fields.current_page_url;
+        fields.landing_referrer_host = clipText(referrerHost(), 253) || "direct";
+        try {
+            var params = new URLSearchParams(location.search);
+            fields.utm_source = readUtm(params, "utm_source");
+            fields.utm_medium = readUtm(params, "utm_medium");
+            fields.utm_campaign = readUtm(params, "utm_campaign");
+        } catch (error) {}
+        return fields;
+    }
+
+    function ensureAttributionFields(form) {
+        if (lang !== "en") return;
+        attributionKeys.forEach(function (name) {
+            if (form.querySelector('[name="' + name + '"]')) return;
+            var input = document.createElement("input");
+            input.type = "hidden";
+            input.name = name;
+            form.appendChild(input);
+        });
+    }
+
+    function applyAttribution(form) {
+        var fields = collectAttribution();
+        if (lang !== "en") return fields;
+        ensureAttributionFields(form);
+        attributionKeys.forEach(function (name) {
+            var input = form.querySelector('[name="' + name + '"]');
+            if (input) input.value = fields[name] || "";
+        });
+        return fields;
+    }
+
+    function formName(form) {
+        if (form.hasAttribute("data-optional-store")) return "studio";
+        var path = stripLocale(location.pathname || "/");
+        if (path === "/" || path === "") return "home";
+        return "store";
+    }
+
+    function formLocation() {
+        var path = stripLocale(location.pathname || "/");
+        if (path === "/" || path === "") return "homepage";
+        if (path === "/services/" || path === "/services") return "services";
+        if (path.indexOf("/services/") === 0) return "service";
+        if (path === "/studios/" || path === "/studios") return "studios";
+        if (path === "/work/" || path === "/work") return "work";
+        if (path.indexOf("/work/") === 0) return "case_study";
+        if (path === "/notes/" || path === "/notes") return "notes";
+        if (path.indexOf("/notes/") === 0) return "note";
+        if (path === "/about/" || path === "/about") return "about";
+        return "other";
+    }
+
     document.querySelectorAll(".contact-form").forEach(function (form) {
         var status = form.querySelector(".form-status");
         var button = form.querySelector('button[type="submit"]');
+        var inFlight = false;
+        ensureAttributionFields(form);
 
         form.addEventListener("submit", function (event) {
             event.preventDefault();
+            if (inFlight) return;
             var store = form.store ? form.store.value.trim() : "";
             var email = form.email.value.trim();
             var change = form.change.value.trim();
@@ -108,10 +222,29 @@
             if (store && !/^https?:\/\//i.test(store) && /^(?:www\.)?[\w.-]+\.[a-z]{2,}(?:[/:?#].*)?$/i.test(store)) store = "https://" + store;
             if (!store) store = copy.notLive;
 
+            var payload = {
+                store: store,
+                email: email,
+                change: change,
+                _replyto: email,
+                _subject: (storeOptional ? copy.studioSubject : copy.storeSubject) + copy.subjectTag,
+                _gotcha: form._gotcha ? form._gotcha.value : ""
+            };
+            if (lang === "en") {
+                var attribution = applyAttribution(form);
+                payload.current_page_url = attribution.current_page_url;
+                attributionKeys.forEach(function (name) {
+                    if (name === "current_page_url") return;
+                    if (attribution[name]) payload[name] = attribution[name];
+                });
+            }
+
             status.hidden = false;
             status.classList.remove("is-error");
             status.textContent = copy.sending;
             button.disabled = true;
+            inFlight = true;
+            var leadTracked = false;
 
             fetch("https://formspree.io/f/mdezwnko", {
                 method: "POST",
@@ -119,33 +252,34 @@
                     "Content-Type": "application/json",
                     Accept: "application/json"
                 },
-                body: JSON.stringify({
-                    store: store,
-                    email: email,
-                    change: change,
-                    _replyto: email,
-                    _subject: (form.hasAttribute("data-optional-store") ? copy.studioSubject : copy.storeSubject) + copy.subjectTag,
-                    _gotcha: form._gotcha ? form._gotcha.value : ""
-                })
+                body: JSON.stringify(payload)
             }).then(function (response) {
                 return response.json().then(function (data) {
                     return { ok: response.ok, data: data };
+                }).catch(function () {
+                    return { ok: false, data: null };
                 });
             }).then(function (result) {
                 var success = result.ok && result.data && result.data.ok !== false && !result.data.error;
                 if (!success) {
                     throw new Error("send failed");
                 }
-                track("generate_lead", {
-                    form_type: storeOptional ? "studio" : "store",
-                    lang: lang
-                });
+                if (!leadTracked) {
+                    leadTracked = true;
+                    track("generate_lead", {
+                        form_type: storeOptional ? "studio" : "store",
+                        form_name: formName(form),
+                        form_location: formLocation(),
+                        lang: lang
+                    });
+                }
                 form.reset();
                 status.textContent = copy.sent;
             }).catch(function () {
                 status.classList.add("is-error");
                 status.textContent = copy.failed + emailAddress + ".";
             }).then(function () {
+                inFlight = false;
                 button.disabled = false;
             });
         });
