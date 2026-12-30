@@ -20,12 +20,12 @@
       "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Роботи\",\n        \"item\": \"https://romangalaniuk.com/uk/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Vector Ebike\",\n        \"item\": \"https://romangalaniuk.com/uk/work/vector-ebike/\"\n      }\n    ]\n  }"
     },
     "en": {
-      "title": "Vector Ebike Shopify SEO and GEO Case | Roman Galaniuk",
+      "title": "Vector Ebike — Shopify Development & SEO",
       "description": "I moved Vector Ebike from WooCommerce to Shopify and transferred products, customers, and orders. Search Console Web results, plus Generative AI features: 1,023 impressions on 26 May and 2,348 on 13 December.",
       "ogType": "website",
       "ogImage": "https://romangalaniuk.com/images/og/vector.jpg",
       "ogAlt": "Vector Ebike Shopify store",
-      "lastmod": "2026-12-28",
+      "lastmod": "2026-12-30",
       "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Work\",\n        \"item\": \"https://romangalaniuk.com/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"Vector Ebike\",\n        \"item\": \"https://romangalaniuk.com/work/vector-ebike/\"\n      }\n    ]\n  }"
     }
   },

@@ -41,17 +41,34 @@ function escapeAttr(value) {
   return String(value).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
 }
 
-function localeAlternates(lang) {
-  return langs
+function pageLangs(page) {
+  if (!page.langs) return langs;
+  const available = langs.filter((lang) => page.langs[lang]);
+  return available.length ? available : langs;
+}
+
+function localeAlternates(lang, page) {
+  return pageLangs(page)
     .filter((item) => item !== lang)
     .map((item) => `  <meta property="og:locale:alternate" content="${i18n[item].locale}">\n`)
     .join("");
 }
 
+function hreflangLinks(page) {
+  const available = pageLangs(page);
+  const defaultLang = available.includes("en") ? "en" : available[0];
+  const links = available.map(
+    (item) => `  <link rel="alternate" hreflang="${i18n[item].hreflang}" href="${site.origin}${langPath(item, page.path)}">`
+  );
+  links.push(`  <link rel="alternate" hreflang="x-default" href="${site.origin}${langPath(defaultLang, page.path)}">`);
+  return links.join("\n") + "\n";
+}
+
 function langSwitch(lang, page) {
+  const available = pageLangs(page);
   return langs
     .map((item, index) => {
-      const href = langPath(item, page.path);
+      const href = available.includes(item) ? langPath(item, page.path) : langPath(available.includes("en") ? "en" : available[0], page.path);
       const current = item === lang ? ' aria-current="page"' : "";
       const link = `<a href="${href}" hreflang="${i18n[item].hreflang}" lang="${i18n[item].htmlLang}"${current}>${i18n[item].langLabel}</a>`;
       return index === 0 ? link : `<span aria-hidden="true">/</span>${link}`;
@@ -76,12 +93,18 @@ function renderForm(lang, kind) {
       telegram: site.telegram,
       telegramHandle: "@" + site.telegram.replace(/^https:\/\/t\.me\//, ""),
       formAction: site.formAction,
-      storeLabel: t.form.store,
+      storeLabel: t.form.homeStore || t.form.store,
+      storePlaceholder: t.form.homeStorePlaceholder || "https://yourstore.com",
+      storeInputMode: t.form.homeStore ? "text" : "url",
+      storeAutocomplete: t.form.homeStore ? "off" : "url",
       emailField: t.form.email,
       emailPlaceholder: t.form.emailPlaceholder,
       changeLabel: t.form.change,
       changePlaceholder: t.form.changePlaceholder,
-      submit: t.form.submit
+      submit: t.form.submit,
+      privacyNotice: t.form.privacyNotice,
+      privacyHref: langPath(lang, "/privacy/"),
+      privacyPolicy: t.form.privacyPolicy
     });
   }
   const studio = kind === "studio";
@@ -111,7 +134,7 @@ function renderHeader(lang, page) {
   const t = i18n[lang];
   const prefix = t.prefix;
   const home = langPath(lang, "/");
-  const is404 = page.id === "404";
+  const hasContact = page.form && page.form !== "none";
   const studio = page.form === "studio";
   return fill(tpl("header.html"), {
     home,
@@ -131,8 +154,8 @@ function renderHeader(lang, page) {
     currentNotes: currentAttr(page.nav, "notes"),
     navNotes: t.nav.notes,
     langSwitch: langSwitch(lang, page),
-    ctaHref: is404 ? home + "#contact" : "#contact",
-    ctaLabel: studio ? t.ctaStudio : t.cta
+    ctaHref: hasContact ? "#contact" : home + "#contact",
+    ctaLabel: studio ? t.ctaStudio : (page.id === "home" && t.ctaHome ? t.ctaHome : t.cta)
   });
 }
 
@@ -145,6 +168,8 @@ function renderFooter(lang, page) {
     aboutLink,
     notes: langPath(lang, "/notes/"),
     footerNotes: t.footerNotes,
+    privacy: langPath(lang, "/privacy/"),
+    footerPrivacy: t.footerPrivacy,
     telegram: site.telegram,
     linkedin: site.linkedin,
     email: site.email
@@ -168,15 +193,13 @@ function renderMain(lang, page) {
 function renderPage(lang, page) {
   const t = i18n[lang];
   const meta = page.langs[lang];
-  const enPath = langPath("en", page.path);
-  const ukPath = langPath("uk", page.path);
-  const dePath = langPath("de", page.path);
   const urlPath = langPath(lang, page.path);
   const noindex = page.noindex || page.id === "404";
   const jsonld = meta.jsonld
     ? `  <script type="application/ld+json">\n${meta.jsonld.split("\n").map((line) => "  " + line).join("\n")}\n  </script>\n`
     : "";
   const home = langPath(lang, "/");
+  const hasContact = page.form && page.form !== "none";
   const studio = page.form === "studio";
   return "<!-- generated from src; edit src and run node src/build.js -->\n" + fill(tpl("layout.html"), {
     htmlLang: t.htmlLang,
@@ -185,10 +208,8 @@ function renderPage(lang, page) {
     robots: noindex ? "noindex, follow" : "index, follow, max-image-preview:large",
     canonical: noindex ? "" : `  <link rel="canonical" href="${site.origin}${urlPath}">\n`,
     origin: site.origin,
-    enPath,
-    ukPath,
-    dePath,
-    localeAlternates: localeAlternates(lang),
+    hreflangLinks: hreflangLinks(page),
+    localeAlternates: localeAlternates(lang, page),
     faviconVersion: site.faviconVersion,
     ogType: meta.ogType || "website",
     locale: t.locale,
@@ -202,8 +223,8 @@ function renderPage(lang, page) {
     header: renderHeader(lang, page),
     main: renderMain(lang, page),
     footer: renderFooter(lang, page),
-    dockHref: page.id === "404" ? home + "#contact" : "#contact",
-    dockLabel: studio ? t.ctaStudio : t.cta,
+    dockHref: hasContact ? "#contact" : home + "#contact",
+    dockLabel: studio ? t.ctaStudio : (page.id === "home" && t.ctaHome ? t.ctaHome : t.cta),
     jsVersion: site.jsVersion
   }) + "\n";
 }
@@ -239,15 +260,18 @@ function sitemap(pages) {
   const ordered = pages.slice().sort((a, b) => pageRank(a).localeCompare(pageRank(b)));
   for (const page of ordered) {
     if (!page.sitemap) continue;
-    for (const lang of langs) {
+    const available = pageLangs(page);
+    const defaultLang = available.includes("en") ? "en" : available[0];
+    for (const lang of available) {
       const loc = site.origin + langPath(lang, page.path);
       const lastmod = page.langs[lang].lastmod || "2026-12-24";
+      const alternates = available
+        .map((item) => `    <xhtml:link rel="alternate" hreflang="${i18n[item].hreflang}" href="${site.origin}${langPath(item, page.path)}"/>`)
+        .join("\n");
       items.push(`  <url>
     <loc>${loc}</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="${site.origin}${langPath("en", page.path)}"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="${site.origin}${langPath("uk", page.path)}"/>
-    <xhtml:link rel="alternate" hreflang="de" href="${site.origin}${langPath("de", page.path)}"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="${site.origin}${langPath("en", page.path)}"/>
+${alternates}
+    <xhtml:link rel="alternate" hreflang="x-default" href="${site.origin}${langPath(defaultLang, page.path)}"/>
     <lastmod>${lastmod}</lastmod>
   </url>`);
     }
@@ -284,7 +308,8 @@ const pages = fs
 
 let built = 0;
 for (const page of pages) {
-  for (const lang of langs) {
+  const available = page.kind === "redirect" ? langs : pageLangs(page);
+  for (const lang of available) {
     const html = page.kind === "redirect" ? renderRedirect(lang, page) : renderPage(lang, page);
     const file = page.kind === "redirect"
       ? outFile(lang, page.slug.startsWith("/") ? page.slug : "/" + page.slug)

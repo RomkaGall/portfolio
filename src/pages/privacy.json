@@ -1,0 +1,39 @@
+{
+  "id": "privacy",
+  "langs": {
+    "en": {
+      "title": "Privacy Policy | Roman Galaniuk",
+      "description": "How romangalaniuk.com handles contact-form details, Google Analytics, GitHub Pages hosting, and Google Fonts, and how to ask about access, correction, or deletion.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify developer",
+      "lastmod": "2026-12-29",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Privacy Policy\",\n        \"item\": \"https://romangalaniuk.com/privacy/\"\n      }\n    ]\n  }"
+    },
+    "uk": {
+      "title": "Політика конфіденційності | Роман Галанюк",
+      "description": "Як romangalaniuk.com обробляє дані з форми зв’язку, Google Analytics, хостинг GitHub Pages і Google Fonts, і як попросити доступ, виправлення або видалення.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Роман Галанюк, Shopify-розробник",
+      "lastmod": "2026-12-29",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Політика конфіденційності\",\n        \"item\": \"https://romangalaniuk.com/uk/privacy/\"\n      }\n    ]\n  }"
+    },
+    "de": {
+      "title": "Datenschutzerklärung | Roman Galaniuk",
+      "description": "Wie romangalaniuk.com Angaben aus dem Kontaktformular, Google Analytics, GitHub Pages und Google Fonts verarbeitet und wie Sie Auskunft, Berichtigung oder Löschung anfragen können.",
+      "ogType": "website",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
+      "lastmod": "2026-12-29",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Datenschutzerklärung\",\n        \"item\": \"https://romangalaniuk.com/de/privacy/\"\n      }\n    ]\n  }"
+    }
+  },
+  "kind": "page",
+  "path": "/privacy/",
+  "nav": "",
+  "form": "none",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

@@ -25,7 +25,7 @@
       "ogType": "website",
       "ogImage": "https://romangalaniuk.com/images/og/udc.jpg",
       "ogAlt": "UDC Parts Shopify store",
-      "lastmod": "2026-12-24",
+      "lastmod": "2026-12-30",
       "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Work\",\n        \"item\": \"https://romangalaniuk.com/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"UDC Parts\",\n        \"item\": \"https://romangalaniuk.com/work/udc-parts/\"\n      }\n    ]\n  }"
     }
   },

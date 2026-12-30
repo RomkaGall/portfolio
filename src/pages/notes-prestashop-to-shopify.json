@@ -16,8 +16,8 @@
       "ogType": "article",
       "ogImage": "https://romangalaniuk.com/images/og.jpg",
       "ogAlt": "Roman Galaniuk, Shopify developer",
-      "lastmod": "2026-12-28",
-      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Article\",\n    \"headline\": \"PrestaShop to Shopify: What Transfers and What Needs Rebuilding?\",\n    \"description\": \"What can transfer from PrestaShop to Shopify, and what needs rebuilding: combinations, customer groups, specific prices, modules, multistore, and languages.\",\n    \"datePublished\": \"2026-12-28\",\n    \"dateModified\": \"2026-12-28\",\n    \"author\": {\n      \"@type\": \"Person\",\n      \"@id\": \"https://romangalaniuk.com/#roman\",\n      \"name\": \"Roman Galaniuk\",\n      \"url\": \"https://romangalaniuk.com/about/\"\n    },\n    \"publisher\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n    \"mainEntityOfPage\": \"https://romangalaniuk.com/notes/prestashop-to-shopify/\",\n    \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n    \"inLanguage\": \"en\"\n  }"
+      "lastmod": "2026-12-30",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Article\",\n    \"headline\": \"PrestaShop to Shopify: What Transfers and What Needs Rebuilding?\",\n    \"description\": \"What can transfer from PrestaShop to Shopify, and what needs rebuilding: combinations, customer groups, specific prices, modules, multistore, and languages.\",\n    \"datePublished\": \"2026-12-28\",\n    \"dateModified\": \"2026-12-30\",\n    \"author\": {\n      \"@type\": \"Person\",\n      \"@id\": \"https://romangalaniuk.com/#roman\",\n      \"name\": \"Roman Galaniuk\",\n      \"url\": \"https://romangalaniuk.com/about/\"\n    },\n    \"publisher\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n    \"mainEntityOfPage\": \"https://romangalaniuk.com/notes/prestashop-to-shopify/\",\n    \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n    \"inLanguage\": \"en\"\n  }"
     },
     "uk": {
       "title": "PrestaShop на Shopify: що переїжджає і що треба зібрати наново?",

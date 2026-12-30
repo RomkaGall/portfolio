@@ -17,13 +17,17 @@
     "notes": "Notes"
   },
   "cta": "Send your store URL",
+  "ctaHome": "Request a free store review",
   "ctaStudio": "Send a brief",
   "footerAbout": "About",
   "footerNotes": "Notes",
+  "footerPrivacy": "Privacy",
   "form": {
     "heading": "Request a free store review",
     "offer": "I’ll reply within 24 hours with a first look, the next step, and a preliminary estimate.",
-    "homeOffer": "Send the store URL, your email, and a short note. I’ll reply within 24 hours. You can also write on Telegram.",
+    "homeOffer": "Send your email, a short note, and the store URL or whatever you have. I’ll reply within 24 hours with a first look and the next step. You can also write on Telegram.",
+    "homeStore": "Store, Figma, or what you have",
+    "homeStorePlaceholder": "URL, Figma link, or a short description",
     "afterSend": "After that, updates go by email or Telegram at agreed milestones. I’m in Ukraine: EET (UTC+2) in winter, EEST (UTC+3) in summer.",
     "emailLabel": "Email:",
     "telegramLabel": "Telegram:",
@@ -32,7 +36,9 @@
     "change": "What should I look at",
     "changePlaceholder": "A slow page, a missing feature, or I’m not sure yet",
     "submit": "Send",
-    "emailPlaceholder": "you@store.com"
+    "emailPlaceholder": "you@store.com",
+    "privacyNotice": "I’ll use the details you send in this form to reply. See the",
+    "privacyPolicy": "Privacy Policy"
   },
   "studioForm": {
     "heading": "Send a brief",

@@ -16,8 +16,8 @@
       "ogType": "article",
       "ogImage": "https://romangalaniuk.com/images/og.jpg",
       "ogAlt": "Roman Galaniuk, Shopify developer",
-      "lastmod": "2026-12-28",
-      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Article\",\n    \"headline\": \"BigCommerce to Shopify Migration Checklist\",\n    \"description\": \"A BigCommerce to Shopify checklist: variants, modifiers, custom fields, customer groups, B2B prices, apps, the Stencil theme, SEO URLs, and redirects.\",\n    \"datePublished\": \"2026-12-28\",\n    \"dateModified\": \"2026-12-28\",\n    \"author\": {\n      \"@type\": \"Person\",\n      \"@id\": \"https://romangalaniuk.com/#roman\",\n      \"name\": \"Roman Galaniuk\",\n      \"url\": \"https://romangalaniuk.com/about/\"\n    },\n    \"publisher\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n    \"mainEntityOfPage\": \"https://romangalaniuk.com/notes/bigcommerce-to-shopify/\",\n    \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n    \"inLanguage\": \"en\"\n  }"
+      "lastmod": "2026-12-30",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Article\",\n    \"headline\": \"BigCommerce to Shopify Migration Checklist\",\n    \"description\": \"A BigCommerce to Shopify checklist: variants, modifiers, custom fields, customer groups, B2B prices, apps, the Stencil theme, SEO URLs, and redirects.\",\n    \"datePublished\": \"2026-12-28\",\n    \"dateModified\": \"2026-12-30\",\n    \"author\": {\n      \"@type\": \"Person\",\n      \"@id\": \"https://romangalaniuk.com/#roman\",\n      \"name\": \"Roman Galaniuk\",\n      \"url\": \"https://romangalaniuk.com/about/\"\n    },\n    \"publisher\": { \"@id\": \"https://romangalaniuk.com/#roman\" },\n    \"mainEntityOfPage\": \"https://romangalaniuk.com/notes/bigcommerce-to-shopify/\",\n    \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n    \"inLanguage\": \"en\"\n  }"
     },
     "uk": {
       "title": "Чекліст міграції з BigCommerce на Shopify",

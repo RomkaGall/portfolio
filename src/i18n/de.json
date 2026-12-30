@@ -20,6 +20,7 @@
   "ctaStudio": "Senden Sie ein Briefing",
   "footerAbout": "Über mich",
   "footerNotes": "Notizen",
+  "footerPrivacy": "Datenschutz",
   "form": {
     "heading": "Kostenlosen Shop-Check anfragen",
     "offer": "Ich antworte innerhalb von 24 Stunden mit einem ersten Blick, dem nächsten Schritt und einer vorläufigen Einschätzung.",
@@ -32,7 +33,9 @@
     "change": "Worauf soll ich schauen",
     "changePlaceholder": "Langsame Seiten, eine fehlende Funktion oder ich bin mir noch unsicher",
     "submit": "Senden",
-    "emailPlaceholder": "you@store.com"
+    "emailPlaceholder": "you@store.com",
+    "privacyNotice": "Die Angaben aus diesem Formular verwende ich, um zu antworten. Siehe die",
+    "privacyPolicy": "Datenschutzerklärung"
   },
   "studioForm": {
     "heading": "Senden Sie ein Briefing",

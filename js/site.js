@@ -105,7 +105,7 @@
                 form.reportValidity();
                 return;
             }
-            if (store && !/^https?:\/\//i.test(store)) store = "https://" + store;
+            if (store && !/^https?:\/\//i.test(store) && /^(?:www\.)?[\w.-]+\.[a-z]{2,}(?:[/:?#].*)?$/i.test(store)) store = "https://" + store;
             if (!store) store = copy.notLive;
 
             status.hidden = false;
@@ -255,7 +255,8 @@
         workMenuCopy[lang].forEach(function (card) {
             var link = document.createElement("a");
             link.href = prefix + "/work/" + card.slug + "/";
-            link.innerHTML = '<img src="' + card.image + '" width="960" height="600" alt="" decoding="async"><strong></strong><span></span>';
+            var imageBase = card.image.replace(/\.webp$/, "");
+            link.innerHTML = '<picture><source type="image/avif" srcset="' + imageBase + '-480.avif"><source type="image/webp" srcset="' + imageBase + '-480.webp"><img src="' + imageBase + '-480.webp" width="480" height="300" alt="" loading="lazy" decoding="async"></picture><strong></strong><span></span>';
             link.querySelector("strong").textContent = card.name;
             link.querySelector("span").textContent = card.text;
             link.setAttribute("aria-label", card.name + ". " + card.text);
