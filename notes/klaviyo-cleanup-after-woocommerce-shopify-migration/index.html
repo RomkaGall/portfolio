@@ -121,7 +121,7 @@
        <p>The Klaviyo metric <code>Placed Order = 0</code> for all time was no longer reliable on its own.</p>
        <p>A customer could have a real order in Shopify but no corresponding purchase event in Klaviyo. Email matching was not enough either: some customers had placed orders using a different email address.</p>
        <p>That meant every cleanup segment needed to be checked against Shopify, using both email and phone number where possible.</p>
-       <p>I also avoided using email opens as the main engagement signal. Apple Mail Privacy Protection can preload tracking pixels without a person actually opening or reading a message. Klaviyo explains this limitation in its <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/4416803987739">Apple Mail Privacy Protection documentation</a>.</p>
+       <p>I also avoided using email opens as the main engagement signal. Apple Mail Privacy Protection can preload tracking pixels without a person actually opening or reading a message. Klaviyo explains this limitation in its <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/4416803987739" target="_blank" rel="noopener noreferrer">Apple Mail Privacy Protection documentation</a>.</p>
      </section>
      <section>
        <h2>Stage 1: Start with Klaviyo's built-in suppression recommendation</h2>
@@ -140,7 +140,7 @@
        <p>This built-in recommendation was a useful first filter, but it was not enough for a store that had recently migrated platforms.</p>
        <p>It relies on the activity recorded in Klaviyo. It does not independently compare Shopify order records by phone number. It also considers email opens, which can be affected by Apple Mail Privacy Protection.</p>
        <p>For these reasons, I treated the recommendation as the first cleanup stage, not as a complete database audit.</p>
-       <p>More details: <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/24312135764251">Klaviyo's suppression recommendations</a>.</p>
+       <p>More details: <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/24312135764251" target="_blank" rel="noopener noreferrer">Klaviyo's suppression recommendations</a>.</p>
      </section>
      <section>
        <h2>Stage 2: Build a custom segment and check it against Shopify</h2>
@@ -189,7 +189,7 @@
          </table>
        </div>
        <p>An active email profile in Klaviyo is a profile with an email address that is not suppressed for email. This is not the same as an email marketing subscriber: active profiles can include people who provided an email address at checkout without explicitly subscribing to marketing.</p>
-       <p>Klaviyo's <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/115000976672">billing documentation</a> explains how active and suppressed profiles affect the Profiles and Email plan.</p>
+       <p>Klaviyo's <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/115000976672" target="_blank" rel="noopener noreferrer">billing documentation</a> explains how active and suppressed profiles affect the Profiles and Email plan.</p>
        <p>For the final review, I checked the remaining active profiles against Shopify again, using both email and phone number.</p>
        <p>A profile was considered for suppression only when all of the following were true:</p>
        <ul>
@@ -245,7 +245,7 @@
        <p>However, suppression does not change the person's email consent status. A manually suppressed profile may still show an existing subscribed status, but it cannot receive marketing emails while suppressed. If the profile is later unsuppressed, it can receive marketing only when its consent status and remaining suppression rules allow it.</p>
        <p>Approved transactional emails may still be sent to manually suppressed profiles under Klaviyo's rules. Hard-bounced and invalid email addresses are treated differently.</p>
        <p>SMS eligibility is also separate: unsubscribing from SMS does not automatically remove an otherwise active email profile from the Profiles and Email billing count.</p>
-       <p>See <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/115005246108">Klaviyo's guide to suppressed email profiles</a>.</p>
+       <p>See <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/115005246108" target="_blank" rel="noopener noreferrer">Klaviyo's guide to suppressed email profiles</a>.</p>
      </section>
      <section>
        <h2>What the account could move to next</h2>
@@ -253,7 +253,7 @@
        <figure class="figure figure-shot"><img loading="lazy" decoding="async" src="/images/alia_klaviyo_4.webp" width="665" height="195" alt="Klaviyo Profiles and Email plan selector comparing the 2,500-profile and 5,000-profile plans."><figcaption>Klaviyo's plan selector showing the available 2,500 active profile / 25,000 email plan at $60 per month and the current 5,000 active profile / 50,000 email plan at $100 per month. The screenshot illustrates the available plan options; it does not confirm that a downgrade was completed.</figcaption></figure>
        <p>This showed that a smaller plan was available based on the active profile count. It did not, by itself, confirm that the downgrade had been completed. The required email sending volume still needed to be considered.</p>
        <p>Klaviyo can take up to 72 hours to refresh the active profile count after a large cleanup. A lower plan must cover the account's active profile count.</p>
-       <p>Klaviyo also provides a separate Profiles auto-downgrade setting for eligible paid Profiles and Email accounts that use Flexible Sending. When enabled, it checks profile usage before renewal and applies an eligible downgrade in the next billing cycle. See <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/4405883690651">Klaviyo's upgrade and downgrade preferences</a>.</p>
+       <p>Klaviyo also provides a separate Profiles auto-downgrade setting for eligible paid Profiles and Email accounts that use Flexible Sending. When enabled, it checks profile usage before renewal and applies an eligible downgrade in the next billing cycle. See <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/4405883690651" target="_blank" rel="noopener noreferrer">Klaviyo's upgrade and downgrade preferences</a>.</p>
      </section>
      <section>
        <h2>Which profiles I left alone</h2>
@@ -300,15 +300,15 @@
   <p class="author-card-bio">Roman is a freelance Shopify developer based in Ukraine. He builds Shopify stores, implements custom features, migrates stores, and works on speed and technical SEO.</p>
   <p class="author-card-links">
     <a class="inline-link" href="/about/">About Roman</a>
-    <a class="inline-link" href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/">LinkedIn</a>
-    <a class="inline-link" href="https://freelancehunt.com/freelancer/RomanGalaniuk.html">Freelancehunt</a>
+    <a class="inline-link" href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a class="inline-link" href="https://freelancehunt.com/freelancer/RomanGalaniuk.html" target="_blank" rel="noopener noreferrer">Freelancehunt</a>
   </p>
 </aside>
 <section class="cta-box" id="contact">
   <h2>Request a free store review</h2>
   <p class="offer">I’ll reply within 24 hours with a first look, the next step, and a preliminary estimate.</p>
   <p class="after-send">After that, updates go by email or Telegram at agreed milestones. I’m in Ukraine: EET (UTC+2) in winter, EEST (UTC+3) in summer.</p>
-  <p class="contact-email">Email: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a><br>Telegram: <a href="https://t.me/RomkaGall">@RomkaGall</a></p>
+  <p class="contact-email">Email: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a><br>Telegram: <a href="https://t.me/RomkaGall" target="_blank" rel="noopener noreferrer">@RomkaGall</a></p>
   <form class="contact-form" action="https://formspree.io/f/mdezwnko" method="POST">
     <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
     <label>Store URL
@@ -332,9 +332,9 @@
     <a href="/about/">About</a>
     <a href="/notes/">Notes</a>
     <a href="/privacy/">Privacy</a>
-    <a href="https://t.me/RomkaGall">Telegram</a>
-    <a href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/">LinkedIn</a>
-    <a href="https://www.shopify.com/partners/directory/partner/testing934">Shopify</a>
+    <a href="https://t.me/RomkaGall" target="_blank" rel="noopener noreferrer">Telegram</a>
+    <a href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="https://www.shopify.com/partners/directory/partner/testing934" target="_blank" rel="noopener noreferrer">Shopify</a>
     <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
   </div>
 </footer>

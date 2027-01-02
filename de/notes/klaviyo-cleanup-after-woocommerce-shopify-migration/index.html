@@ -121,7 +121,7 @@
        <p>Die Klaviyo-Metrik <code>Placed Order = 0</code> über den gesamten Zeitraum war allein nicht mehr zuverlässig.</p>
        <p>Ein Kunde konnte eine tatsächliche Bestellung in Shopify haben, ohne dass das entsprechende Kaufereignis in Klaviyo vorhanden war. Auch ein Abgleich nur über die E-Mail-Adresse reichte nicht aus: Einige Kunden hatten ihre Bestellungen mit einer anderen E-Mail-Adresse aufgegeben.</p>
        <p>Deshalb musste jedes Bereinigungssegment mit den Kunden- und Bestelldaten in Shopify abgeglichen werden — möglichst sowohl über die E-Mail-Adresse als auch über die Telefonnummer.</p>
-       <p>E-Mail-Öffnungen habe ich außerdem nicht als wichtigstes Signal für die Aktivität verwendet. Apple Mail Privacy Protection kann Tracking-Pixel automatisch laden, auch wenn eine Person die Nachricht nicht tatsächlich geöffnet oder gelesen hat. Klaviyo erklärt diese Einschränkung in der <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/4416803987739">Dokumentation zu Apple Mail Privacy Protection</a>.</p>
+       <p>E-Mail-Öffnungen habe ich außerdem nicht als wichtigstes Signal für die Aktivität verwendet. Apple Mail Privacy Protection kann Tracking-Pixel automatisch laden, auch wenn eine Person die Nachricht nicht tatsächlich geöffnet oder gelesen hat. Klaviyo erklärt diese Einschränkung in der <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/4416803987739" target="_blank" rel="noopener noreferrer">Dokumentation zu Apple Mail Privacy Protection</a>.</p>
      </section>
      <section>
        <h2>Schritt 1: Mit der integrierten Klaviyo-Empfehlung beginnen</h2>
@@ -140,7 +140,7 @@
        <p>Diese integrierte Empfehlung war ein sinnvoller erster Filter, reichte aber für einen Shop nach einer Plattformmigration nicht aus.</p>
        <p>Sie berücksichtigt die in Klaviyo erfassten Ereignisse, gleicht Shopify-Bestellungen aber nicht eigenständig anhand der Telefonnummer ab. Außerdem berücksichtigt sie E-Mail-Öffnungen, die durch Apple Mail Privacy Protection beeinflusst werden können.</p>
        <p>Deshalb habe ich die Empfehlung als ersten Bereinigungsschritt und nicht als vollständige Datenbankprüfung verwendet.</p>
-       <p>Weitere Informationen: <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/24312135764251">Klaviyos Empfehlungen zur Unterdrückung von Profilen</a>.</p>
+       <p>Weitere Informationen: <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/24312135764251" target="_blank" rel="noopener noreferrer">Klaviyos Empfehlungen zur Unterdrückung von Profilen</a>.</p>
      </section>
      <section>
        <h2>Schritt 2: Ein eigenes Segment erstellen und mit Shopify abgleichen</h2>
@@ -189,7 +189,7 @@
          </table>
        </div>
        <p>Ein aktives E-Mail-Profil in Klaviyo ist ein Profil mit einer E-Mail-Adresse, das nicht für E-Mail unterdrückt wurde. Das ist nicht dasselbe wie ein Marketing-Abonnent: Zu den aktiven Profilen können auch Personen gehören, die ihre E-Mail-Adresse beim Checkout angegeben, aber nicht ausdrücklich Marketing-E-Mails abonniert haben.</p>
-       <p>In der <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/115000976672">Klaviyo-Dokumentation zur Abrechnung</a> wird erklärt, wie aktive und unterdrückte Profile den Profiles-and-Email-Plan beeinflussen.</p>
+       <p>In der <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/115000976672" target="_blank" rel="noopener noreferrer">Klaviyo-Dokumentation zur Abrechnung</a> wird erklärt, wie aktive und unterdrückte Profile den Profiles-and-Email-Plan beeinflussen.</p>
        <p>Für die letzte Prüfung habe ich die verbleibenden aktiven Profile erneut mit Shopify abgeglichen — anhand der E-Mail-Adresse und der Telefonnummer.</p>
        <p>Ein Profil wurde nur dann für eine Unterdrückung berücksichtigt, wenn alle folgenden Bedingungen erfüllt waren:</p>
        <ul>
@@ -245,7 +245,7 @@
        <p>Die Unterdrückung ändert jedoch nicht den Einwilligungsstatus der Person. Ein manuell unterdrücktes Profil kann weiterhin als abonniert angezeigt werden, darf aber während der Unterdrückung keine Marketing-E-Mails erhalten. Wird die manuelle Unterdrückung später aufgehoben, hängt der Versand weiterhin vom Einwilligungsstatus und von weiteren Unterdrückungsregeln ab.</p>
        <p>Genehmigte Transaktions-E-Mails können nach den Regeln von Klaviyo weiterhin an manuell unterdrückte Profile gesendet werden. Für Hard Bounces und ungültige E-Mail-Adressen gelten andere Regeln.</p>
        <p>Auch SMS wird separat behandelt: Eine SMS-Abmeldung entfernt ein ansonsten aktives E-Mail-Profil nicht automatisch aus dem Abrechnungslimit von Profiles and Email.</p>
-       <p>Weitere Informationen: <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/115005246108">Klaviyos Dokumentation zu unterdrückten E-Mail-Profilen</a>.</p>
+       <p>Weitere Informationen: <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/115005246108" target="_blank" rel="noopener noreferrer">Klaviyos Dokumentation zu unterdrückten E-Mail-Profilen</a>.</p>
      </section>
      <section>
        <h2>Welcher Tarif danach möglich war</h2>
@@ -253,7 +253,7 @@
        <figure class="figure figure-shot"><img loading="lazy" decoding="async" src="/images/alia_klaviyo_4.webp" width="665" height="195" alt="Klaviyo-Tarifauswahl Profiles and Email mit Vergleich der Pläne für 2.500 und 5.000 Profile."><figcaption>Die Klaviyo-Tarifauswahl mit dem verfügbaren Plan für 2.500 aktive Profile / 25.000 E-Mails zu 60 US-Dollar pro Monat und dem aktuellen Plan für 5.000 aktive Profile / 50.000 E-Mails zu 100 US-Dollar pro Monat. Der Screenshot zeigt die verfügbaren Tarifoptionen; er bestätigt nicht, dass ein Downgrade bereits abgeschlossen wurde.</figcaption></figure>
        <p>Damit war anhand der Profilanzahl ein kleinerer Plan möglich. Der Screenshot allein bestätigt jedoch nicht, dass der Tarifwechsel bereits abgeschlossen wurde. Auch der tatsächliche Bedarf an E-Mail-Versendungen muss berücksichtigt werden.</p>
        <p>Nach einer größeren Bereinigung kann es bei Klaviyo bis zu 72 Stunden dauern, bis die Anzahl aktiver Profile aktualisiert ist. Ein günstigerer Plan muss die tatsächliche Anzahl aktiver Profile abdecken.</p>
-       <p>Für entsprechende Konten mit einem kostenpflichtigen Profiles-and-Email-Plan, die Flexible Sending nutzen, bietet Klaviyo außerdem eine separate Einstellung für automatische Profil-Downgrades. Wenn sie aktiviert ist, prüft die Plattform die Profilanzahl vor der Verlängerung und setzt einen möglichen Tarifwechsel im nächsten Abrechnungszeitraum um. Weitere Informationen: <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/4405883690651">Klaviyos Einstellungen für Upgrades und Downgrades</a>.</p>
+       <p>Für entsprechende Konten mit einem kostenpflichtigen Profiles-and-Email-Plan, die Flexible Sending nutzen, bietet Klaviyo außerdem eine separate Einstellung für automatische Profil-Downgrades. Wenn sie aktiviert ist, prüft die Plattform die Profilanzahl vor der Verlängerung und setzt einen möglichen Tarifwechsel im nächsten Abrechnungszeitraum um. Weitere Informationen: <a class="inline-link" href="https://help.klaviyo.com/hc/en-us/articles/4405883690651" target="_blank" rel="noopener noreferrer">Klaviyos Einstellungen für Upgrades und Downgrades</a>.</p>
      </section>
      <section>
        <h2>Welche Profile ich vorerst nicht unterdrückt habe</h2>
@@ -300,15 +300,15 @@
   <p class="author-card-bio">Roman ist freiberuflicher Shopify-Entwickler mit Sitz in der Ukraine. Er entwickelt Shopify-Shops, setzt individuelle Funktionen um, migriert Shops und arbeitet an Geschwindigkeit und technischem SEO.</p>
   <p class="author-card-links">
     <a class="inline-link" href="/de/about/">Über Roman</a>
-    <a class="inline-link" href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/">LinkedIn</a>
-    <a class="inline-link" href="https://freelancehunt.com/freelancer/RomanGalaniuk.html">Freelancehunt</a>
+    <a class="inline-link" href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a class="inline-link" href="https://freelancehunt.com/freelancer/RomanGalaniuk.html" target="_blank" rel="noopener noreferrer">Freelancehunt</a>
   </p>
 </aside>
 <section class="cta-box" id="contact">
   <h2>Kostenlosen Shop-Check anfragen</h2>
   <p class="offer">Ich antworte innerhalb von 24 Stunden mit einem ersten Blick, dem nächsten Schritt und einer vorläufigen Einschätzung.</p>
   <p class="after-send">Danach kommen Updates per E-Mail oder Telegram zu vereinbarten Meilensteinen. Ich sitze in der Ukraine: EET (UTC+2) im Winter, EEST (UTC+3) im Sommer.</p>
-  <p class="contact-email">E-Mail: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a><br>Telegram: <a href="https://t.me/RomkaGall">@RomkaGall</a></p>
+  <p class="contact-email">E-Mail: <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a><br>Telegram: <a href="https://t.me/RomkaGall" target="_blank" rel="noopener noreferrer">@RomkaGall</a></p>
   <form class="contact-form" action="https://formspree.io/f/mdezwnko" method="POST">
     <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
     <label>Shop-URL
@@ -332,9 +332,9 @@
     <a href="/de/about/">Über mich</a>
     <a href="/de/notes/">Notizen</a>
     <a href="/de/privacy/">Datenschutz</a>
-    <a href="https://t.me/RomkaGall">Telegram</a>
-    <a href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/">LinkedIn</a>
-    <a href="https://www.shopify.com/partners/directory/partner/testing934">Shopify</a>
+    <a href="https://t.me/RomkaGall" target="_blank" rel="noopener noreferrer">Telegram</a>
+    <a href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="https://www.shopify.com/partners/directory/partner/testing934" target="_blank" rel="noopener noreferrer">Shopify</a>
     <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
   </div>
 </footer>
