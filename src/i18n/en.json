@@ -67,6 +67,12 @@
   "redirectTitle": "Redirecting to work | Roman Galaniuk",
   "redirectText": "This case has been removed.",
   "redirectLink": "See the work",
+  "authorCard": {
+    "kicker": "About the author",
+    "job": "Shopify Developer",
+    "bio": "Roman is a freelance Shopify developer based in Ukraine. He builds Shopify stores, implements custom features, migrates stores, and works on speed and technical SEO.",
+    "about": "About Roman"
+  },
   "workMenu": [
     { "slug": "evamats", "name": "Evamats", "text": "Buyers find the car, configure the mat, and see it before the cart.", "image": "/images/stores/evamats.webp", "alt": "Evamats Shopify storefront homepage" },
     { "slug": "vector-ebike", "name": "Vector Ebike", "text": "Store moved to Shopify, catalog structured, search growth.", "image": "/images/stores/vector.webp", "alt": "Vector Ebike Shopify storefront homepage" },

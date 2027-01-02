@@ -1,0 +1,339 @@
+{
+  "heading": {
+    "en": "Related projects",
+    "uk": "Схожі проєкти",
+    "de": "Ähnliche Projekte"
+  },
+  "openCase": {
+    "en": "Open the {name} case",
+    "uk": "Відкрити кейс {name}",
+    "de": "Fall {name} öffnen"
+  },
+  "mapping": {
+    "vector-ebike": ["alia-lingerie", "sunset-fashion-la"],
+    "udc-parts": ["carvion-auto", "evamats"],
+    "evamats": ["carvion-auto", "bright-and-shiny"],
+    "carvion-auto": ["evamats", "udc-parts"],
+    "alia-lingerie": ["vector-ebike", "gala"],
+    "clixo": ["beaconix", "player-mods"],
+    "gloves-in-a-bottle": ["the-lila-code", "beaconix"],
+    "the-lila-code": ["gloves-in-a-bottle"],
+    "gala": ["alia-lingerie", "alaya-swim"],
+    "alaya-swim": ["gala", "bright-and-shiny"],
+    "jd-greta": ["sunset-fashion-la", "vector-ebike"],
+    "elena-honch": ["player-mods", "alia-lingerie"],
+    "bright-and-shiny": ["evamats", "player-mods"],
+    "beaconix": ["player-mods", "gloves-in-a-bottle"],
+    "player-mods": ["elena-honch", "beaconix"],
+    "sunset-fashion-la": ["vector-ebike", "jd-greta"],
+    "bcaa": ["tvorcha", "dolce-donna"],
+    "tvorcha": ["bcaa", "dolce-donna"],
+    "dolce-donna": ["bcaa", "tvorcha"]
+  },
+  "cards": {
+    "vector-ebike": {
+      "path": "/work/vector-ebike/",
+      "image": "/images/stores/vector.webp",
+      "name": { "en": "Vector Ebike", "uk": "Vector Ebike", "de": "Vector Ebike" },
+      "tag": { "en": "Migration · Catalog · SEO", "uk": "Переїзд · Каталог · SEO", "de": "Umzug · Katalog · SEO" },
+      "text": {
+        "en": "Moved the store to Shopify, structured the catalog, and set the storefront up so search can find the right model.",
+        "uk": "Переніс магазин на Shopify, вибудував каталог і підготував вітрину так, щоб пошук знаходив потрібну модель.",
+        "de": "Shop auf Shopify umgezogen, Katalog strukturiert und die Storefront so eingerichtet, dass die Suche das passende Modell findet."
+      },
+      "alt": {
+        "en": "Vector Ebike Shopify storefront homepage",
+        "uk": "Головна вітрини Shopify Vector Ebike",
+        "de": "Startseite des Shopify-Shops Vector Ebike"
+      }
+    },
+    "udc-parts": {
+      "path": "/work/udc-parts/",
+      "image": "/images/stores/udc.webp",
+      "name": { "en": "UDC Parts", "uk": "UDC Parts", "de": "UDC Parts" },
+      "tag": { "en": "Store build · Search · Speed", "uk": "Збірка · Пошук · Швидкість", "de": "Shop-Bau · Suche · Tempo" },
+      "text": {
+        "en": "Built the store from scratch from Figma. Buyers find a matching part by brand and model.",
+        "uk": "Зібрав магазин з нуля з Figma. Покупець знаходить потрібну деталь за брендом і моделлю.",
+        "de": "Shop von Grund auf aus Figma gebaut. Käufer finden das passende Teil nach Marke und Modell."
+      },
+      "alt": {
+        "en": "UDC Parts Shopify storefront homepage",
+        "uk": "Головна вітрини Shopify UDC Parts",
+        "de": "Startseite des Shopify-Shops UDC Parts"
+      }
+    },
+    "evamats": {
+      "path": "/work/evamats/",
+      "image": "/images/stores/evamats.webp",
+      "name": { "en": "Evamats", "uk": "Evamats", "de": "Evamats" },
+      "tag": { "en": "Custom theme · Configurator", "uk": "Кастомна тема · Конфігуратор", "de": "Eigenes Theme · Konfigurator" },
+      "text": {
+        "en": "Built the theme and configurator. The buyer finds the car, chooses the mat, and sees it before the cart.",
+        "uk": "Зібрав тему і конфігуратор. Покупець знаходить авто, обирає килимок і бачить його до кошика.",
+        "de": "Theme und Konfigurator gebaut. Der Käufer findet das Auto, wählt die Matte und sieht sie vor dem Warenkorb."
+      },
+      "alt": {
+        "en": "Evamats Shopify storefront homepage",
+        "uk": "Головна вітрини Shopify Evamats",
+        "de": "Startseite des Shopify-Shops Evamats"
+      }
+    },
+    "carvion-auto": {
+      "path": "/work/carvion-auto/",
+      "image": "/images/stores/carvion.webp",
+      "name": { "en": "Carvion Auto", "uk": "Carvion Auto", "de": "Carvion Auto" },
+      "tag": { "en": "Figma · Configurator · Markets", "uk": "Figma · Конфігуратор · Ринки", "de": "Figma · Konfigurator · Märkte" },
+      "text": {
+        "en": "New storefront from Figma, with car search and a mat configurator. The same buying flow works across six country domains.",
+        "uk": "Нова вітрина з Figma, пошук за авто і конфігуратор килимка. Той самий шлях покупки працює на шести доменах країн.",
+        "de": "Neue Storefront aus Figma, mit Autosuche und Mattenkonfigurator. Derselbe Kaufweg läuft auf sechs Länderdomains."
+      },
+      "alt": {
+        "en": "Carvion Auto Shopify storefront homepage",
+        "uk": "Головна вітрини Shopify Carvion Auto",
+        "de": "Startseite des Shopify-Shops Carvion Auto"
+      }
+    },
+    "alia-lingerie": {
+      "path": "/work/alia-lingerie/",
+      "image": "/images/stores/alia.webp",
+      "name": { "en": "Alia Lingerie", "uk": "Alia Lingerie", "de": "Alia Lingerie" },
+      "tag": { "en": "Migration · Customizer", "uk": "Переїзд · Кастомізатор", "de": "Umzug · Konfigurator" },
+      "text": {
+        "en": "Moved the store to Shopify and kept the buying step: sets, sizes, made to measure, and personalization.",
+        "uk": "Переніс магазин на Shopify і зберіг крок покупки: комплекти, розміри, пошив за мірками і персоналізація.",
+        "de": "Shop auf Shopify umgezogen und den Kaufschritt behalten: Sets, Größen, Maßanfertigung und Personalisierung."
+      },
+      "alt": {
+        "en": "Alia Lingerie Shopify storefront homepage",
+        "uk": "Головна вітрини Shopify Alia Lingerie",
+        "de": "Startseite des Shopify-Shops Alia Lingerie"
+      }
+    },
+    "gala": {
+      "path": "/work/gala/",
+      "image": "/images/stores/gala.webp",
+      "name": { "en": "Gala", "uk": "Gala", "de": "Gala" },
+      "tag": { "en": "Live theme · Configurator", "uk": "Жива тема · Конфігуратор", "de": "Laufendes Theme · Konfigurator" },
+      "text": {
+        "en": "Shoppers pick an outfit, swap items, choose size and color, and add the look to the cart.",
+        "uk": "Покупець обирає образ, змінює речі, вказує розмір і колір і додає образ у кошик.",
+        "de": "Käufer wählen ein Outfit, tauschen Teile, legen Größe und Farbe fest und legen den Look in den Warenkorb."
+      },
+      "alt": {
+        "en": "Gala Shopify storefront",
+        "uk": "Вітрина Shopify Gala",
+        "de": "Shopify-Shop Gala"
+      }
+    },
+    "gloves-in-a-bottle": {
+      "path": "/work/gloves-in-a-bottle/",
+      "image": "/images/stores/gloves.webp",
+      "name": { "en": "Gloves in a Bottle", "uk": "Gloves in a Bottle", "de": "Gloves in a Bottle" },
+      "tag": { "en": "Redesign · Subscriptions", "uk": "Редизайн · Підписки", "de": "Redesign · Abos" },
+      "text": {
+        "en": "New storefront from Figma. Shoppers still choose Subscribe & Save on the existing app.",
+        "uk": "Нова вітрина з Figma. Покупець і далі обирає Subscribe & Save у наявному застосунку.",
+        "de": "Neue Storefront aus Figma. Käufer wählen Subscribe & Save weiter in der bestehenden App."
+      },
+      "alt": {
+        "en": "Gloves in a Bottle Shopify storefront homepage",
+        "uk": "Головна вітрини Shopify Gloves in a Bottle",
+        "de": "Startseite des Shopify-Shops Gloves in a Bottle"
+      }
+    },
+    "the-lila-code": {
+      "path": "/work/the-lila-code/",
+      "image": "/images/stores/lila.webp",
+      "name": { "en": "The Lila Code", "uk": "The Lila Code", "de": "The Lila Code" },
+      "tag": { "en": "Storefront · Memberships", "uk": "Вітрина · Підписки", "de": "Storefront · Mitgliedschaften" },
+      "text": {
+        "en": "Storefront shaped from the client’s references, with a gallery and subscription plans.",
+        "uk": "Вітрина за референсами клієнтки, з галереєю і планами підписки.",
+        "de": "Storefront nach den Referenzen der Kundin, mit Galerie und Abo-Plänen."
+      },
+      "alt": {
+        "en": "The Lila Code Shopify storefront homepage",
+        "uk": "Головна вітрини Shopify The Lila Code",
+        "de": "Startseite des Shopify-Shops The Lila Code"
+      }
+    },
+    "alaya-swim": {
+      "path": "/work/alaya-swim/",
+      "image": "/images/stores/alaya.webp",
+      "name": { "en": "Alaya Swim", "uk": "Alaya Swim", "de": "Alaya Swim" },
+      "tag": { "en": "Product page · Variants", "uk": "Сторінка товару · Варіанти", "de": "Produktseite · Varianten" },
+      "text": {
+        "en": "The product page shows more than 100 variants, then was updated for Shopify’s native options.",
+        "uk": "Сторінка товару показує понад 100 варіантів, потім тему оновлено під нативні опції Shopify.",
+        "de": "Die Produktseite zeigt mehr als 100 Varianten, danach wurde das Theme für die nativen Optionen von Shopify aktualisiert."
+      },
+      "alt": {
+        "en": "Alaya Swim Shopify storefront",
+        "uk": "Вітрина Shopify Alaya Swim",
+        "de": "Shopify-Shop Alaya Swim"
+      }
+    },
+    "bright-and-shiny": {
+      "path": "/work/bright-and-shiny/",
+      "image": "/images/stores/bright.webp",
+      "name": { "en": "Bright&Shiny", "uk": "Bright&Shiny", "de": "Bright&Shiny" },
+      "tag": { "en": "Configurator · Production", "uk": "Конфігуратор · Виробництво", "de": "Konfigurator · Produktion" },
+      "text": {
+        "en": "The buyer configures the product. Production gets a printout of the order.",
+        "uk": "Покупець збирає товар. Виробництво отримує роздруківку замовлення.",
+        "de": "Der Käufer konfiguriert das Produkt. Die Produktion erhält einen Ausdruck der Bestellung."
+      },
+      "alt": {
+        "en": "Bright and Shiny Shopify storefront",
+        "uk": "Вітрина Shopify Bright and Shiny",
+        "de": "Shopify-Shop Bright and Shiny"
+      }
+    },
+    "player-mods": {
+      "path": "/work/player-mods/",
+      "image": "/images/stores/mods.webp",
+      "name": { "en": "Player mods", "uk": "Player mods", "de": "Player mods" },
+      "tag": { "en": "New store · Customization", "uk": "Новий магазин · Кастомізація", "de": "Neuer Shop · Individualisierung" },
+      "text": {
+        "en": "Built from Figma. Shoppers customize the player and add upgrades as separate products.",
+        "uk": "Зібрано з Figma. Покупець кастомізує плеєр і додає апгрейди окремими товарами.",
+        "de": "Aus Figma gebaut. Käufer individualisieren den Player und legen Upgrades als eigene Produkte in den Warenkorb."
+      },
+      "alt": {
+        "en": "Player mods Shopify storefront",
+        "uk": "Вітрина Shopify Player mods",
+        "de": "Shopify-Shop Player mods"
+      }
+    },
+    "elena-honch": {
+      "path": "/work/elena-honch/",
+      "image": "/images/stores/elena.webp",
+      "name": { "en": "Elena Honch", "uk": "Elena Honch", "de": "Elena Honch" },
+      "tag": { "en": "Product page · Upsells", "uk": "Сторінка товару · Допродажі", "de": "Produktseite · Upsells" },
+      "text": {
+        "en": "Engraving, gift box, letter, and extras with $50 off, without a configurator app.",
+        "uk": "Гравіювання, подарункова коробка, лист і допродажі зі знижкою $50, без застосунку-конфігуратора.",
+        "de": "Gravur, Geschenkbox, Brief und Extras mit 50 $ Rabatt, ohne Konfigurator-App."
+      },
+      "alt": {
+        "en": "Elena Honch Shopify storefront",
+        "uk": "Вітрина Shopify Elena Honch",
+        "de": "Shopify-Shop Elena Honch"
+      }
+    },
+    "beaconix": {
+      "path": "/work/beaconix/",
+      "image": "/images/stores/beaconix.webp",
+      "name": { "en": "Beaconix", "uk": "Beaconix", "de": "Beaconix" },
+      "tag": { "en": "New store · Figma", "uk": "Новий магазин · Figma", "de": "Neuer Shop · Figma" },
+      "text": {
+        "en": "Storefront from the design, with Solo, Duo, and Crew packs on the product page.",
+        "uk": "Вітрина за дизайном, з наборами Solo, Duo і Crew на сторінці товару.",
+        "de": "Storefront nach dem Design, mit den Paketen Solo, Duo und Crew auf der Produktseite."
+      },
+      "alt": {
+        "en": "Beaconix Shopify storefront",
+        "uk": "Вітрина Shopify Beaconix",
+        "de": "Shopify-Shop Beaconix"
+      }
+    },
+    "sunset-fashion-la": {
+      "path": "/work/sunset-fashion-la/",
+      "image": "/images/stores/sunset.webp",
+      "name": { "en": "SunsetFashionLA", "uk": "SunsetFashionLA", "de": "SunsetFashionLA" },
+      "tag": { "en": "New store · SEO", "uk": "Новий магазин · SEO", "de": "Neuer Shop · SEO" },
+      "text": {
+        "en": "New store on a paid theme, plus blog features from the SEO brief.",
+        "uk": "Новий магазин на платній темі, плюс функції блогу з SEO-брифа.",
+        "de": "Neuer Shop auf einem bezahlten Theme, plus Blog-Funktionen aus dem SEO-Briefing."
+      },
+      "alt": {
+        "en": "SunsetFashionLA Shopify storefront",
+        "uk": "Вітрина Shopify SunsetFashionLA",
+        "de": "Shopify-Shop SunsetFashionLA"
+      }
+    },
+    "jd-greta": {
+      "path": "/work/jd-greta/",
+      "image": "/images/stores/jdgreta.webp",
+      "name": { "en": "JD Greta", "uk": "JD Greta", "de": "JD Greta" },
+      "tag": { "en": "New store · Catalog", "uk": "Новий магазин · Каталог", "de": "Neuer Shop · Katalog" },
+      "text": {
+        "en": "Launched the store on a paid theme, with products and filters shoppers can use while browsing.",
+        "uk": "Запустив магазин на платній темі, з товарами і фільтрами, якими зручно користуватись під час перегляду.",
+        "de": "Shop auf einem bezahlten Theme gestartet, mit Produkten und Filtern, die beim Stöbern helfen."
+      },
+      "alt": {
+        "en": "JD Greta Shopify storefront",
+        "uk": "Вітрина Shopify JD Greta",
+        "de": "Shopify-Shop JD Greta"
+      }
+    },
+    "clixo": {
+      "path": "/work/clixo/",
+      "image": "/images/stores/clixo.webp",
+      "name": { "en": "Clixo", "uk": "Clixo", "de": "Clixo" },
+      "tag": { "en": "Figma · Studio team", "uk": "Figma · Команда студії", "de": "Figma · Studio-Team" },
+      "text": {
+        "en": "Homepage, product, and Classroom sections, built as part of a studio team.",
+        "uk": "Секції головної, товару і Classroom, зібрані в команді студії.",
+        "de": "Abschnitte für Startseite, Produkt und Classroom, im Team eines Studios gebaut."
+      },
+      "alt": {
+        "en": "Clixo Shopify storefront homepage",
+        "uk": "Головна вітрини Shopify Clixo",
+        "de": "Startseite des Shopify-Shops Clixo"
+      }
+    },
+    "bcaa": {
+      "path": "/work/bcaa/",
+      "image": "/images/stores/bcaa.webp",
+      "name": { "en": "BCAA", "uk": "BCAA", "de": "BCAA" },
+      "tag": { "en": "Layout", "uk": "Верстка", "de": "Layout" },
+      "text": {
+        "en": "One of my first large independent projects. I laid out the storefront from Figma.",
+        "uk": "Один із моїх перших великих самостійних проєктів. Зверстав вітрину з Figma.",
+        "de": "Eines meiner ersten großen eigenständigen Projekte. Ich habe die Storefront aus Figma gesetzt."
+      },
+      "alt": {
+        "en": "BCAA sports nutrition storefront",
+        "uk": "Вітрина спортивного харчування BCAA",
+        "de": "Shop für Sportnahrung BCAA"
+      }
+    },
+    "tvorcha": {
+      "path": "/work/tvorcha/",
+      "image": "/images/stores/tvorcha.webp",
+      "name": { "en": "Tvorcha", "uk": "Tvorcha", "de": "Tvorcha" },
+      "tag": { "en": "Layout", "uk": "Верстка", "de": "Layout" },
+      "text": {
+        "en": "One of my first large independent projects. I laid out the storefront from Figma.",
+        "uk": "Один із моїх перших великих самостійних проєктів. Зверстав вітрину з Figma.",
+        "de": "Eines meiner ersten großen eigenständigen Projekte. Ich habe die Storefront aus Figma gesetzt."
+      },
+      "alt": {
+        "en": "Tvorcha craft storefront",
+        "uk": "Вітрина рукоділля Tvorcha",
+        "de": "Handarbeitsshop Tvorcha"
+      }
+    },
+    "dolce-donna": {
+      "path": "/work/dolce-donna/",
+      "image": "/images/stores/dolce.webp",
+      "name": { "en": "DolceDonna", "uk": "DolceDonna", "de": "DolceDonna" },
+      "tag": { "en": "Layout", "uk": "Верстка", "de": "Layout" },
+      "text": {
+        "en": "One of my first large independent projects. I laid out the storefront from Figma.",
+        "uk": "Один із моїх перших великих самостійних проєктів. Зверстав вітрину з Figma.",
+        "de": "Eines meiner ersten großen eigenständigen Projekte. Ich habe die Storefront aus Figma gesetzt."
+      },
+      "alt": {
+        "en": "DolceDonna clothing storefront",
+        "uk": "Вітрина одягу DolceDonna",
+        "de": "Bekleidungsshop DolceDonna"
+      }
+    }
+  }
+}

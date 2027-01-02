@@ -1,0 +1,120 @@
+<main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/de/">Roman Galaniuk</a> · <a href="/de/notes/">Notizen</a> · Themes</p>
+  <h1>Dawn oder Horizon: Sollten Sie Ihren Shopify-Shop auf Horizon umstellen?</h1>
+  <p class="article-meta">Von <a href="/de/about/">Roman Galaniuk</a> · Veröffentlicht am <time datetime="2027-01-02">2. Januar 2027</time></p>
+  <div class="prose">
+     <section>
+       <p>Sollten Sie von Dawn auf Horizon wechseln? Nicht automatisch. Wenn ein stabiler Shop mit Anpassungen bereits verkauft und die Änderungen wartbar bleiben, behalten Sie das aktuelle Theme. Ein Wechsel kann sinnvoll sein, wenn dieses Theme eine benötigte Funktion blockiert, der Code brüchig geworden ist oder eine neue Storefront gerechtfertigt ist. Ein neueres Theme macht einen etablierten Shop nicht automatisch schneller, conversionstärker oder leichter wartbar.</p>
+     </section>
+     <section>
+       <h2>Dawn und Horizon im Überblick</h2>
+       <p>Geprüft am 2. Januar 2027 anhand der Theme-Store-Einträge und der offiziellen Shopify-Dokumentation. Dawn stand auf Version 16.2.0. Horizon stand auf Version 4.5.1. Das ist eine Entscheidungstabelle, keine Rangliste.</p>
+       <div class="table-wrap">
+         <table>
+           <caption>Dawn und Horizon: Architektur, Apps, Custom-Code und der Aufwand, einen bestehenden Shop umzuziehen</caption>
+           <thead>
+             <tr>
+               <th scope="col">Punkt</th>
+               <th scope="col">Dawn</th>
+               <th scope="col">Horizon</th>
+             </tr>
+           </thead>
+           <tbody>
+             <tr>
+               <th scope="row">Theme-Architektur</th>
+               <td>Online Store 2.0. JSON-Templates, Abschnitte auf Shop-Seiten und Blöcke, die in jedem Abschnitt definiert sind. Dawn 16.2.0 hat keinen Ordner <code>/blocks</code>.</td>
+               <td>Neueste Architektur mit Theme-Blöcken. Horizon ist das Flaggschiff der Horizon-Familie von Shopify. Theme-Blöcke liegen als Dateien in <code>/blocks</code> und können verschachtelt werden.</td>
+             </tr>
+             <tr>
+               <th scope="row">Flexibilität für Händler und Entwickler</th>
+               <td>Händler fügen Abschnitte und die Blöcke hinzu, entfernen oder sortieren sie, die dieser Abschnitt erlaubt. Ein in einem Abschnitt definierter Block bleibt in diesem Abschnitt.</td>
+               <td>Abschnitte, die Theme-Blöcke annehmen, können Blöcke im Theme wiederverwenden. Verschachtelte Blöcke gehen bis zu acht Ebenen. Ein Abschnitt nimmt entweder Abschnittsblöcke oder Theme-Blöcke an, nicht beides.</td>
+             </tr>
+             <tr>
+               <th scope="row">App-Blöcke und App-Embeds</th>
+               <td>Auf dieser Online-Store-2.0-Architektur unterstützt. Ein App-Block erscheint nur in einem Abschnitt, der ihn zulässt. Der Produktabschnitt von Dawn nimmt <code>@app</code>-Blöcke an.</td>
+               <td>Unterstützt, auch in Theme-Blöcken, die das zulassen. Der Produktinformationsabschnitt von Horizon nimmt <code>@theme</code>- und <code>@app</code>-Blöcke an. Die Kompatibilität hängt weiter vom Abschnitt und von der App ab.</td>
+             </tr>
+             <tr>
+               <th scope="row">Vorhandenes Custom-Liquid, CSS und JavaScript</th>
+               <td>Custom-Dateien gehören zu diesem Theme. Ein Dawn-Update auf eine neuere Dawn-Version kann Editor-Einstellungen und Code-Änderungen ohne Konflikt übernehmen.</td>
+               <td>Der Wechsel von Dawn ist ein anderes Theme, kein Dawn-Update. Custom-Abschnitte, Snippets, CSS, JavaScript und Editor-Einstellungen werden nicht von selbst zu gleichwertigen Horizon-Komponenten.</td>
+             </tr>
+             <tr>
+               <th scope="row">Aufwand für den Umzug einer bestehenden Storefront</th>
+               <td>Bleiben Sie beim laufenden Theme und verbessern Sie es, wenn Design, Apps und Kaufschritte bereits funktionieren.</td>
+               <td>Behandeln Sie den Wechsel als Neuaufbau oder Anpassung. Prüfen Sie zuerst, was der Shop noch braucht, und bilden Sie das vor der Veröffentlichung auf dem neuen Theme nach.</td>
+             </tr>
+             <tr>
+               <th scope="row">Geeigneter Einsatz</th>
+               <td>Ein bestehender Shop, dessen aktuelles Dawn-Setup stabil ist, oder ein Team, das die vorhandene Online-Store-2.0-Struktur behalten will.</td>
+               <td>Ein Shop, der die Theme-Block-Architektur braucht, oder eine neue Storefront, bei der das Editor-Modell von Horizon zu einer konkreten Anforderung passt. Die meisten neuen Shopify-Shops starten mit Horizon.</td>
+             </tr>
+           </tbody>
+         </table>
+       </div>
+       <p>Die Architektur-Tabelle von Shopify führt Theme-Blöcke als Merkmal der neuesten Architektur, einschließlich der Horizon-Familie. Online-Store-2.0-Themes wie Dawn unterstützen bereits Abschnitte auf Shop-Seiten, App-Blöcke und App-Embeds. Die nützliche Frage ist, ob der Shop die spätere Architektur braucht, nicht ob der Theme-Name neuer ist.</p>
+     </section>
+     <section>
+       <h2>Wann Sie Dawn oder Ihr aktuelles Theme behalten</h2>
+       <p>Behalten Sie das Theme, das der Shop bereits nutzt, wenn die Storefront die kommerzielle Aufgabe erfüllt und die vorgeschlagene Änderung vor allem darin besteht, dass Horizon neuer ist.</p>
+       <ul>
+         <li>Der laufende Shop ist stabil und erfüllt bereits die Anforderungen an Kauf, Katalog und Inhalt.</li>
+         <li>Die Anpassung ist begrenzt und noch wartbar. Bei <a class="inline-link" href="/de/work/gala/">Gala</a> blieb der Shop auf seinem Theme, während Abschnitte und vorhandener Custom-Code bearbeitet wurden.</li>
+         <li>Das aktuelle Design und die App-Einrichtung funktionieren für Käufer und Mitarbeitende korrekt.</li>
+         <li>Der Theme-Editor deckt die Änderungen ab, die Händler im Alltag vornehmen.</li>
+         <li>Der einzige genannte Grund für den Wechsel ist, dass Horizon bei vielen neuen Shops das Standard-Theme ist.</li>
+       </ul>
+       <p>Ein Dawn-Update auf eine spätere Dawn-Version ist eine andere Aufgabe als ein Theme-Wechsel. Der Update-Ablauf von Shopify kann Theme-Editor-Anpassungen auf eine aktualisierte Kopie desselben Themes übernehmen. Dieser Weg gilt nicht, wenn Sie Dawn durch Horizon ersetzen. Wenn das aktuelle Theme die Änderung aufnehmen kann, lesen Sie <a class="inline-link" href="/de/notes/shopify-live-theme-or-rebuild/">wann ein laufendes Shopify-Theme bearbeitet und wann es neu gebaut wird</a>.</p>
+     </section>
+     <section>
+       <h2>Wann Horizon eine sinnvolle Wahl sein kann</h2>
+       <p>Horizon kann sinnvoll sein, wenn die dokumentierte Architektur oder eine unterstützte Funktion eine konkrete Storefront-Anforderung erfüllt und der Aufwand für den Neuaufbau gerechtfertigt ist.</p>
+       <ul>
+         <li>Sie brauchen Theme-Blöcke: wiederverwendbare Blöcke im Theme-Editor, einschließlich verschachtelter Blöcke, statt Blöcken, die nur in einem Abschnitt existieren.</li>
+         <li>Das aktuelle Theme kann eine benötigte Layout- oder Merchandising-Änderung nicht ohne brüchigen Code aufnehmen.</li>
+         <li>Sie planen bereits eine neue Storefront, und das Editor-Modell von Horizon passt zu diesem Neuaufbau.</li>
+         <li>Sie möchten ein Theme aus der aktuellen kostenlosen Horizon-Familie von Shopify, nachdem Sie geprüft haben, dass die benötigten Funktionen im Eintrag dieses Themes stehen.</li>
+       </ul>
+       <p>Das Hilfe-Center von Shopify sagt: Wenn Sie eine Funktion brauchen, die auf der aktuellen Architektur nicht verfügbar ist, können Sie ein Theme hinzufügen, das sie unterstützt, und es anpassen, bevor Sie das laufende Theme ersetzen. Das ist ein geplanter Wechsel. Es ist kein Beleg, dass jeder Dawn-Shop umziehen sollte. Prüfen Sie vor der Entscheidung den aktuellen Horizon-Eintrag und die Funktionen, die Ihre Apps voraussetzen.</p>
+     </section>
+     <section>
+       <h2>Was passiert mit Custom-Abschnitten und Code?</h2>
+       <p>Die Veröffentlichung von Horizon aktualisiert Dawn nicht an Ort und Stelle. Shopify behält Produkte, Kollektionen, Menüs, Seiten und Blogbeiträge, weil diese im Admin liegen. Theme-Editor-Einstellungen, Layouts von Abschnitten und Blöcken, Formulierungen, Templates und Code-Anpassungen gehören zu jedem Theme.</p>
+       <p>Custom-Liquid-Abschnitte, Snippets, CSS, JavaScript und gespeicherte Einstellungen werden nicht automatisch zu gleichwertigen Horizon-Komponenten. Ein Dawn-Abschnitt mit Blöcken, die in diesem Abschnitt definiert sind, ist nicht dasselbe Objekt wie ein Horizon-Abschnitt, der Theme-Blöcke rendert. Eine Datei unverändert zu kopieren ist kein Migrationsplan.</p>
+       <p>Prüfen Sie zuerst die Custom-Arbeit. Behalten Sie Geschäftslogik, die noch eine Aufgabe hat: einen Kaufschritt, eine Katalogregel, eine Datenquelle oder einen Integrationsvertrag. Bauen Sie theme-spezifische Darstellung auf Horizon neu oder passen Sie sie an. Entfernen Sie Code, der keinen benötigten Weg mehr bedient. Gehen Sie nicht davon aus, dass ein Snippet, eine Änderung am Produktformular oder ein CSS-Override auf dem neuen Theme an derselben Stelle landet.</p>
+     </section>
+     <section>
+       <h2>Was passiert mit Apps und Integrationen?</h2>
+       <p>Apps bleiben im Shop installiert. Wie sie auf der Storefront erscheinen, hängt davon ab, wie sie mit dem Theme verbunden wurden.</p>
+       <ul>
+         <li><strong>App-Blöcke</strong> sitzen in einem Abschnitt oder als Block in einem Template. Sie müssen im neuen Theme erneut hinzugefügt werden, und nur in Abschnitten, die App-Blöcke annehmen.</li>
+         <li><strong>App-Embeds</strong> werden im Theme-Editor eingeschaltet. Das Hilfe-Center von Shopify sagt: Wenn Sie das veröffentlichte Theme wechseln, müssen Sie diese Apps im neuen Theme erneut aktivieren, weil sie standardmäßig nicht aktiv sind.</li>
+         <li><strong>Code, der in Theme-Dateien eingefügt wurde</strong>, gehört zu dem Theme, das ihn erhalten hat. Er wandert nicht mit der App-Installation mit.</li>
+         <li><strong>Externe Skripte oder Integrationscode außerhalb des Themes</strong> können weiterlaufen, wenn sie nicht in Theme-Dateien liegen, müssen aber auf der neuen Storefront, im Consent-Ablauf und bei der Übergabe an den Checkout geprüft werden.</li>
+       </ul>
+       <p>Das ist nicht dasselbe wie „alle Apps hören auf zu funktionieren“. App-Daten und Einstellungen im App-Admin können bleiben. Storefront-Teile, die im Theme leben, brauchen Kompatibilitätsprüfungen und danach Aktivierung oder Platzierung auf Horizon. Manche Apps brauchen außerdem einen theme-spezifischen Einrichtungsschritt. Bestätigen Sie das in der Dokumentation der App, statt anzunehmen, dass jede Integration sich wie ein Embed verhält.</p>
+     </section>
+     <section>
+       <h2>Eine praktische Checkliste vor dem Wechsel</h2>
+       <p>Machen Sie das an einer unveröffentlichten Horizon-Kopie. Lassen Sie das laufende Theme unangetastet, bis die QA abgeschlossen ist.</p>
+       <ul>
+         <li>Duplizieren Sie das aktuelle laufende Theme und behalten Sie diese Kopie als Rollback-Punkt. Das zuvor veröffentlichte Theme bleibt nach einem Wechsel unter den unveröffentlichten Themes, mit seinen Änderungen.</li>
+         <li>Erfassen Sie Custom-Abschnitte, Snippets, Assets, Skripte und Theme-Einstellungen.</li>
+         <li>Erfassen Sie App-Blöcke, App-Embeds und jeden Code, den eine App oder ein Entwickler in Theme-Dateien eingefügt hat.</li>
+         <li>Halten Sie Templates und die wichtigsten Kundenwege fest: Stöbern, Produkt, Warenkorb, Suche, Konto und Übergabe an den Checkout.</li>
+         <li>Prüfen Sie Produkt, Kollektion, Warenkorb, Suche, Navigation und Lokalisierung auf dem unveröffentlichten Theme.</li>
+         <li>Bauen Sie nur die Funktionen neu, die der Shop noch braucht.</li>
+         <li>Vergleichen Sie repräsentative Templates mit dem laufenden Shop, mobil und auf dem Desktop.</li>
+         <li>Testen Sie Analytics, Consent, Pixel, SEO-Metadaten, Weiterleitungen und den Weg in den Checkout.</li>
+         <li>Veröffentlichen Sie erst nach der QA, mit einem benannten Rollback-Plan.</li>
+       </ul>
+     </section>
+     <section>
+       <h2>Was als Nächstes tun</h2>
+       <p>Wenn das aktuelle Theme die Änderung aufnehmen kann, beginnen Sie mit der <a class="inline-link" href="/de/services/shopify-theme-customization/">Anpassung des Shopify-Themes</a>. Wenn Sie noch entscheiden, ob Sie das laufende Theme bearbeiten oder die Storefront ersetzen, lesen Sie <a class="inline-link" href="/de/notes/shopify-live-theme-or-rebuild/">wann ein laufendes Shopify-Theme bearbeitet und wann es neu gebaut wird</a>.</p>
+       <p>Senden Sie die Shop-URL, den Namen des aktuellen Themes, die Apps, die weiter funktionieren müssen, und ob Horizon wegen einer konkreten fehlenden Funktion oder weil das Theme neuer ist, in Betracht kommt.</p>
+     </section>
+     {{form}}
+  </div>
+</div></main>

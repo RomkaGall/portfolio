@@ -1,0 +1,120 @@
+<main class="doc"><div class="wrap">
+  <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/notes/">Notes</a> · Themes</p>
+  <h1>Dawn vs Horizon: Should You Switch Your Shopify Store to Horizon?</h1>
+  <p class="article-meta">By <a href="/about/">Roman Galaniuk</a> · Published <time datetime="2027-01-02">2 January 2027</time></p>
+  <div class="prose">
+     <section>
+       <p>Should you switch from Dawn to Horizon? Not by default. Keep a stable customized store on its current theme if it already sells and the changes remain maintainable. Switch when that theme blocks needed functionality, the code is fragile, or a new storefront is justified. A newer theme does not automatically make an established store faster, convert better, or easier to maintain.</p>
+     </section>
+     <section>
+       <h2>Dawn vs Horizon at a glance</h2>
+       <p>Checked on 2 January 2027 against Shopify’s Theme Store listings and official docs. Dawn was on version 16.2.0. Horizon was on version 4.5.1. Use this as a decision table, not a ranking.</p>
+       <div class="table-wrap">
+         <table>
+           <caption>Dawn and Horizon: architecture, apps, custom code, and the work of moving an established store</caption>
+           <thead>
+             <tr>
+               <th scope="col">Point</th>
+               <th scope="col">Dawn</th>
+               <th scope="col">Horizon</th>
+             </tr>
+           </thead>
+           <tbody>
+             <tr>
+               <th scope="row">Theme architecture</th>
+               <td>Online Store 2.0. JSON templates, sections on store pages, and blocks defined inside each section. Dawn 16.2.0 has no <code>/blocks</code> folder.</td>
+               <td>Latest architecture, with theme blocks. Horizon is the flagship of Shopify’s Horizon family. Theme blocks live as files in <code>/blocks</code> and can nest.</td>
+             </tr>
+             <tr>
+               <th scope="row">Merchant and developer flexibility</th>
+               <td>Merchants add, remove, and reorder sections and the blocks that section allows. A block defined in one section stays in that section.</td>
+               <td>Sections that accept theme blocks can reuse blocks across the theme. Nested blocks can go up to eight levels. A section still accepts either section blocks or theme blocks, not both.</td>
+             </tr>
+             <tr>
+               <th scope="row">App blocks and app embeds</th>
+               <td>Supported on this Online Store 2.0 architecture. An app block appears only in a section that opts in. Dawn’s product section accepts <code>@app</code> blocks.</td>
+               <td>Supported, including in theme blocks that opt in. Horizon’s product information section accepts both <code>@theme</code> and <code>@app</code> blocks. Compatibility still depends on the section and the app.</td>
+             </tr>
+             <tr>
+               <th scope="row">Existing custom Liquid, CSS, and JavaScript</th>
+               <td>Custom files belong to this theme. Updating Dawn to a newer Dawn version can carry editor settings and non-conflicting code edits.</td>
+               <td>A move from Dawn is a different theme, not a Dawn update. Custom sections, snippets, CSS, JavaScript, and editor settings do not become equivalent Horizon components on their own.</td>
+             </tr>
+             <tr>
+               <th scope="row">Effort to move an established storefront</th>
+               <td>Stay and improve the live theme when the current design, apps, and buying steps already work.</td>
+               <td>Treat the switch as a rebuild or adaptation. Audit what the store still needs, then recreate it on the new theme before publishing.</td>
+             </tr>
+             <tr>
+               <th scope="row">Suitable use</th>
+               <td>An established store whose current Dawn setup is stable, or a team that wants to keep the existing Online Store 2.0 structure.</td>
+               <td>A store that needs theme-block architecture, or a new storefront where Horizon’s editor model matches a concrete requirement. Most new Shopify stores start on Horizon.</td>
+             </tr>
+           </tbody>
+         </table>
+       </div>
+       <p>Shopify’s architecture table lists theme blocks as a feature of the latest architecture, including the Horizon family. Online Store 2.0 themes such as Dawn already support sections on store pages, app blocks, and app embeds. The useful question is whether the store needs the later architecture, not whether the theme name is newer.</p>
+     </section>
+     <section>
+       <h2>When to keep Dawn or your current theme</h2>
+       <p>Keep the theme the store already uses when the storefront is doing the commercial job and the proposed change is mainly that Horizon is newer.</p>
+       <ul>
+         <li>The live store is stable and already meets the buying, catalog, and content requirements.</li>
+         <li>Customization is limited and still maintainable. On <a class="inline-link" href="/work/gala/">Gala</a>, the store stayed on its theme while sections and existing custom code were edited.</li>
+         <li>The current design and app setup work correctly for shoppers and staff.</li>
+         <li>The theme editor already covers the changes merchants make day to day.</li>
+         <li>The only stated reason to switch is that Horizon is the default for many new stores.</li>
+       </ul>
+       <p>Updating Dawn to a later Dawn version is a separate job from switching themes. Shopify’s update flow can copy theme-editor customizations onto an updated copy of the same theme. That path does not apply when you replace Dawn with Horizon. If the current theme can take the change, read <a class="inline-link" href="/notes/shopify-live-theme-or-rebuild/">when to edit a live Shopify theme and when to rebuild it</a>.</p>
+     </section>
+     <section>
+       <h2>When Horizon may be a sensible choice</h2>
+       <p>Horizon can be a sensible choice when its documented architecture or a supported feature addresses a concrete storefront requirement, and the cost of rebuilding is justified.</p>
+       <ul>
+         <li>You need theme blocks: reusable blocks in the theme editor, including nested blocks, rather than blocks that exist only inside one section.</li>
+         <li>The current theme cannot take a required layout or merchandising change without fragile code.</li>
+         <li>You are already planning a new storefront, and Horizon’s editor model matches that rebuild.</li>
+         <li>You want a Horizon-family theme from Shopify’s current free collection, after checking that the features you need are on that theme’s listing.</li>
+       </ul>
+       <p>Shopify’s help center says that if you want a feature unavailable on the current architecture, you can add a theme that supports it and customize it before replacing the live theme. That is a planned switch. It is not proof that every Dawn store should move. Check the current Horizon listing and the features your apps require before you commit.</p>
+     </section>
+     <section>
+       <h2>What happens to custom sections and code?</h2>
+       <p>Publishing Horizon does not upgrade Dawn in place. Shopify keeps products, collections, menus, pages, and blog posts, because those live in the admin. Theme editor settings, section and block layouts, wording, templates, and code customizations belong to each theme.</p>
+       <p>Custom Liquid sections, snippets, CSS, JavaScript, and saved settings do not automatically become equivalent Horizon components. A Dawn section with blocks defined inside that section is not the same object as a Horizon section that renders theme blocks. Copying a file unchanged is not a migration plan.</p>
+       <p>Audit the custom work first. Keep business logic that still has a job: a buying step, a catalog rule, a data source, or an integration contract. Rebuild or adapt theme-specific presentation on Horizon. Drop code that no longer serves a required journey. Do not assume a snippet, a product-form change, or a CSS override will land in the same place on the new theme.</p>
+     </section>
+     <section>
+       <h2>What happens to apps and integrations?</h2>
+       <p>Apps stay installed on the store. How they appear on the storefront depends on how they were connected to the theme.</p>
+       <ul>
+         <li><strong>App blocks</strong> sit in a section or as a block in a template. They have to be added again in the new theme, and only in sections that accept app blocks.</li>
+         <li><strong>App embeds</strong> are turned on in the theme editor. Shopify’s help center says that if you change the published theme, you need to reactivate those apps in the new theme, because they are not active by default.</li>
+         <li><strong>Code injected into theme files</strong> belongs to the theme that received it. It does not move with the app install.</li>
+         <li><strong>External scripts or integration code outside the theme</strong> can keep running if they are not stored in theme files, but they still need a check on the new storefront, consent flow, and checkout hand-off.</li>
+       </ul>
+       <p>This is not the same as “all apps stop working.” App data and app-admin settings can remain. Storefront pieces that live in the theme need compatibility checks, then activation or placement on Horizon. Some apps also need a theme-specific setup step. Confirm that on the app’s own documentation rather than assuming every integration behaves like an embed.</p>
+     </section>
+     <section>
+       <h2>A practical pre-switch checklist</h2>
+       <p>Do this on an unpublished Horizon copy. Keep the live theme untouched until QA is done.</p>
+       <ul>
+         <li>Duplicate the current live theme and keep that copy as a rollback point. The previously published theme stays in draft themes after a switch, with its changes intact.</li>
+         <li>Inventory custom sections, snippets, assets, scripts, and theme settings.</li>
+         <li>Inventory app blocks, app embeds, and any code an app or a developer added to theme files.</li>
+         <li>Record templates and the key customer journeys: browse, product, cart, search, account, and checkout hand-off.</li>
+         <li>Check product, collection, cart, search, navigation, and localization behaviour on the draft theme.</li>
+         <li>Rebuild only the features the store still needs.</li>
+         <li>Compare representative templates with the live store, on mobile and desktop.</li>
+         <li>Test analytics, consent, pixels, SEO metadata, redirects, and the path into checkout.</li>
+         <li>Publish only after QA, with a named rollback plan.</li>
+       </ul>
+     </section>
+     <section>
+       <h2>What to do next</h2>
+       <p>If the current theme can take the change, start with <a class="inline-link" href="/services/shopify-theme-customization/">Shopify theme customization</a>. If you are still deciding whether to edit the live theme or replace the storefront, read <a class="inline-link" href="/notes/shopify-live-theme-or-rebuild/">when to edit a live Shopify theme and when to rebuild it</a>.</p>
+       <p>Send the store URL, the current theme name, the apps that must keep working, and whether Horizon is under consideration because of a specific missing feature or because the theme is newer.</p>
+     </section>
+     {{form}}
+  </div>
+</div></main>

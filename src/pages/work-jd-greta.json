@@ -7,7 +7,7 @@
       "ogType": "website",
       "ogImage": "https://romangalaniuk.com/images/og.jpg",
       "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
-      "lastmod": "2026-12-24",
+      "lastmod": "2027-01-02",
       "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Arbeiten\",\n        \"item\": \"https://romangalaniuk.com/de/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"JD Greta\",\n        \"item\": \"https://romangalaniuk.com/de/work/jd-greta/\"\n      }\n    ]\n  }"
     },
     "uk": {
@@ -16,7 +16,7 @@
       "ogType": "website",
       "ogImage": "https://romangalaniuk.com/images/og.jpg",
       "ogAlt": "Роман Галанюк, Shopify-розробник",
-      "lastmod": "2026-12-24",
+      "lastmod": "2027-01-02",
       "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Роботи\",\n        \"item\": \"https://romangalaniuk.com/uk/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"JD Greta\",\n        \"item\": \"https://romangalaniuk.com/uk/work/jd-greta/\"\n      }\n    ]\n  }"
     },
     "en": {
@@ -25,7 +25,7 @@
       "ogType": "website",
       "ogImage": "https://romangalaniuk.com/images/og.jpg",
       "ogAlt": "Roman Galaniuk, Shopify developer",
-      "lastmod": "2026-12-24",
+      "lastmod": "2027-01-02",
       "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Work\",\n        \"item\": \"https://romangalaniuk.com/work/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"JD Greta\",\n        \"item\": \"https://romangalaniuk.com/work/jd-greta/\"\n      }\n    ]\n  }"
     }
   },

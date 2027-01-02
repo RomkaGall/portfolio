@@ -33,26 +33,55 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=site35">
+  <link rel="stylesheet" href="/css/style.css?v=site37">
   <script type="application/ld+json">
   {
       "@context": "https://schema.org",
-      "@type": "Article",
-      "headline": "SEO-Checkliste für die Shopify-Produktseite",
-      "description": "Prüfen Sie eine Shopify-Produktseite auf doppelte Kollektions-URLs, Canonical-Tags bei Filtern und Varianten, Product- und Offer-JSON-LD, hreflang, Alt-Texte und 404-Fehler.",
-      "datePublished": "2026-12-19",
-      "dateModified": "2026-12-22",
-      "author": {
-        "@type": "Person",
-        "@id": "https://romangalaniuk.com/#roman",
-        "name": "Roman Galaniuk",
-        "url": "https://romangalaniuk.com/de/about/"
-      },
-      "publisher": { "@id": "https://romangalaniuk.com/#roman" },
-      "mainEntityOfPage": "https://romangalaniuk.com/de/notes/shopify-technical-seo/",
-      "image": "https://romangalaniuk.com/images/og.jpg",
-      "inLanguage": "de"
-    }
+      "@graph": [
+          {
+              "@type": "Article",
+              "headline": "SEO-Checkliste für die Shopify-Produktseite",
+              "description": "Prüfen Sie eine Shopify-Produktseite auf doppelte Kollektions-URLs, Canonical-Tags bei Filtern und Varianten, Product- und Offer-JSON-LD, hreflang, Alt-Texte und 404-Fehler.",
+              "datePublished": "2026-12-19",
+              "dateModified": "2027-01-02",
+              "author": {
+                  "@type": "Person",
+                  "@id": "https://romangalaniuk.com/#roman",
+                  "name": "Roman Galaniuk",
+                  "url": "https://romangalaniuk.com/de/about/"
+              },
+              "publisher": {
+                  "@id": "https://romangalaniuk.com/#roman"
+              },
+              "mainEntityOfPage": "https://romangalaniuk.com/de/notes/shopify-technical-seo/",
+              "image": "https://romangalaniuk.com/images/og.jpg",
+              "inLanguage": "de"
+          },
+          {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                  {
+                      "@type": "ListItem",
+                      "position": 1,
+                      "name": "Roman Galaniuk",
+                      "item": "https://romangalaniuk.com/de/"
+                  },
+                  {
+                      "@type": "ListItem",
+                      "position": 2,
+                      "name": "Notizen",
+                      "item": "https://romangalaniuk.com/de/notes/"
+                  },
+                  {
+                      "@type": "ListItem",
+                      "position": 3,
+                      "name": "Technisches SEO",
+                      "item": "https://romangalaniuk.com/de/notes/shopify-technical-seo/"
+                  }
+              ]
+          }
+      ]
+  }
   </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-R40ZEQTCLN"></script>
   <script>
@@ -80,7 +109,7 @@
 </header><main class="doc"><div class="wrap">
   <p class="crumb"><a href="/de/">Roman Galaniuk</a> · <a href="/de/notes/">Notizen</a> · Technisches SEO</p>
   <h1>SEO-Checkliste für die Shopify-Produktseite</h1>
-  <p class="article-meta">Von <a href="/de/about/">Roman Galaniuk</a> · Veröffentlicht am <time datetime="2026-12-19">19. Dezember 2026</time> · Aktualisiert am <time datetime="2026-12-22">22. Dezember 2026</time></p>
+  <p class="article-meta">Von <a href="/de/about/">Roman Galaniuk</a> · Veröffentlicht am <time datetime="2026-12-19">19. Dezember 2026</time> · Aktualisiert am <time datetime="2027-01-02">2. Januar 2027</time></p>
   <div class="prose">
      <section>
        <p>Öffnen Sie eine Produkt-URL und prüfen Sie die folgenden Punkte, bevor Sie Titel im gesamten Katalog umschreiben. Die veröffentlichten Beispiele sind <a class="inline-link" href="/de/work/vector-ebike/">Vector Ebike</a> und <a class="inline-link" href="/de/work/udc-parts/">UDC Parts</a>. Bei Vector Ebike habe ich die Katalogstruktur festgelegt, JSON-LD hinzugefügt und für jedes Produkt einen Meta-Titel sowie eine Meta-Beschreibung geschrieben. Bei UDC Parts umfasste die SEO-Arbeit JSON-LD, Weiterleitungen und Meta-Vorlagen.</p>
@@ -124,9 +153,20 @@
      <section>
        <h2>Arbeit und Messung getrennt halten</h2>
        <p>Halten Sie fest, was Sie auf der Produktseite geändert haben: die URL, das Canonical-Tag, das JSON-LD-Feld, den Alt-Text oder die Weiterleitung. Lassen Sie den Berichtszeitraum immer bei den Search-Console-Zahlen stehen.</p>
-       <p>Der <a class="inline-link" href="/de/work/vector-ebike/">Fall Vector Ebike</a> dokumentiert die Arbeit und die datierten Monatszahlen. Diese Zahlen gehören zu diesem Shop und jenen Zeiträumen. Sie sind kein Versprechen, dass sich ein anderer Katalog im selben Umfang bewegt. Wenn Sie Hilfe bei der Umsetzung von Änderungen brauchen, siehe <a class="inline-link" href="/de/services/shopify-technical-seo/">technisches SEO für Shopify</a>.</p>
+       <p>Der <a class="inline-link" href="/de/work/vector-ebike/">Fall Vector Ebike</a> dokumentiert die Arbeit und die datierten Search-Console-Zahlen. Diese Zahlen gehören zu diesem Shop und jenen Zeiträumen. Sie sind kein Versprechen, dass sich ein anderer Katalog im selben Umfang bewegt. Wenn Sie Hilfe bei der Umsetzung von Änderungen brauchen, siehe <a class="inline-link" href="/de/services/shopify-technical-seo/">technisches SEO für Shopify</a>.</p>
      </section>
-     <section class="cta-box" id="contact">
+     <aside class="author-card" aria-labelledby="author-card-name">
+  <p class="author-card-kicker">Über den Autor</p>
+  <p class="author-card-name" id="author-card-name"><a href="/de/about/">Roman Galaniuk</a></p>
+  <p class="author-card-job">Shopify-Entwickler</p>
+  <p class="author-card-bio">Roman ist freiberuflicher Shopify-Entwickler mit Sitz in der Ukraine. Er entwickelt Shopify-Shops, setzt individuelle Funktionen um, migriert Shops und arbeitet an Geschwindigkeit und technischem SEO.</p>
+  <p class="author-card-links">
+    <a class="inline-link" href="/de/about/">Über Roman</a>
+    <a class="inline-link" href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/">LinkedIn</a>
+    <a class="inline-link" href="https://freelancehunt.com/freelancer/RomanGalaniuk.html">Freelancehunt</a>
+  </p>
+</aside>
+<section class="cta-box" id="contact">
   <h2>Kostenlosen Shop-Check anfragen</h2>
   <p class="offer">Ich antworte innerhalb von 24 Stunden mit einem ersten Blick, dem nächsten Schritt und einer vorläufigen Einschätzung.</p>
   <p class="after-send">Danach kommen Updates per E-Mail oder Telegram zu vereinbarten Meilensteinen. Ich sitze in der Ukraine: EET (UTC+2) im Winter, EEST (UTC+3) im Sommer.</p>

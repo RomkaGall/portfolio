@@ -6,6 +6,7 @@ const src = __dirname;
 const site = JSON.parse(fs.readFileSync(path.join(src, "site.json"), "utf8"));
 const langs = site.langs;
 const i18n = Object.fromEntries(langs.map((lang) => [lang, JSON.parse(fs.readFileSync(path.join(src, "i18n", lang + ".json"), "utf8"))]));
+const relatedCases = JSON.parse(fs.readFileSync(path.join(src, "related-cases.json"), "utf8"));
 
 function read(file) {
   return fs.readFileSync(file, "utf8").replace(/\r\n/g, "\n");
@@ -39,6 +40,62 @@ function outFile(lang, pagePath) {
 
 function escapeAttr(value) {
   return String(value).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+}
+
+function escapeHtml(value) {
+  return String(value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function renderAuthorCard(lang, page) {
+  if (!page.id.startsWith("notes-")) return "";
+  const t = i18n[lang];
+  const card = t.authorCard;
+  if (!card) throw new Error("Missing authorCard copy for " + lang);
+  if (!site.linkedin || !site.freelancehunt) throw new Error("Missing profile URLs for the author card");
+  return fill(tpl("author-card.html"), {
+    kicker: card.kicker,
+    name: t.name,
+    job: card.job,
+    bio: card.bio,
+    aboutHref: langPath(lang, "/about/"),
+    aboutLabel: card.about,
+    linkedin: site.linkedin,
+    freelancehunt: site.freelancehunt
+  }) + "\n";
+}
+
+function renderRelatedCases(lang, page) {
+  if (!page.id.startsWith("work-")) return "";
+  const slug = page.id.slice(5);
+  const related = relatedCases.mapping[slug];
+  if (!related || !related.length) return "";
+  const heading = relatedCases.heading[lang];
+  const openCase = relatedCases.openCase[lang];
+  const cards = related.map((relatedSlug) => {
+    if (relatedSlug === slug) throw new Error(`Related mapping for ${slug} includes itself`);
+    const card = relatedCases.cards[relatedSlug];
+    if (!card) throw new Error(`Missing related card data for ${relatedSlug}`);
+    const href = langPath(lang, card.path);
+    const name = card.name[lang];
+    const aria = openCase.replace("{name}", name);
+    return `    <article class="case">
+      <p class="case-tag">${escapeHtml(card.tag[lang])}</p>
+      <h3><a href="${href}">${escapeHtml(name)}</a></h3>
+      <p>${escapeHtml(card.text[lang])}</p>
+      <a href="${href}" aria-label="${escapeAttr(aria)}"><img loading="lazy" decoding="async" src="${card.image}" width="960" height="600" alt="${escapeAttr(card.alt[lang])}"></a>
+    </article>`;
+  }).join("\n");
+  return `<section class="related-cases" aria-labelledby="related-cases-heading">
+  <h2 id="related-cases-heading">${escapeHtml(heading)}</h2>
+  <div class="cases">
+${cards}
+  </div>
+</section>
+`;
 }
 
 function pageLangs(page) {
@@ -183,7 +240,7 @@ function renderMain(lang, page) {
   main = main
     .replace("{{formHome}}", renderForm(lang, "home"))
     .replace("{{formStudio}}", renderForm(lang, "studio"))
-    .replace("{{form}}", renderForm(lang, "store"))
+    .replace("{{form}}", renderAuthorCard(lang, page) + renderRelatedCases(lang, page) + renderForm(lang, "store"))
     .replaceAll("{{sliderPrevAria}}", t.sliderPrevAria)
     .replaceAll("{{sliderPrev}}", t.sliderPrev)
     .replaceAll("{{sliderNextAria}}", t.sliderNextAria)

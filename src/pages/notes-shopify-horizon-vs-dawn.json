@@ -1,0 +1,39 @@
+{
+  "id": "notes-shopify-horizon-vs-dawn",
+  "langs": {
+    "de": {
+      "title": "Dawn oder Horizon: Shopify-Theme wechseln? | Roman Galaniuk",
+      "description": "Kein automatischer Gewinner. Wann ein Shopify-Shop auf Dawn bleiben sollte, wann Horizon sinnvoll sein kann, und was mit Custom-Code, App-Blöcken und App-Embeds beim Theme-Wechsel passiert.",
+      "ogType": "article",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
+      "lastmod": "2027-01-02",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n        {\n            \"@type\": \"Article\",\n            \"headline\": \"Dawn oder Horizon: Sollten Sie Ihren Shopify-Shop auf Horizon umstellen?\",\n            \"description\": \"Kein automatischer Gewinner. Wann ein Shopify-Shop auf Dawn bleiben sollte, wann Horizon sinnvoll sein kann, und was mit Custom-Code, App-Blöcken und App-Embeds beim Theme-Wechsel passiert.\",\n            \"datePublished\": \"2027-01-02\",\n            \"dateModified\": \"2027-01-02\",\n            \"author\": {\n                \"@type\": \"Person\",\n                \"@id\": \"https://romangalaniuk.com/#roman\",\n                \"name\": \"Roman Galaniuk\",\n                \"url\": \"https://romangalaniuk.com/de/about/\"\n            },\n            \"publisher\": {\n                \"@id\": \"https://romangalaniuk.com/#roman\"\n            },\n            \"mainEntityOfPage\": \"https://romangalaniuk.com/de/notes/shopify-horizon-vs-dawn/\",\n            \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n            \"inLanguage\": \"de\"\n        },\n        {\n            \"@type\": \"BreadcrumbList\",\n            \"itemListElement\": [\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 1,\n                    \"name\": \"Roman Galaniuk\",\n                    \"item\": \"https://romangalaniuk.com/de/\"\n                },\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 2,\n                    \"name\": \"Notizen\",\n                    \"item\": \"https://romangalaniuk.com/de/notes/\"\n                },\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 3,\n                    \"name\": \"Themes\",\n                    \"item\": \"https://romangalaniuk.com/de/notes/shopify-horizon-vs-dawn/\"\n                }\n            ]\n        }\n    ]\n}"
+    },
+    "en": {
+      "title": "Dawn vs Horizon: Should You Switch Shopify Themes? | Roman Galaniuk",
+      "description": "No universal winner. When to keep a Shopify store on Dawn, when Horizon can make sense, and what happens to custom code, app blocks, and app embeds if you switch themes.",
+      "ogType": "article",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Roman Galaniuk, Shopify developer",
+      "lastmod": "2027-01-02",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n        {\n            \"@type\": \"Article\",\n            \"headline\": \"Dawn vs Horizon: Should You Switch Your Shopify Store to Horizon?\",\n            \"description\": \"No universal winner. When to keep a Shopify store on Dawn, when Horizon can make sense, and what happens to custom code, app blocks, and app embeds if you switch themes.\",\n            \"datePublished\": \"2027-01-02\",\n            \"dateModified\": \"2027-01-02\",\n            \"author\": {\n                \"@type\": \"Person\",\n                \"@id\": \"https://romangalaniuk.com/#roman\",\n                \"name\": \"Roman Galaniuk\",\n                \"url\": \"https://romangalaniuk.com/about/\"\n            },\n            \"publisher\": {\n                \"@id\": \"https://romangalaniuk.com/#roman\"\n            },\n            \"mainEntityOfPage\": \"https://romangalaniuk.com/notes/shopify-horizon-vs-dawn/\",\n            \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n            \"inLanguage\": \"en\"\n        },\n        {\n            \"@type\": \"BreadcrumbList\",\n            \"itemListElement\": [\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 1,\n                    \"name\": \"Roman Galaniuk\",\n                    \"item\": \"https://romangalaniuk.com/\"\n                },\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 2,\n                    \"name\": \"Notes\",\n                    \"item\": \"https://romangalaniuk.com/notes/\"\n                },\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 3,\n                    \"name\": \"Themes\",\n                    \"item\": \"https://romangalaniuk.com/notes/shopify-horizon-vs-dawn/\"\n                }\n            ]\n        }\n    ]\n}"
+    },
+    "uk": {
+      "title": "Dawn чи Horizon: чи змінювати тему Shopify? | Роман Галанюк",
+      "description": "Універсального переможця немає. Коли лишати магазин Shopify на Dawn, коли Horizon може бути доречним, і що стається з кастомним кодом, app blocks і app embeds під час зміни теми.",
+      "ogType": "article",
+      "ogImage": "https://romangalaniuk.com/images/og.jpg",
+      "ogAlt": "Роман Галанюк, Shopify-розробник",
+      "lastmod": "2027-01-02",
+      "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n        {\n            \"@type\": \"Article\",\n            \"headline\": \"Dawn чи Horizon: чи варто переводити магазин Shopify на Horizon?\",\n            \"description\": \"Універсального переможця немає. Коли лишати магазин Shopify на Dawn, коли Horizon може бути доречним, і що стається з кастомним кодом, app blocks і app embeds під час зміни теми.\",\n            \"datePublished\": \"2027-01-02\",\n            \"dateModified\": \"2027-01-02\",\n            \"author\": {\n                \"@type\": \"Person\",\n                \"@id\": \"https://romangalaniuk.com/#roman\",\n                \"name\": \"Роман Галанюк\",\n                \"url\": \"https://romangalaniuk.com/uk/about/\"\n            },\n            \"publisher\": {\n                \"@id\": \"https://romangalaniuk.com/#roman\"\n            },\n            \"mainEntityOfPage\": \"https://romangalaniuk.com/uk/notes/shopify-horizon-vs-dawn/\",\n            \"image\": \"https://romangalaniuk.com/images/og.jpg\",\n            \"inLanguage\": \"uk\"\n        },\n        {\n            \"@type\": \"BreadcrumbList\",\n            \"itemListElement\": [\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 1,\n                    \"name\": \"Роман Галанюк\",\n                    \"item\": \"https://romangalaniuk.com/uk/\"\n                },\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 2,\n                    \"name\": \"Нотатки\",\n                    \"item\": \"https://romangalaniuk.com/uk/notes/\"\n                },\n                {\n                    \"@type\": \"ListItem\",\n                    \"position\": 3,\n                    \"name\": \"Теми\",\n                    \"item\": \"https://romangalaniuk.com/uk/notes/shopify-horizon-vs-dawn/\"\n                }\n            ]\n        }\n    ]\n}"
+    }
+  },
+  "kind": "page",
+  "path": "/notes/shopify-horizon-vs-dawn/",
+  "nav": "notes",
+  "form": "store",
+  "sitemap": true,
+  "noindex": false,
+  "order": 0
+}

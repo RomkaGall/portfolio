@@ -77,6 +77,7 @@ These three projects were not built on Shopify.
 
 ## Notes
 
+- [Dawn vs Horizon: Should You Switch Your Shopify Store to Horizon?](https://romangalaniuk.com/notes/shopify-horizon-vs-dawn/)
 - [How to Reduce Active Klaviyo Profiles Without Losing Customers](https://romangalaniuk.com/notes/klaviyo-cleanup-after-woocommerce-shopify-migration/)
 - [Freelance Shopify Developer vs Agency: Which Is Right for Your Store?](https://romangalaniuk.com/notes/freelance-shopify-developer-vs-agency/)
 - [Shopify product page SEO checklist](https://romangalaniuk.com/notes/shopify-technical-seo/)

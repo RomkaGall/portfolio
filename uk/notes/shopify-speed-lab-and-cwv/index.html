@@ -33,21 +33,55 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=site35">
+  <link rel="stylesheet" href="/css/style.css?v=site37">
   <script type="application/ld+json">
   {
       "@context": "https://schema.org",
-      "@type": "Article",
-      "headline": "Лабораторні оцінки PageSpeed і Core Web Vitals — різні перевірки",
-      "description": "Лабораторна оцінка PageSpeed Insights і польові Core Web Vitals — різні вимірювання. Лабораторні оцінки UDC Parts зросли з 40 до 90 на мобільному і з 65 до 99 на десктопі.",
-      "datePublished": "2026-12-24",
-      "dateModified": "2026-12-26",
-      "author": { "@type": "Person", "@id": "https://romangalaniuk.com/#roman", "name": "Роман Галанюк", "url": "https://romangalaniuk.com/uk/about/" },
-      "publisher": { "@id": "https://romangalaniuk.com/#roman" },
-      "mainEntityOfPage": "https://romangalaniuk.com/uk/notes/shopify-speed-lab-and-cwv/",
-      "image": "https://romangalaniuk.com/images/og.jpg",
-      "inLanguage": "uk"
-    }
+      "@graph": [
+          {
+              "@type": "Article",
+              "headline": "Лабораторні оцінки PageSpeed і Core Web Vitals — різні перевірки",
+              "description": "Лабораторна оцінка PageSpeed Insights і польові Core Web Vitals — різні вимірювання. Лабораторні оцінки UDC Parts зросли з 40 до 90 на мобільному і з 65 до 99 на десктопі.",
+              "datePublished": "2026-12-24",
+              "dateModified": "2026-12-26",
+              "author": {
+                  "@type": "Person",
+                  "@id": "https://romangalaniuk.com/#roman",
+                  "name": "Роман Галанюк",
+                  "url": "https://romangalaniuk.com/uk/about/"
+              },
+              "publisher": {
+                  "@id": "https://romangalaniuk.com/#roman"
+              },
+              "mainEntityOfPage": "https://romangalaniuk.com/uk/notes/shopify-speed-lab-and-cwv/",
+              "image": "https://romangalaniuk.com/images/og.jpg",
+              "inLanguage": "uk"
+          },
+          {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                  {
+                      "@type": "ListItem",
+                      "position": 1,
+                      "name": "Роман Галанюк",
+                      "item": "https://romangalaniuk.com/uk/"
+                  },
+                  {
+                      "@type": "ListItem",
+                      "position": 2,
+                      "name": "Нотатки",
+                      "item": "https://romangalaniuk.com/uk/notes/"
+                  },
+                  {
+                      "@type": "ListItem",
+                      "position": 3,
+                      "name": "Швидкість",
+                      "item": "https://romangalaniuk.com/uk/notes/shopify-speed-lab-and-cwv/"
+                  }
+              ]
+          }
+      ]
+  }
   </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-R40ZEQTCLN"></script>
   <script>
@@ -80,7 +114,18 @@
      <section><p>Робота зі швидкістю Shopify потребує названої сторінки й названого виду тесту. Лабораторна оцінка PageSpeed Insights походить із контрольованого прогону. Польові Core Web Vitals описують реальні візити, коли цей звіт є. Я порівнюю подібне з подібним: той самий URL, той самий вид тесту, до і після.</p></section>
      <section><h2>Що означають цифри UDC Parts</h2><p>Тестована сторінка <a class="inline-link" href="/uk/work/udc-parts/">UDC Parts</a> зросла з 40 до 90 на мобільному і з 65 до 99 на десктопі в лабораторних тестах продуктивності PageSpeed Insights. Ці цифри належать тій сторінці й тим тестам. Це не польові Core Web Vitals, і це не оцінка, яку я називаю для іншого магазину.</p><p>Правка живого магазину і порівняння швидкості — різні перевірки.</p></section>
      <section><h2>Що узгодити перед роботою</h2><p>Назвіть URL. Скажіть, що ці сторінки й далі мають робити, включно з кроком покупки. Скажіть, чи порівняння — це лабораторний прогін, чи польові Core Web Vitals. Зміни теми лишаються на неопублікованому прев’ю. Легша сторінка все одно має завершити крок, заради якого прийшов покупець.</p><p>Сторінка послуги: <a class="inline-link" href="/uk/services/shopify-speed-optimization/">оптимізація швидкості Shopify</a>. Надішліть URL магазину, повільну сторінку і коли ви помічаєте очікування.</p></section>
-     <section class="cta-box" id="contact">
+     <aside class="author-card" aria-labelledby="author-card-name">
+  <p class="author-card-kicker">Про автора</p>
+  <p class="author-card-name" id="author-card-name"><a href="/uk/about/">Роман Галанюк</a></p>
+  <p class="author-card-job">Shopify-розробник</p>
+  <p class="author-card-bio">Роман — фриланс Shopify-розробник з України. Він збирає магазини Shopify, додає кастомні функції, переносить магазини і працює зі швидкістю та технічним SEO.</p>
+  <p class="author-card-links">
+    <a class="inline-link" href="/uk/about/">Про Романа</a>
+    <a class="inline-link" href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/">LinkedIn</a>
+    <a class="inline-link" href="https://freelancehunt.com/freelancer/RomanGalaniuk.html">Freelancehunt</a>
+  </p>
+</aside>
+<section class="cta-box" id="contact">
   <h2>Замовте безкоштовний розбір магазину</h2>
   <p class="offer">Відповім протягом 24 годин першим розбором, наступним кроком і попередньою оцінкою.</p>
   <p class="after-send">Далі оновлення йдуть поштою або в Telegram на узгоджених етапах. Я в Україні: EET (UTC+2) взимку, EEST (UTC+3) влітку.</p>

@@ -33,26 +33,55 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=site35">
+  <link rel="stylesheet" href="/css/style.css?v=site37">
   <script type="application/ld+json">
   {
       "@context": "https://schema.org",
-      "@type": "Article",
-      "headline": "Shopify product page SEO checklist",
-      "description": "Check a Shopify product page for duplicate collection URLs, canonical tags on filters and variants, Product and Offer JSON-LD, hreflang, alt text, and 404s.",
-      "datePublished": "2026-12-19",
-      "dateModified": "2026-12-31",
-      "author": {
-        "@type": "Person",
-        "@id": "https://romangalaniuk.com/#roman",
-        "name": "Roman Galaniuk",
-        "url": "https://romangalaniuk.com/about/"
-      },
-      "publisher": { "@id": "https://romangalaniuk.com/#roman" },
-      "mainEntityOfPage": "https://romangalaniuk.com/notes/shopify-technical-seo/",
-      "image": "https://romangalaniuk.com/images/og.jpg",
-      "inLanguage": "en"
-    }
+      "@graph": [
+          {
+              "@type": "Article",
+              "headline": "Shopify product page SEO checklist",
+              "description": "Check a Shopify product page for duplicate collection URLs, canonical tags on filters and variants, Product and Offer JSON-LD, hreflang, alt text, and 404s.",
+              "datePublished": "2026-12-19",
+              "dateModified": "2026-12-31",
+              "author": {
+                  "@type": "Person",
+                  "@id": "https://romangalaniuk.com/#roman",
+                  "name": "Roman Galaniuk",
+                  "url": "https://romangalaniuk.com/about/"
+              },
+              "publisher": {
+                  "@id": "https://romangalaniuk.com/#roman"
+              },
+              "mainEntityOfPage": "https://romangalaniuk.com/notes/shopify-technical-seo/",
+              "image": "https://romangalaniuk.com/images/og.jpg",
+              "inLanguage": "en"
+          },
+          {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                  {
+                      "@type": "ListItem",
+                      "position": 1,
+                      "name": "Roman Galaniuk",
+                      "item": "https://romangalaniuk.com/"
+                  },
+                  {
+                      "@type": "ListItem",
+                      "position": 2,
+                      "name": "Notes",
+                      "item": "https://romangalaniuk.com/notes/"
+                  },
+                  {
+                      "@type": "ListItem",
+                      "position": 3,
+                      "name": "Technical SEO",
+                      "item": "https://romangalaniuk.com/notes/shopify-technical-seo/"
+                  }
+              ]
+          }
+      ]
+  }
   </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-R40ZEQTCLN"></script>
   <script>
@@ -80,7 +109,7 @@
 </header><main class="doc"><div class="wrap">
   <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/notes/">Notes</a> · Technical SEO</p>
   <h1>Shopify product page SEO checklist</h1>
-  <p class="article-meta">By <a href="/about/">Roman Galaniuk</a> · Published <time datetime="2026-12-19">19 December 2026</time> · Updated <time datetime="2026-12-22">22 December 2026</time></p>
+  <p class="article-meta">By <a href="/about/">Roman Galaniuk</a> · Published <time datetime="2026-12-19">19 December 2026</time> · Updated <time datetime="2026-12-31">31 December 2026</time></p>
   <div class="prose">
      <section>
        <p>Open one product URL and check the items below before rewriting titles across the catalog. The published examples are <a class="inline-link" href="/work/vector-ebike/">Vector Ebike</a> and <a class="inline-link" href="/work/udc-parts/">UDC Parts</a>. On Vector Ebike I set the catalog structure, added JSON-LD, and wrote a meta title and description for every product. On UDC Parts the SEO work included JSON-LD, redirects, and meta templates.</p>
@@ -126,7 +155,18 @@
        <p>Record what you changed on the product page: the URL, the canonical tag, the JSON-LD field, the alt text, or the redirect. Keep the reporting window attached to the Search Console numbers.</p>
        <p>The <a class="inline-link" href="/work/vector-ebike/">Vector Ebike case</a> records the work and the dated Search Console figures. Those figures belong to that store and those dates. They are not a promise that another catalog will move by the same amount. If you need help implementing changes, see <a class="inline-link" href="/services/shopify-technical-seo/">Shopify technical SEO services</a>.</p>
      </section>
-     <section class="cta-box" id="contact">
+     <aside class="author-card" aria-labelledby="author-card-name">
+  <p class="author-card-kicker">About the author</p>
+  <p class="author-card-name" id="author-card-name"><a href="/about/">Roman Galaniuk</a></p>
+  <p class="author-card-job">Shopify Developer</p>
+  <p class="author-card-bio">Roman is a freelance Shopify developer based in Ukraine. He builds Shopify stores, implements custom features, migrates stores, and works on speed and technical SEO.</p>
+  <p class="author-card-links">
+    <a class="inline-link" href="/about/">About Roman</a>
+    <a class="inline-link" href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/">LinkedIn</a>
+    <a class="inline-link" href="https://freelancehunt.com/freelancer/RomanGalaniuk.html">Freelancehunt</a>
+  </p>
+</aside>
+<section class="cta-box" id="contact">
   <h2>Request a free store review</h2>
   <p class="offer">I’ll reply within 24 hours with a first look, the next step, and a preliminary estimate.</p>
   <p class="after-send">After that, updates go by email or Telegram at agreed milestones. I’m in Ukraine: EET (UTC+2) in winter, EEST (UTC+3) in summer.</p>

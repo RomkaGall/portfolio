@@ -64,6 +64,12 @@
   "redirectTitle": "Перенаправлення до робіт | Роман Галанюк",
   "redirectText": "Цей кейс прибрано з сайту.",
   "redirectLink": "Дивитися роботи",
+  "authorCard": {
+    "kicker": "Про автора",
+    "job": "Shopify-розробник",
+    "bio": "Роман — фриланс Shopify-розробник з України. Він збирає магазини Shopify, додає кастомні функції, переносить магазини і працює зі швидкістю та технічним SEO.",
+    "about": "Про Романа"
+  },
   "workMenu": [
     { "slug": "evamats", "name": "Evamats", "text": "Покупець знаходить авто, збирає килимок і бачить його до кошика.", "image": "/images/stores/evamats.webp", "alt": "Головна вітрини Evamats на Shopify" },
     { "slug": "vector-ebike", "name": "Vector Ebike", "text": "Магазин переїхав на Shopify, каталог зібрано, пошук виріс.", "image": "/images/stores/vector.webp", "alt": "Головна вітрини Vector Ebike на Shopify" },

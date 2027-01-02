@@ -7,7 +7,7 @@
       "ogType": "website",
       "ogImage": "https://romangalaniuk.com/images/og.jpg",
       "ogAlt": "Roman Galaniuk, Shopify-Entwickler",
-      "lastmod": "2026-12-28",
+      "lastmod": "2027-01-02",
       "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Roman Galaniuk\",\n        \"item\": \"https://romangalaniuk.com/de/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Arbeiten\",\n        \"item\": \"https://romangalaniuk.com/de/work/\"\n      }\n    ]\n  }"
     },
     "uk": {
@@ -16,7 +16,7 @@
       "ogType": "website",
       "ogImage": "https://romangalaniuk.com/images/og.jpg",
       "ogAlt": "Роман Галанюк, Shopify-розробник",
-      "lastmod": "2026-12-28",
+      "lastmod": "2027-01-02",
       "jsonld": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"Роман Галанюк\",\n        \"item\": \"https://romangalaniuk.com/uk/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Роботи\",\n        \"item\": \"https://romangalaniuk.com/uk/work/\"\n      }\n    ]\n  }"
     },
     "en": {
