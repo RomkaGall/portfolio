@@ -33,7 +33,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=site32">
+  <link rel="stylesheet" href="/css/style.css?v=site35">
   <script type="application/ld+json">
   {
       "@context": "https://schema.org",
@@ -41,7 +41,7 @@
       "headline": "PrestaShop zu Shopify: Was wird übernommen, was muss neu gebaut werden?",
       "description": "Was bei einer Migration von PrestaShop zu Shopify übernommen werden kann und was neu gebaut werden muss: Kombinationen, Kundengruppen, spezifische Preise, Module, Multistore und Sprachen.",
       "datePublished": "2026-12-28",
-      "dateModified": "2026-12-28",
+      "dateModified": "2027-01-02",
       "author": {
         "@type": "Person",
         "@id": "https://romangalaniuk.com/#roman",
@@ -80,11 +80,64 @@
 </header><main class="doc"><div class="wrap">
   <p class="crumb"><a href="/de/">Roman Galaniuk</a> · <a href="/de/notes/">Notizen</a> · Migrationen</p>
   <h1>PrestaShop zu Shopify: Was wird übernommen, was muss neu gebaut werden?</h1>
-  <p class="article-meta">Von <a href="/de/about/">Roman Galaniuk</a> · Veröffentlicht am <time datetime="2026-12-28">28. Dezember 2026</time></p>
+  <p class="article-meta">Von <a href="/de/about/">Roman Galaniuk</a> · Veröffentlicht am <time datetime="2026-12-28">28. Dezember 2026</time> · Aktualisiert am <time datetime="2027-01-02">2. Januar 2027</time></p>
   <div class="prose">
      <section>
        <p>Diese Notiz ist für einen Shop, der noch auf PrestaShop läuft und wissen muss, was ein Wechsel zu Shopify tatsächlich ändert. Es ist ein Planungstext, kein veröffentlichter PrestaShop-Fall. Die veröffentlichten Migrationen auf dieser Website sind WooCommerce: <a class="inline-link" href="/de/work/alia-lingerie/">Alia Lingerie</a> und <a class="inline-link" href="/de/work/vector-ebike/">Vector Ebike</a>. Wenn Sie die Migration schon einschätzen lassen wollen, ist die Leistungsseite <a class="inline-link" href="/de/services/prestashop-to-shopify/">PrestaShop-zu-Shopify-Migration</a>.</p>
        <p>PrestaShop speichert Katalogdaten in Produkten, Kombinationen, Attributen, Merkmalen, Kategorien und oft in mehreren Sprachen oder Shops. Shopify speichert ein Produkt mit Optionen und Varianten, Kollektionen, Metafeldern sowie Markets oder zusätzlichen Shops, wenn das Geschäft mehr als einen Katalog braucht. Die nützliche Frage ist, welche PrestaShop-Datensätze umziehen können und welche Aufgaben neu gebaut werden müssen.</p>
+     </section>
+     <section>
+       <h2>Kurzer Migrationsüberblick</h2>
+       <div class="table-wrap">
+         <table class="migration-overview">
+           <caption>PrestaShop-Datensätze und Funktionen: was in der Regel übertragbar ist und was eigene Arbeit braucht</caption>
+           <thead>
+             <tr>
+               <th scope="col">Daten oder Funktion</th>
+               <th scope="col">Migrationsaussicht</th>
+               <th scope="col">Worauf zu achten ist</th>
+             </tr>
+           </thead>
+           <tbody>
+             <tr>
+               <th scope="row">Produkte und Kombinationen</th>
+               <td>In der Regel übertragbar</td>
+               <td>Ordnen Sie Kombinationen den Shopify-Varianten zu. Ordnen Sie Attribute den Optionen und Produktmerkmale Metafeldern oder sichtbarem Inhalt zu. Shopify unterstützt bis zu drei Optionen pro Produkt.</td>
+             </tr>
+             <tr>
+               <th scope="row">Kunden und Bestellungen</th>
+               <td>In der Regel übertragbar, wenn sie im Umfang sind</td>
+               <td>Prüfen Sie nach dem Import Kundendaten, Adressen, Bestellinhalte und Bestellstatus.</td>
+             </tr>
+             <tr>
+               <th scope="row">Kundenpasswörter</th>
+               <td>Werden nicht übernommen</td>
+               <td>Planen Sie die Shopify-Kundenanmeldung oder die Kontoaktivierung.</td>
+             </tr>
+             <tr>
+               <th scope="row">Kategorien und CMS-Seiten</th>
+               <td>Brauchen Auswahl und Umstrukturierung</td>
+               <td>Ordnen Sie den nützlichen Kategoriebaum Shopify-Kollektionen und der Navigation zu. Übernehmen Sie ausgewählte CMS-Seiten und behalten Sie deren wichtige URLs.</td>
+             </tr>
+             <tr>
+               <th scope="row">Kundengruppen und spezifische Preise</th>
+               <td>Brauchen eine eigene Zuordnung</td>
+               <td>Bauen Sie die Regeln mit Shopify-B2B-Katalogen, Kunden-Tags, Rabatten oder einem anderen geeigneten Aufbau neu. Testen Sie mit einem echten Beispiel jedes Käufertyps.</td>
+             </tr>
+             <tr>
+               <th scope="row">Module und Overrides</th>
+               <td>Werden nicht als funktionierende Shopify-Funktionalität übernommen</td>
+               <td>Inventarisieren Sie die Aufgaben jedes Moduls oder Overrides und ersetzen Sie sie dann durch native Shopify-Funktionen, Apps oder eigene Entwicklung.</td>
+             </tr>
+             <tr>
+               <th scope="row">Multistore, Sprachen und alte URLs</th>
+               <td>Brauchen eine eigene Planung</td>
+               <td>Entscheiden Sie zwischen Shopify Markets und getrennten Shops. Ordnen Sie übersetzte Inhalte und wichtige alte URLs zu; fügen Sie 301-Weiterleitungen hinzu und testen Sie sie.</td>
+             </tr>
+           </tbody>
+         </table>
+       </div>
+       <p>Das genaue Ergebnis hängt von den Shopdaten, der Migrationsmethode und dem vereinbarten Umfang ab. Testen Sie vor der vollständigen Migration eine repräsentative Stichprobe.</p>
      </section>
      <section>
        <h2>Produkte, Kombinationen, Attribute und Merkmale</h2>
@@ -159,6 +212,7 @@
     <a href="/de/privacy/">Datenschutz</a>
     <a href="https://t.me/RomkaGall">Telegram</a>
     <a href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/">LinkedIn</a>
+    <a href="https://www.shopify.com/partners/directory/partner/testing934">Shopify</a>
     <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
   </div>
 </footer>

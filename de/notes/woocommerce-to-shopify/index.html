@@ -33,7 +33,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=site32">
+  <link rel="stylesheet" href="/css/style.css?v=site35">
   <script type="application/ld+json">
   {
       "@context": "https://schema.org",
@@ -41,7 +41,7 @@
       "headline": "Checkliste für die Migration von WooCommerce zu Shopify",
       "description": "Eine Checkliste für WooCommerce zu Shopify in drei Phasen: vor der Migration, am Launch-Tag und in den ersten zwei Wochen. Produkte, Kunden, Bestellungen, Passwörter, Gutscheine, Weiterleitungen und Search Console.",
       "datePublished": "2026-12-19",
-      "dateModified": "2026-12-28",
+      "dateModified": "2027-01-02",
       "author": {
         "@type": "Person",
         "@id": "https://romangalaniuk.com/#roman",
@@ -80,12 +80,60 @@
 </header><main class="doc"><div class="wrap">
   <p class="crumb"><a href="/de/">Roman Galaniuk</a> · <a href="/de/notes/">Notizen</a> · Migrationen</p>
   <h1>Checkliste für die Migration von WooCommerce zu Shopify</h1>
-  <p class="article-meta">Von <a href="/de/about/">Roman Galaniuk</a> · Veröffentlicht am <time datetime="2026-12-19">19. Dezember 2026</time> · Aktualisiert am <time datetime="2026-12-28">28. Dezember 2026</time></p>
+  <p class="article-meta">Von <a href="/de/about/">Roman Galaniuk</a> · Veröffentlicht am <time datetime="2026-12-19">19. Dezember 2026</time> · Aktualisiert am <time datetime="2027-01-02">2. Januar 2027</time></p>
   <div class="prose">
      <section>
        <p>Diese Notiz ist eine Übertragungs-Checkliste für eine Migration von WooCommerce nach Shopify. Arbeiten Sie sie in drei Phasen durch: vor der Migration, am Launch-Tag und in den ersten zwei Wochen. Ein erfolgreicher Produktimport beweist noch nicht, dass Varianten, Kunden, Bestellungen, alte URLs oder Suchtitel mitangekommen sind. Veröffentlichte Beispiele: <a class="inline-link" href="/de/work/alia-lingerie/">Alia Lingerie</a>, ein Dessous-Shop in Polen, und <a class="inline-link" href="/de/work/vector-ebike/">Vector Ebike</a>, ein Shop für elektrische Motorräder in Deutschland. Bei Alia Lingerie gingen Bestellungen, Kunden und Produkte auf ein kostenloses Shopify-Theme. Der Produktkonfigurator wurde nicht mit den Daten übernommen. Ich habe ihn im Shopify-Theme neu gebaut. Bei Vector Ebike sind ebenfalls Produkte, Kunden und Bestellungen umgezogen.</p>
        <p>Haken Sie die Punkte an Ihrem eigenen Shop ab. Wenn Sie die Migration schon umsetzen lassen wollen, ist die Leistungsseite <a class="inline-link" href="/de/services/woocommerce-to-shopify/">WooCommerce-zu-Shopify-Migration</a>.</p>
        <p class="checklist-actions"><button type="button" class="btn" data-print-checklist>Drucken / Als PDF speichern</button></p>
+     </section>
+     <section>
+       <h2>Kurzer Migrationsüberblick</h2>
+       <div class="table-wrap">
+         <table class="migration-overview">
+           <caption>WooCommerce-Datensätze und Funktionen: was in der Regel übertragbar ist und was eigene Arbeit braucht</caption>
+           <thead>
+             <tr>
+               <th scope="col">Daten oder Funktion</th>
+               <th scope="col">Migrationsaussicht</th>
+               <th scope="col">Worauf zu achten ist</th>
+             </tr>
+           </thead>
+           <tbody>
+             <tr>
+               <th scope="row">Produkte, Bilder, SKUs, Preise und Bestand</th>
+               <td>In der Regel übertragbar</td>
+               <td>Prüfen Sie Produktfelder und Bilder. Ordnen Sie variable Produkte und Attribute den Shopify-Optionen und Varianten zu; Shopify unterstützt bis zu drei Optionen pro Produkt.</td>
+             </tr>
+             <tr>
+               <th scope="row">Kunden und Bestellungen</th>
+               <td>In der Regel übertragbar, wenn sie im Umfang sind</td>
+               <td>Prüfen Sie nach dem Import Kundendaten, Adressen, Bestellreferenzen, Positionen und nutzbare Bestellstatus.</td>
+             </tr>
+             <tr>
+               <th scope="row">Kundenpasswörter</th>
+               <td>Werden nicht übernommen</td>
+               <td>Planen Sie vor dem Launch die Shopify-Kundenanmeldung, die Kontoaktivierung oder das Zurücksetzen.</td>
+             </tr>
+             <tr>
+               <th scope="row">WooCommerce-Plugins und eigene Kaufabläufe</th>
+               <td>Werden nicht als funktionierende Shopify-Funktionalität übernommen</td>
+               <td>Ersetzen Sie jede benötigte Aufgabe durch Shopify-Funktionalität, eine App, Theme-Code oder eine eigene App. Der Alia-Produktkonfigurator musste im Shopify-Theme neu gebaut werden.</td>
+             </tr>
+             <tr>
+               <th scope="row">Bewertungen, Gutscheine und Rabattregeln</th>
+               <td>Brauchen eine eigene Migration oder einen Neuaufbau</td>
+               <td>Planen Sie einen Export/Import oder eine Ersatz-App für Bewertungen. Bauen Sie Rabattbedingungen neu auf und testen Sie sie; gehen Sie nicht davon aus, dass ein Produktimport sie mitnimmt.</td>
+             </tr>
+             <tr>
+               <th scope="row">Alte URLs und SEO-Metadaten</th>
+               <td>Brauchen eine eigene Zuordnung und Prüfungen</td>
+               <td>Ordnen Sie wichtige alte URLs relevanten Shopify-Zielen mit 301-Weiterleitungen zu. Prüfen Sie Metadaten von Seiten, Produkten und Kategorien getrennt.</td>
+             </tr>
+           </tbody>
+         </table>
+       </div>
+       <p>Das genaue Ergebnis hängt von den Shopdaten, der Migrationsmethode und dem vereinbarten Umfang ab. Testen Sie vor der vollständigen Migration eine repräsentative Stichprobe.</p>
      </section>
      <section>
        <h2>Vor der Migration</h2>
@@ -190,6 +238,7 @@
     <a href="/de/privacy/">Datenschutz</a>
     <a href="https://t.me/RomkaGall">Telegram</a>
     <a href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/">LinkedIn</a>
+    <a href="https://www.shopify.com/partners/directory/partner/testing934">Shopify</a>
     <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
   </div>
 </footer>

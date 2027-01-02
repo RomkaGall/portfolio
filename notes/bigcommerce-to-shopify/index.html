@@ -33,7 +33,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=site32">
+  <link rel="stylesheet" href="/css/style.css?v=site35">
   <script type="application/ld+json">
   {
       "@context": "https://schema.org",
@@ -41,7 +41,7 @@
       "headline": "BigCommerce to Shopify Migration Checklist",
       "description": "A BigCommerce to Shopify checklist: variants, modifiers, custom fields, customer groups, B2B prices, apps, the Stencil theme, SEO URLs, and redirects.",
       "datePublished": "2026-12-28",
-      "dateModified": "2026-12-30",
+      "dateModified": "2027-01-02",
       "author": {
         "@type": "Person",
         "@id": "https://romangalaniuk.com/#roman",
@@ -80,12 +80,70 @@
 </header><main class="doc"><div class="wrap">
   <p class="crumb"><a href="/">Roman Galaniuk</a> · <a href="/notes/">Notes</a> · Migrations</p>
   <h1>BigCommerce to Shopify Migration Checklist</h1>
-  <p class="article-meta">By <a href="/about/">Roman Galaniuk</a> · Published <time datetime="2026-12-28">28 December 2026</time> · Updated <time datetime="2026-12-30">30 December 2026</time></p>
+  <p class="article-meta">By <a href="/about/">Roman Galaniuk</a> · Published <time datetime="2026-12-28">28 December 2026</time> · Updated <time datetime="2027-01-02">2 January 2027</time></p>
   <div class="prose">
      <section>
        <p>A move from BigCommerce to Shopify can transfer products, variants, customer records, and orders. Modifiers, custom fields, customer groups, promotions, apps, and the Stencil theme do not copy across as BigCommerce stored them. Those jobs need separate mapping to Shopify features, apps, or theme work.</p>
        <p>This note is a practical checklist for a BigCommerce to Shopify move. It covers what to write down before the switch, and which problems show up when a product import looks finished. It is not a published BigCommerce case. The published migrations on this site are WooCommerce: <a class="inline-link" href="/work/alia-lingerie/">Alia Lingerie</a> and <a class="inline-link" href="/work/vector-ebike/">Vector Ebike</a>. If you already want the migration scoped, the service page is <a class="inline-link" href="/services/bigcommerce-to-shopify/">BigCommerce to Shopify migration</a>. The overall process is on <a class="inline-link" href="/services/shopify-migration/">Shopify migration services</a>.</p>
        <p>BigCommerce catalogs often mix variant options, modifiers, custom fields, customer groups, and a Stencil storefront. Shopify splits those jobs across products, variants, metafields, B2B catalogs, apps, and theme code. Check each layer on its own.</p>
+     </section>
+     <section>
+       <h2>Quick migration overview</h2>
+       <div class="table-wrap">
+         <table class="migration-overview">
+           <caption>BigCommerce records and features: what usually transfers, and what needs separate work</caption>
+           <thead>
+             <tr>
+               <th scope="col">Data or feature</th>
+               <th scope="col">Migration outlook</th>
+               <th scope="col">What needs attention</th>
+             </tr>
+           </thead>
+           <tbody>
+             <tr>
+               <th scope="row">Products, SKUs, variants, images and inventory</th>
+               <td>Usually transferable</td>
+               <td>Test representative products and variant combinations. Shopify supports up to three options per product.</td>
+             </tr>
+             <tr>
+               <th scope="row">Product modifiers and custom fields</th>
+               <td>Require separate mapping</td>
+               <td>Map modifiers to line-item properties, an options app or custom theme/app work. Map custom fields to metafields or other suitable content. Preserve price adjustments where relevant.</td>
+             </tr>
+             <tr>
+               <th scope="row">Customers and orders</th>
+               <td>Usually transferable when included in scope</td>
+               <td>Validate customer records, addresses, order contents and usable order statuses.</td>
+             </tr>
+             <tr>
+               <th scope="row">Customer passwords</th>
+               <td>Do not transfer</td>
+               <td>Plan the Shopify customer sign-in or activation process.</td>
+             </tr>
+             <tr>
+               <th scope="row">Customer groups and price lists</th>
+               <td>Require separate mapping or rebuilding</td>
+               <td>Review Shopify B2B catalogs and other suitable mechanisms. Test the prices and buying permissions of representative business customers.</td>
+             </tr>
+             <tr>
+               <th scope="row">Promotions and apps</th>
+               <td>Require separate recreation or replacement</td>
+               <td>Rebuild required promotion rules as Shopify discounts and identify Shopify replacements for the apps the business still needs.</td>
+             </tr>
+             <tr>
+               <th scope="row">Stencil theme and custom storefront templates</th>
+               <td>Do not transfer as a Shopify theme</td>
+               <td>Rebuild the storefront using a Shopify theme, custom Liquid and JavaScript, apps or a combination that matches the required buying flow.</td>
+             </tr>
+             <tr>
+               <th scope="row">Old URLs and SEO</th>
+               <td>Require separate mapping and checks</td>
+               <td>Map important product and category URLs to relevant Shopify destinations with 301 redirects. Check SEO metadata separately.</td>
+             </tr>
+           </tbody>
+         </table>
+       </div>
+       <p>The exact result depends on the store’s data, the migration method and the agreed scope. Test a representative sample before the full migration.</p>
      </section>
      <section>
        <h2>Products, variants, and product options</h2>
@@ -164,6 +222,7 @@
     <a href="/privacy/">Privacy</a>
     <a href="https://t.me/RomkaGall">Telegram</a>
     <a href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/">LinkedIn</a>
+    <a href="https://www.shopify.com/partners/directory/partner/testing934">Shopify</a>
     <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
   </div>
 </footer>

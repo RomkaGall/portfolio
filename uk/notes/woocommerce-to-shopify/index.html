@@ -33,7 +33,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=site32">
+  <link rel="stylesheet" href="/css/style.css?v=site35">
   <script type="application/ld+json">
   {
       "@context": "https://schema.org",
@@ -41,7 +41,7 @@
       "headline": "Чекліст міграції з WooCommerce на Shopify",
       "description": "Чекліст міграції з WooCommerce на Shopify у три етапи: перед міграцією, день запуску і перші два тижні. Товари, клієнти, замовлення, паролі, купони, редиректи і Search Console.",
       "datePublished": "2026-12-19",
-      "dateModified": "2026-12-28",
+      "dateModified": "2027-01-02",
       "author": {
         "@type": "Person",
         "@id": "https://romangalaniuk.com/#roman",
@@ -80,12 +80,60 @@
 </header><main class="doc"><div class="wrap">
   <p class="crumb"><a href="/uk/">Роман Галанюк</a> · <a href="/uk/notes/">Нотатки</a> · Міграції</p>
   <h1>Чекліст міграції з WooCommerce на Shopify</h1>
-  <p class="article-meta">Автор <a href="/uk/about/">Роман Галанюк</a> · Опубліковано <time datetime="2026-12-19">19 грудня 2026</time> · Оновлено <time datetime="2026-12-28">28 грудня 2026</time></p>
+  <p class="article-meta">Автор <a href="/uk/about/">Роман Галанюк</a> · Опубліковано <time datetime="2026-12-19">19 грудня 2026</time> · Оновлено <time datetime="2027-01-02">2 січня 2027</time></p>
   <div class="prose">
      <section>
        <p>Ця нотатка — чекліст перенесення для міграції з WooCommerce на Shopify. Пройдіть його в три етапи: перед міграцією, у день запуску і в перші два тижні. Успішний імпорт товарів не доводить, що разом із ними прибули варіанти, клієнти, замовлення, старі URL чи пошукові заголовки. Опубліковані приклади: <a class="inline-link" href="/uk/work/alia-lingerie/">Alia Lingerie</a>, магазин білизни в Польщі, і <a class="inline-link" href="/uk/work/vector-ebike/">Vector Ebike</a>, магазин електромотоциклів у Німеччині. На Alia Lingerie замовлення, клієнти й товари пішли на Shopify на безкоштовній темі. Кастомайзер товару не переїхав разом із даними. Я зібрав його заново в темі Shopify. На Vector Ebike також переїхали товари, клієнти і замовлення.</p>
        <p>Відмічайте пункти у своєму магазині. Якщо вже знаєте, що міграцію треба зробити, сторінка послуги — <a class="inline-link" href="/uk/services/woocommerce-to-shopify/">міграція з WooCommerce на Shopify</a>.</p>
        <p class="checklist-actions"><button type="button" class="btn" data-print-checklist>Друкувати / Зберегти як PDF</button></p>
+     </section>
+     <section>
+       <h2>Короткий огляд міграції</h2>
+       <div class="table-wrap">
+         <table class="migration-overview">
+           <caption>Записи і функції WooCommerce: що зазвичай можна перенести і що потребує окремої роботи</caption>
+           <thead>
+             <tr>
+               <th scope="col">Дані або функція</th>
+               <th scope="col">Очікування щодо міграції</th>
+               <th scope="col">На що звернути увагу</th>
+             </tr>
+           </thead>
+           <tbody>
+             <tr>
+               <th scope="row">Товари, зображення, SKU, ціни і залишки</th>
+               <td>Зазвичай можна перенести</td>
+               <td>Перевірте поля товару і зображення. Зіставте варіативні товари й атрибути з опціями і варіантами Shopify; Shopify підтримує до трьох опцій на товар.</td>
+             </tr>
+             <tr>
+               <th scope="row">Клієнти і замовлення</th>
+               <td>Зазвичай можна перенести, якщо це в обсязі</td>
+               <td>Після імпорту перевірте дані клієнтів, адреси, посилання на замовлення, позиції і придатні статуси замовлень.</td>
+             </tr>
+             <tr>
+               <th scope="row">Паролі клієнтів</th>
+               <td>Не переїжджають</td>
+               <td>Сплануйте вхід клієнтів Shopify, активацію акаунта або скидання пароля до запуску.</td>
+             </tr>
+             <tr>
+               <th scope="row">Плагіни WooCommerce і свої сценарії покупки</th>
+               <td>Не переїжджають як робоча функціональність Shopify</td>
+               <td>Замініть кожну потрібну задачу функцією Shopify, застосунком, кодом теми або своїм застосунком. Кастомайзер товару Alia довелося зібрати заново в темі Shopify.</td>
+             </tr>
+             <tr>
+               <th scope="row">Відгуки, купони і правила знижок</th>
+               <td>Потребують окремої міграції або відтворення</td>
+               <td>Сплануйте експорт/імпорт або застосунок-заміну для відгуків. Відтворіть і перевірте умови знижок; не вважайте, що імпорт товарів їх переносить.</td>
+             </tr>
+             <tr>
+               <th scope="row">Старі URL і SEO-метадані</th>
+               <td>Потребують окремого зіставлення і перевірок</td>
+               <td>Зіставте важливі старі URL із відповідними адресами Shopify через 301-редиректи. Окремо перевірте метадані сторінок, товарів і категорій.</td>
+             </tr>
+           </tbody>
+         </table>
+       </div>
+       <p>Точний результат залежить від даних магазину, способу міграції і погодженого обсягу. Перед повною міграцією перевірте репрезентативну вибірку.</p>
      </section>
      <section>
        <h2>Перед міграцією</h2>
@@ -190,6 +238,7 @@
     <a href="/uk/privacy/">Конфіденційність</a>
     <a href="https://t.me/RomkaGall">Telegram</a>
     <a href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/">LinkedIn</a>
+    <a href="https://www.shopify.com/partners/directory/partner/testing934">Shopify</a>
     <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
   </div>
 </footer>

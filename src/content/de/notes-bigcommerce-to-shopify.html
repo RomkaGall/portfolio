@@ -1,11 +1,69 @@
 <main class="doc"><div class="wrap">
   <p class="crumb"><a href="/de/">Roman Galaniuk</a> · <a href="/de/notes/">Notizen</a> · Migrationen</p>
   <h1>Checkliste für die Migration von BigCommerce zu Shopify</h1>
-  <p class="article-meta">Von <a href="/de/about/">Roman Galaniuk</a> · Veröffentlicht am <time datetime="2026-12-28">28. Dezember 2026</time></p>
+  <p class="article-meta">Von <a href="/de/about/">Roman Galaniuk</a> · Veröffentlicht am <time datetime="2026-12-28">28. Dezember 2026</time> · Aktualisiert am <time datetime="2027-01-02">2. Januar 2027</time></p>
   <div class="prose">
      <section>
        <p>Diese Notiz ist eine praktische Checkliste für einen Umzug von BigCommerce zu Shopify. Sie hält fest, was vor dem Wechsel aufgeschrieben werden sollte und welche Probleme auftauchen, wenn ein Produktimport schon fertig aussieht. Es ist kein veröffentlichter BigCommerce-Fall. Die veröffentlichten Migrationen auf dieser Website sind WooCommerce: <a class="inline-link" href="/de/work/alia-lingerie/">Alia Lingerie</a> und <a class="inline-link" href="/de/work/vector-ebike/">Vector Ebike</a>. Wenn Sie die Migration schon einschätzen lassen wollen, ist die Leistungsseite <a class="inline-link" href="/de/services/bigcommerce-to-shopify/">BigCommerce-zu-Shopify-Migration</a>.</p>
        <p>BigCommerce-Kataloge mischen oft Variantenoptionen, Modifier, Custom Fields, Kundengruppen und eine Stencil-Storefront. Shopify verteilt diese Aufgaben auf Produkte, Varianten, Metafelder, B2B-Kataloge, Apps und Theme-Code. Prüfen Sie jede Schicht für sich.</p>
+     </section>
+     <section>
+       <h2>Kurzer Migrationsüberblick</h2>
+       <div class="table-wrap">
+         <table class="migration-overview">
+           <caption>BigCommerce-Datensätze und Funktionen: was in der Regel übertragbar ist und was eigene Arbeit braucht</caption>
+           <thead>
+             <tr>
+               <th scope="col">Daten oder Funktion</th>
+               <th scope="col">Migrationsaussicht</th>
+               <th scope="col">Worauf zu achten ist</th>
+             </tr>
+           </thead>
+           <tbody>
+             <tr>
+               <th scope="row">Produkte, SKUs, Varianten, Bilder und Bestand</th>
+               <td>In der Regel übertragbar</td>
+               <td>Testen Sie repräsentative Produkte und Variantenkombinationen. Shopify unterstützt bis zu drei Optionen pro Produkt.</td>
+             </tr>
+             <tr>
+               <th scope="row">Produkt-Modifier und Custom Fields</th>
+               <td>Brauchen eine eigene Zuordnung</td>
+               <td>Ordnen Sie Modifier Line-Item-Properties, einer Options-App oder eigener Theme-/App-Arbeit zu. Ordnen Sie Custom Fields Metafeldern oder anderem geeigneten Inhalt zu. Behalten Sie Preisanpassungen, wo sie relevant sind.</td>
+             </tr>
+             <tr>
+               <th scope="row">Kunden und Bestellungen</th>
+               <td>In der Regel übertragbar, wenn sie im Umfang sind</td>
+               <td>Prüfen Sie Kundendatensätze, Adressen, Bestellinhalte und nutzbare Bestellstatus.</td>
+             </tr>
+             <tr>
+               <th scope="row">Kundenpasswörter</th>
+               <td>Werden nicht übernommen</td>
+               <td>Planen Sie die Shopify-Kundenanmeldung oder die Kontoaktivierung.</td>
+             </tr>
+             <tr>
+               <th scope="row">Kundengruppen und Preislisten</th>
+               <td>Brauchen eine eigene Zuordnung oder einen Neuaufbau</td>
+               <td>Prüfen Sie Shopify-B2B-Kataloge und andere geeignete Mechanismen. Testen Sie Preise und Kaufberechtigungen repräsentativer Geschäftskunden.</td>
+             </tr>
+             <tr>
+               <th scope="row">Aktionen und Apps</th>
+               <td>Brauchen eine eigene Nachbildung oder einen Ersatz</td>
+               <td>Bauen Sie benötigte Aktionsregeln als Shopify-Rabatte neu und finden Sie Shopify-Ersatz für die Apps, die das Geschäft noch braucht.</td>
+             </tr>
+             <tr>
+               <th scope="row">Stencil-Theme und eigene Storefront-Templates</th>
+               <td>Werden nicht als Shopify-Theme übernommen</td>
+               <td>Bauen Sie die Storefront mit einem Shopify-Theme, eigenem Liquid und JavaScript, Apps oder einer Kombination neu, die zum benötigten Kaufablauf passt.</td>
+             </tr>
+             <tr>
+               <th scope="row">Alte URLs und SEO</th>
+               <td>Brauchen eine eigene Zuordnung und Prüfungen</td>
+               <td>Ordnen Sie wichtige Produkt- und Kategorie-URLs relevanten Shopify-Zielen mit 301-Weiterleitungen zu. Prüfen Sie SEO-Metadaten getrennt.</td>
+             </tr>
+           </tbody>
+         </table>
+       </div>
+       <p>Das genaue Ergebnis hängt von den Shopdaten, der Migrationsmethode und dem vereinbarten Umfang ab. Testen Sie vor der vollständigen Migration eine repräsentative Stichprobe.</p>
      </section>
      <section>
        <h2>Produkte, Varianten und Produktoptionen</h2>

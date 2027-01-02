@@ -172,6 +172,7 @@ function renderFooter(lang, page) {
     footerPrivacy: t.footerPrivacy,
     telegram: site.telegram,
     linkedin: site.linkedin,
+    shopify: site.shopify,
     email: site.email
   });
 }

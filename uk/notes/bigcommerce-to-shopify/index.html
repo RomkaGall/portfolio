@@ -33,7 +33,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=site32">
+  <link rel="stylesheet" href="/css/style.css?v=site35">
   <script type="application/ld+json">
   {
       "@context": "https://schema.org",
@@ -41,7 +41,7 @@
       "headline": "Чекліст міграції з BigCommerce на Shopify",
       "description": "Чекліст перенесення з BigCommerce на Shopify: варіанти, модифікатори, власні поля, групи клієнтів, B2B-ціни, застосунки, тема Stencil, SEO-URL і редиректи.",
       "datePublished": "2026-12-28",
-      "dateModified": "2026-12-28",
+      "dateModified": "2027-01-02",
       "author": {
         "@type": "Person",
         "@id": "https://romangalaniuk.com/#roman",
@@ -80,11 +80,69 @@
 </header><main class="doc"><div class="wrap">
   <p class="crumb"><a href="/uk/">Роман Галанюк</a> · <a href="/uk/notes/">Нотатки</a> · Міграції</p>
   <h1>Чекліст міграції з BigCommerce на Shopify</h1>
-  <p class="article-meta">Автор <a href="/uk/about/">Роман Галанюк</a> · Опубліковано <time datetime="2026-12-28">28 грудня 2026</time></p>
+  <p class="article-meta">Автор <a href="/uk/about/">Роман Галанюк</a> · Опубліковано <time datetime="2026-12-28">28 грудня 2026</time> · Оновлено <time datetime="2027-01-02">2 січня 2027</time></p>
   <div class="prose">
      <section>
        <p>Ця нотатка — практичний чекліст переїзду з BigCommerce на Shopify. Вона покриває, що записати до перемикання і які проблеми з’являються, коли імпорт товарів уже виглядає завершеним. Це не опублікований кейс BigCommerce. Опубліковані міграції на цьому сайті — з WooCommerce: <a class="inline-link" href="/uk/work/alia-lingerie/">Alia Lingerie</a> і <a class="inline-link" href="/uk/work/vector-ebike/">Vector Ebike</a>. Якщо вже хочете оцінити міграцію, сторінка послуги — <a class="inline-link" href="/uk/services/bigcommerce-to-shopify/">міграція з BigCommerce на Shopify</a>.</p>
        <p>Каталоги BigCommerce часто змішують опції варіантів, модифікатори, власні поля, групи клієнтів і вітрину Stencil. Shopify розкладає ці задачі між товарами, варіантами, метаполями, каталогами B2B, застосунками і кодом теми. Перевіряйте кожен шар окремо.</p>
+     </section>
+     <section>
+       <h2>Короткий огляд міграції</h2>
+       <div class="table-wrap">
+         <table class="migration-overview">
+           <caption>Записи і функції BigCommerce: що зазвичай можна перенести і що потребує окремої роботи</caption>
+           <thead>
+             <tr>
+               <th scope="col">Дані або функція</th>
+               <th scope="col">Очікування щодо міграції</th>
+               <th scope="col">На що звернути увагу</th>
+             </tr>
+           </thead>
+           <tbody>
+             <tr>
+               <th scope="row">Товари, SKU, варіанти, зображення і залишки</th>
+               <td>Зазвичай можна перенести</td>
+               <td>Перевірте репрезентативні товари і комбінації варіантів. Shopify підтримує до трьох опцій на товар.</td>
+             </tr>
+             <tr>
+               <th scope="row">Модифікатори товару і власні поля</th>
+               <td>Потребують окремого зіставлення</td>
+               <td>Зіставте модифікатори з властивостями рядка замовлення, застосунком опцій або своєю роботою теми чи застосунку. Зіставте власні поля з метаполями або іншим відповідним контентом. Збережіть коригування ціни там, де це потрібно.</td>
+             </tr>
+             <tr>
+               <th scope="row">Клієнти і замовлення</th>
+               <td>Зазвичай можна перенести, якщо це в обсязі</td>
+               <td>Перевірте записи клієнтів, адреси, вміст замовлень і придатні статуси замовлень.</td>
+             </tr>
+             <tr>
+               <th scope="row">Паролі клієнтів</th>
+               <td>Не переїжджають</td>
+               <td>Сплануйте вхід клієнтів Shopify або активацію акаунта.</td>
+             </tr>
+             <tr>
+               <th scope="row">Групи клієнтів і прайси</th>
+               <td>Потребують окремого зіставлення або перезбірки</td>
+               <td>Розгляньте каталоги Shopify B2B та інші відповідні механізми. Перевірте ціни і права на покупку репрезентативних бізнес-клієнтів.</td>
+             </tr>
+             <tr>
+               <th scope="row">Акції і застосунки</th>
+               <td>Потребують окремого відтворення або заміни</td>
+               <td>Відтворіть потрібні правила акцій як знижки Shopify і визначте заміни Shopify для застосунків, які бізнесу ще потрібні.</td>
+             </tr>
+             <tr>
+               <th scope="row">Тема Stencil і свої шаблони вітрини</th>
+               <td>Не переїжджають як тема Shopify</td>
+               <td>Зберіть вітрину заново на темі Shopify, своєму Liquid і JavaScript, застосунках або поєднанні, яке відповідає потрібному сценарію покупки.</td>
+             </tr>
+             <tr>
+               <th scope="row">Старі URL і SEO</th>
+               <td>Потребують окремого зіставлення і перевірок</td>
+               <td>Зіставте важливі URL товарів і категорій із відповідними адресами Shopify через 301-редиректи. Окремо перевірте SEO-метадані.</td>
+             </tr>
+           </tbody>
+         </table>
+       </div>
+       <p>Точний результат залежить від даних магазину, способу міграції і погодженого обсягу. Перед повною міграцією перевірте репрезентативну вибірку.</p>
      </section>
      <section>
        <h2>Товари, варіанти й опції товару</h2>
@@ -163,6 +221,7 @@
     <a href="/uk/privacy/">Конфіденційність</a>
     <a href="https://t.me/RomkaGall">Telegram</a>
     <a href="https://www.linkedin.com/in/roman-galaniuk-0bba70113/">LinkedIn</a>
+    <a href="https://www.shopify.com/partners/directory/partner/testing934">Shopify</a>
     <a href="mailto:romangalanuk@gmail.com">romangalanuk@gmail.com</a>
   </div>
 </footer>
